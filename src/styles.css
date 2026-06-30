@@ -1,0 +1,223 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f7f8;
+  --surface: #ffffff;
+  --surface-alt: #eef3f5;
+  --text: #152126;
+  --muted: #51626b;
+  --border: #c3d0d7;
+  --accent: #0f5d73;
+  --accent-soft: #d8ebf1;
+  --highlight: #ffef99;
+  --shadow: 0 20px 50px rgba(17, 36, 44, 0.08);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(15, 93, 115, 0.08), transparent 26rem),
+    linear-gradient(180deg, #f8fbfc 0%, var(--bg) 100%);
+  color: var(--text);
+}
+
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2.5rem 0 4rem;
+}
+
+.hero {
+  padding: 1rem 0 2rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 3vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.hero-copy {
+  max-width: 60ch;
+  font-size: 1.15rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.workspace {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.controls,
+.editor-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.controls {
+  grid-template-columns: minmax(16rem, 20rem) 1fr;
+  align-items: end;
+}
+
+.editor-grid {
+  grid-template-columns: minmax(0, 2fr) minmax(19rem, 1fr);
+}
+
+.field,
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+}
+
+.field {
+  padding: 1rem;
+}
+
+.card {
+  padding: 1.25rem;
+}
+
+.card-heading h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.card-heading p,
+.stats,
+.panel-empty,
+.panel-meta,
+.rewrite-output {
+  color: var(--muted);
+}
+
+.card-heading p,
+.stats,
+.panel-empty {
+  margin: 0.35rem 0 0;
+  line-height: 1.6;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.domain-select,
+.source-text {
+  width: 100%;
+  border: 1px solid #92a8b2;
+  border-radius: 0.85rem;
+  background: #fbfdfe;
+  color: var(--text);
+}
+
+.domain-select {
+  padding: 0.85rem 1rem;
+  min-height: 3.25rem;
+}
+
+.source-text {
+  min-height: 19rem;
+  padding: 1rem 1.1rem;
+  line-height: 1.7;
+  font-size: 1.1rem;
+  resize: vertical;
+}
+
+.domain-select:focus,
+.source-text:focus,
+.highlight-chip:focus {
+  outline: 3px solid rgba(15, 93, 115, 0.22);
+  outline-offset: 2px;
+}
+
+.highlighted-text,
+.rewrite-output,
+#inspector {
+  min-height: 9rem;
+  padding: 1rem;
+  border-radius: 0.85rem;
+  background: var(--surface-alt);
+  line-height: 1.8;
+  font-size: 1.08rem;
+}
+
+.highlighted-text {
+  white-space: pre-wrap;
+}
+
+.highlight-chip {
+  display: inline;
+  padding: 0.15rem 0.28rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: var(--highlight);
+  color: inherit;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.highlight-chip:hover {
+  background: #ffe46f;
+}
+
+.panel-title {
+  margin: 0 0 0.85rem;
+  font-size: 1.35rem;
+}
+
+.panel-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.98rem;
+}
+
+#inspector p {
+  margin: 0.8rem 0 0;
+}
+
+.rewrite-output {
+  white-space: pre-wrap;
+}
+
+@media (max-width: 900px) {
+  .controls,
+  .editor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .app-shell {
+    width: min(100% - 1rem, 1120px);
+    padding-top: 1.25rem;
+  }
+
+  .card,
+  .field {
+    border-radius: 0.85rem;
+  }
+}
