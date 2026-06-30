@@ -1,0 +1,15 @@
+{
+  "name": "jargon-buster",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:glossary": "node scripts/build-glossary.mjs",
+    "dev": "npm run prepare:glossary && vite",
+    "build": "npm run prepare:glossary && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}

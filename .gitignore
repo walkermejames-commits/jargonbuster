@@ -1,0 +1,13 @@
+node_modules/
+dist/
+
+# Local logs and machine-specific config
+*.log
+*.err
+.env
+.env.*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
