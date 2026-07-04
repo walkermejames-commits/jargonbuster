@@ -87,7 +87,10 @@ export function createApp(root) {
     <main class="app-shell">
       <header class="hero">
         <div>
-          <p class="eyebrow">Standalone local-first tool</p>
+          <div class="brandline">
+            <span class="duck-mark" aria-hidden="true">D</span>
+            <p class="eyebrow">James Ventures / The Workshop</p>
+          </div>
           <h1>Jargon Buster</h1>
           <p class="hero-copy">Paste difficult language, detect jargon and acronyms, and see a calmer plain-English version underneath.</p>
         </div>
