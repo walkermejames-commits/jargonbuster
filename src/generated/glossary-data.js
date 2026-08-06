@@ -5,13 +5,43 @@ export const glossaryData = {
   "totalImportsReferenced": 15,
   "importsLoaded": 15,
   "importsMissing": 0,
-  "rawEntriesDiscovered": 819,
-  "normalizedEntries": 819,
-  "mergedEntries": 742,
+  "rawEntriesDiscovered": 836,
+  "normalizedEntries": 836,
+  "mergedEntries": 757,
   "skippedEntries": 0,
   "skippedReasonSummary": [],
   "missingImports": [],
   "terms": [
+    {
+      "term": "possession proceedings",
+      "aliases": [
+        "possession proceedings",
+        "possession claim",
+        "possession order",
+        "possession hearing"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "court process about whether someone must leave a home",
+      "shortExplanation": "This usually means a landlord or lender has started, or may start, a court process about taking back a property.",
+      "replacementSuggestion": "court process about whether you must leave the property",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "court",
+        "eviction",
+        "legal",
+        "courts"
+      ],
+      "contexts": [
+        "housing",
+        "court",
+        "tenancy",
+        "legal",
+        "courts"
+      ]
+    },
     {
       "term": "no acute abnormality",
       "aliases": [
@@ -1597,6 +1627,32 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "mandatory reconsideration",
+      "aliases": [
+        "mandatory reconsideration",
+        "MR",
+        "request a reconsideration"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "ask DWP to look again at a benefit decision",
+      "shortExplanation": "A mandatory reconsideration is a request for DWP to review a benefits decision before an appeal.",
+      "replacementSuggestion": "ask DWP to look at the decision again",
+      "ambiguous": false,
+      "priority": 9,
+      "tags": [
+        "benefits",
+        "dwp",
+        "appeal"
+      ],
+      "contexts": [
+        "benefits",
+        "universal credit",
+        "pip",
+        "dwp"
+      ]
+    },
+    {
       "term": "unremarkable appearances",
       "aliases": [
         "unremarkable appearances",
@@ -1674,7 +1730,9 @@ export const glossaryData = {
     {
       "term": "without prejudice",
       "aliases": [
-        "without prejudice"
+        "without prejudice",
+        "without prejudice conversation",
+        "without prejudice discussion"
       ],
       "category": "general",
       "domain": "general",
@@ -1686,12 +1744,16 @@ export const glossaryData = {
       "tags": [
         "legal",
         "courts",
-        "negotiation"
+        "negotiation",
+        "employment",
+        "settlement"
       ],
       "contexts": [
         "legal",
         "courts",
-        "negotiation"
+        "negotiation",
+        "court",
+        "employment"
       ]
     },
     {
@@ -1795,6 +1857,31 @@ export const glossaryData = {
         "legal",
         "employment",
         "housing"
+      ]
+    },
+    {
+      "term": "rent arrears",
+      "aliases": [
+        "rent arrears",
+        "arrears",
+        "rent debt"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "rent that is overdue",
+      "shortExplanation": "Rent arrears means rent that has not been paid by the date it was due.",
+      "replacementSuggestion": "overdue rent payments",
+      "ambiguous": true,
+      "priority": 9,
+      "tags": [
+        "housing",
+        "rent",
+        "debt"
+      ],
+      "contexts": [
+        "housing",
+        "tenancy",
+        "rent"
       ]
     },
     {
@@ -4143,6 +4230,31 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "released under investigation",
+      "aliases": [
+        "released under investigation",
+        "RUI",
+        "under investigation"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "allowed to leave while police continue enquiries",
+      "shortExplanation": "Released under investigation usually means someone has left custody while police continue enquiries and no final decision has been made.",
+      "replacementSuggestion": "allowed to leave while police continue enquiries",
+      "ambiguous": false,
+      "priority": 8,
+      "tags": [
+        "police",
+        "custody",
+        "investigation"
+      ],
+      "contexts": [
+        "police",
+        "arrest",
+        "custody"
+      ]
+    },
+    {
       "term": "differentiated integration",
       "aliases": [
         "differentiated integration",
@@ -4241,26 +4353,28 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "possession proceedings",
+      "term": "disciplinary hearing",
       "aliases": [
-        "possession proceedings"
+        "disciplinary hearing",
+        "disciplinary meeting",
+        "disciplinary process"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the court process for trying to recover a property",
-      "shortExplanation": "The legal process where a landlord asks the court for possession of a property.",
-      "replacementSuggestion": "court process to recover the property",
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "formal work meeting about alleged conduct or performance issues",
+      "shortExplanation": "A disciplinary hearing is a formal workplace meeting about concerns such as conduct, attendance, or performance.",
+      "replacementSuggestion": "formal work meeting about concerns",
       "ambiguous": false,
       "priority": 8,
       "tags": [
-        "legal",
-        "housing",
-        "courts"
+        "employment",
+        "workplace",
+        "disciplinary"
       ],
       "contexts": [
-        "legal",
-        "housing",
-        "courts"
+        "employment",
+        "employer",
+        "workplace"
       ]
     },
     {
@@ -4368,6 +4482,55 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "claimant commitment",
+      "aliases": [
+        "claimant commitment",
+        "UC commitment",
+        "work search requirements"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "benefit agreement about what you are expected to do",
+      "shortExplanation": "A claimant commitment sets out actions DWP expects you to take while claiming certain benefits.",
+      "replacementSuggestion": "benefit agreement about what you are expected to do",
+      "ambiguous": false,
+      "priority": 8,
+      "tags": [
+        "benefits",
+        "dwp",
+        "universal-credit"
+      ],
+      "contexts": [
+        "benefits",
+        "universal credit",
+        "work coach"
+      ]
+    },
+    {
+      "term": "conditional caution",
+      "aliases": [
+        "conditional caution",
+        "caution with conditions"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "police outcome with rules attached",
+      "shortExplanation": "A conditional caution is a police outcome where conditions must usually be followed. It is not the same as being found guilty by a court.",
+      "replacementSuggestion": "police outcome with rules attached",
+      "ambiguous": false,
+      "priority": 8,
+      "tags": [
+        "police",
+        "legal",
+        "caution"
+      ],
+      "contexts": [
+        "police",
+        "crime",
+        "court"
+      ]
+    },
+    {
       "term": "pre-action protocol",
       "aliases": [
         "pre-action protocol",
@@ -4436,6 +4599,58 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "psychiatry"
+      ]
+    },
+    {
+      "term": "Section 21 notice",
+      "aliases": [
+        "Section 21 notice",
+        "section 21",
+        "s21 notice",
+        "no fault notice"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "notice that a landlord may use to start ending a tenancy",
+      "shortExplanation": "A Section 21 notice is a landlord notice that may be used to start the process of ending some assured shorthold tenancies.",
+      "replacementSuggestion": "notice that may start the process of ending your tenancy",
+      "ambiguous": false,
+      "priority": 8,
+      "tags": [
+        "housing",
+        "tenancy",
+        "eviction"
+      ],
+      "contexts": [
+        "housing",
+        "landlord",
+        "rent",
+        "tenant"
+      ]
+    },
+    {
+      "term": "enforcement agent",
+      "aliases": [
+        "enforcement agent",
+        "bailiff",
+        "certificated enforcement agent"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "person authorised to collect certain debts",
+      "shortExplanation": "An enforcement agent is someone authorised to collect some types of debt, often after formal notices or court steps.",
+      "replacementSuggestion": "authorised debt collector",
+      "ambiguous": true,
+      "priority": 8,
+      "tags": [
+        "debt",
+        "enforcement",
+        "council"
+      ],
+      "contexts": [
+        "debt",
+        "council tax",
+        "court"
       ]
     },
     {
@@ -4606,6 +4821,30 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "liability order",
+      "aliases": [
+        "liability order",
+        "council tax liability order"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "court confirmation that council tax is owed",
+      "shortExplanation": "A liability order is a court confirmation that money such as council tax is legally owed and can be collected.",
+      "replacementSuggestion": "court confirmation that the council says money is owed",
+      "ambiguous": false,
+      "priority": 8,
+      "tags": [
+        "council",
+        "council-tax",
+        "debt"
+      ],
+      "contexts": [
+        "council",
+        "local authority",
+        "council tax"
+      ]
+    },
+    {
       "term": "consumer rights",
       "aliases": [
         "consumer rights"
@@ -4624,6 +4863,31 @@ export const glossaryData = {
       "contexts": [
         "legal",
         "consumer"
+      ]
+    },
+    {
+      "term": "default notice",
+      "aliases": [
+        "default notice",
+        "notice of default"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "formal warning that a credit agreement is behind",
+      "shortExplanation": "A default notice is a formal warning that payments are behind and the creditor may take further action if it is not resolved.",
+      "replacementSuggestion": "formal warning that payments are behind",
+      "ambiguous": false,
+      "priority": 8,
+      "tags": [
+        "debt",
+        "credit",
+        "arrears"
+      ],
+      "contexts": [
+        "debt",
+        "creditor",
+        "loan",
+        "credit card"
       ]
     },
     {
@@ -5455,6 +5719,31 @@ export const glossaryData = {
         "legal",
         "courts",
         "negotiation"
+      ]
+    },
+    {
+      "term": "sanction",
+      "aliases": [
+        "sanction",
+        "benefit sanction",
+        "sanctioned"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "benefit payment reduced or stopped for a period",
+      "shortExplanation": "In benefits letters, a sanction usually means your payment may be reduced or stopped for a period because DWP says a rule was not followed.",
+      "replacementSuggestion": "benefit payment reduced or stopped for a period",
+      "ambiguous": true,
+      "priority": 8,
+      "tags": [
+        "benefits",
+        "dwp",
+        "universal-credit"
+      ],
+      "contexts": [
+        "benefits",
+        "dwp",
+        "claimant commitment"
       ]
     },
     {
@@ -9532,6 +9821,57 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "subject access request",
+      "aliases": [
+        "subject access request",
+        "SAR",
+        "data subject access request"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "request for personal data an organisation holds about you",
+      "shortExplanation": "A subject access request asks an organisation for copies of personal information it holds about you.",
+      "replacementSuggestion": "request for the personal information they hold about you",
+      "ambiguous": true,
+      "priority": 7,
+      "tags": [
+        "legal",
+        "data",
+        "rights"
+      ],
+      "contexts": [
+        "legal",
+        "employment",
+        "council",
+        "police"
+      ]
+    },
+    {
+      "term": "differential diagnosis",
+      "aliases": [
+        "differential diagnosis",
+        "differentials",
+        "ddx"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "possible explanations doctors are considering",
+      "shortExplanation": "A differential diagnosis is a list of possible causes a clinician is considering before deciding what is most likely.",
+      "replacementSuggestion": "possible explanations doctors are considering",
+      "ambiguous": false,
+      "priority": 7,
+      "tags": [
+        "medical",
+        "nhs",
+        "clinical"
+      ],
+      "contexts": [
+        "medical",
+        "hospital",
+        "letter"
+      ]
+    },
+    {
       "term": "extra-axial collection",
       "aliases": [
         "extra-axial collection",
@@ -9901,6 +10241,31 @@ export const glossaryData = {
         "palliative-care",
         "hospice",
         "clinical-notes"
+      ]
+    },
+    {
+      "term": "safety netting",
+      "aliases": [
+        "safety netting",
+        "safety-netting advice",
+        "red flag advice"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "advice about what to watch for and when to seek help",
+      "shortExplanation": "Safety netting is advice about warning signs, what to do if things change, and when to seek urgent help.",
+      "replacementSuggestion": "advice about warning signs and when to seek help",
+      "ambiguous": false,
+      "priority": 7,
+      "tags": [
+        "medical",
+        "nhs",
+        "clinical"
+      ],
+      "contexts": [
+        "medical",
+        "gp",
+        "hospital"
       ]
     },
     {
@@ -13225,6 +13590,30 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "psychiatry"
+      ]
+    },
+    {
+      "term": "service level agreement",
+      "aliases": [
+        "service level agreement",
+        "SLA"
+      ],
+      "category": "technology",
+      "domain": "technology",
+      "tinyExplanation": "promised service standard",
+      "shortExplanation": "A service level agreement sets out the level of service expected, such as response times or uptime.",
+      "replacementSuggestion": "service promise",
+      "ambiguous": false,
+      "priority": 6,
+      "tags": [
+        "technology",
+        "support",
+        "service"
+      ],
+      "contexts": [
+        "technology",
+        "support ticket",
+        "service desk"
       ]
     },
     {

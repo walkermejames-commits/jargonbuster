@@ -31,6 +31,13 @@ select {
   font: inherit;
 }
 
+button {
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease,
+    transform 140ms ease;
+}
+
 .app-shell {
   width: min(1120px, calc(100% - 2rem));
   margin: 0 auto;
@@ -39,6 +46,17 @@ select {
 
 .hero {
   padding: 1rem 0 2rem;
+}
+
+.notice {
+  margin-bottom: 1.25rem;
+  padding: 0.95rem 1rem;
+  border: 1px solid #b9d4dc;
+  border-left: 0.35rem solid var(--accent);
+  border-radius: 0.75rem;
+  background: #eef8fa;
+  color: #29454f;
+  line-height: 1.55;
 }
 
 .eyebrow {
@@ -68,10 +86,16 @@ h1 {
   gap: 1.25rem;
 }
 
+.example-grid,
 .controls,
 .editor-grid {
   display: grid;
   gap: 1.25rem;
+}
+
+.example-grid {
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 0.7rem;
 }
 
 .controls {
@@ -125,6 +149,68 @@ h1 {
   font-weight: 700;
 }
 
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.primary-action,
+.secondary-action,
+.example-button {
+  border-radius: 0.7rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.primary-action {
+  min-height: 3rem;
+  padding: 0.85rem 1.1rem;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.secondary-action,
+.example-button {
+  min-height: 2.75rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #8ca7b1;
+  background: #fbfdfe;
+  color: var(--text);
+}
+
+.primary-action:hover {
+  background: #0b4d60;
+}
+
+.secondary-action:hover,
+.example-button:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.primary-action:active,
+.secondary-action:active,
+.example-button:active {
+  transform: translateY(1px);
+}
+
+.primary-action:disabled,
+.secondary-action:disabled,
+.example-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
+}
+
+.primary-action:disabled:hover,
+.secondary-action:disabled:hover,
+.example-button:disabled:hover {
+  border-color: #8ca7b1;
+  background: #fbfdfe;
+}
+
 .domain-select,
 .source-text {
   width: 100%;
@@ -149,6 +235,9 @@ h1 {
 
 .domain-select:focus,
 .source-text:focus,
+.primary-action:focus,
+.secondary-action:focus,
+.example-button:focus,
 .highlight-chip:focus {
   outline: 3px solid rgba(15, 93, 115, 0.22);
   outline-offset: 2px;
@@ -156,6 +245,7 @@ h1 {
 
 .highlighted-text,
 .rewrite-output,
+.check-list,
 #inspector {
   min-height: 9rem;
   padding: 1rem;
@@ -205,10 +295,68 @@ h1 {
   white-space: pre-wrap;
 }
 
+.output-heading {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.copy-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.copy-status {
+  min-width: 4rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.copy-fallback {
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.65rem;
+  border: 1px solid var(--accent);
+  border-radius: 0.5rem;
+  background: #fbfdfe;
+  color: var(--text);
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.output-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.output-section h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.08rem;
+}
+
+.check-list {
+  margin: 0;
+  padding-left: 2.2rem;
+}
+
+.check-list li + li {
+  margin-top: 0.55rem;
+}
+
 @media (max-width: 900px) {
   .controls,
-  .editor-grid {
+  .editor-grid,
+  .output-heading {
     grid-template-columns: 1fr;
+  }
+
+  .output-heading {
+    display: grid;
   }
 
   .app-shell {
@@ -219,5 +367,9 @@ h1 {
   .card,
   .field {
     border-radius: 0.85rem;
+  }
+
+  .copy-controls {
+    justify-content: flex-start;
   }
 }
