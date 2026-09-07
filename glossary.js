@@ -96,6 +96,235 @@ const seedDictionary = {
   ]
 };
 
+const supportDictionary = {
+  version: "1.0",
+  name: "public-support-jargon-dictionary",
+  description: "Starter dictionary for housing, benefits, council, debt, employment, police, medical, legal, and technology support language.",
+  terms: [
+    {
+      term: "Section 21 notice",
+      aliases: ["section 21", "s21 notice", "no fault notice"],
+      category: "housing",
+      domain: "housing",
+      tiny: "notice that a landlord may use to start ending a tenancy",
+      short: "A Section 21 notice is a landlord notice that may be used to start the process of ending some assured shorthold tenancies.",
+      replaceWith: "notice that may start the process of ending your tenancy",
+      tags: ["housing", "tenancy", "eviction"],
+      contexts: ["housing", "landlord", "rent", "tenant"],
+      ambiguous: false,
+      priority: 8
+    },
+    {
+      term: "possession proceedings",
+      aliases: ["possession claim", "possession order", "possession hearing"],
+      category: "housing",
+      domain: "housing",
+      tiny: "court process about whether someone must leave a home",
+      short: "This usually means a landlord or lender has started, or may start, a court process about taking back a property.",
+      replaceWith: "court process about whether you must leave the property",
+      tags: ["housing", "court", "eviction"],
+      contexts: ["housing", "court", "tenancy"],
+      ambiguous: false,
+      priority: 10
+    },
+    {
+      term: "rent arrears",
+      aliases: ["arrears", "rent debt"],
+      category: "housing",
+      domain: "housing",
+      tiny: "rent that is overdue",
+      short: "Rent arrears means rent that has not been paid by the date it was due.",
+      replaceWith: "overdue rent payments",
+      tags: ["housing", "rent", "debt"],
+      contexts: ["housing", "tenancy", "rent"],
+      ambiguous: true,
+      priority: 9
+    },
+    {
+      term: "mandatory reconsideration",
+      aliases: ["MR", "request a reconsideration"],
+      category: "benefits",
+      domain: "benefits",
+      tiny: "ask DWP to look again at a benefit decision",
+      short: "A mandatory reconsideration is a request for DWP to review a benefits decision before an appeal.",
+      replaceWith: "ask DWP to look at the decision again",
+      tags: ["benefits", "dwp", "appeal"],
+      contexts: ["benefits", "universal credit", "pip", "dwp"],
+      ambiguous: false,
+      priority: 9
+    },
+    {
+      term: "sanction",
+      aliases: ["benefit sanction", "sanctioned"],
+      category: "benefits",
+      domain: "benefits",
+      tiny: "benefit payment reduced or stopped for a period",
+      short: "In benefits letters, a sanction usually means your payment may be reduced or stopped for a period because DWP says a rule was not followed.",
+      replaceWith: "benefit payment reduced or stopped for a period",
+      tags: ["benefits", "dwp", "universal-credit"],
+      contexts: ["benefits", "dwp", "claimant commitment"],
+      ambiguous: true,
+      priority: 8
+    },
+    {
+      term: "claimant commitment",
+      aliases: ["UC commitment", "work search requirements"],
+      category: "benefits",
+      domain: "benefits",
+      tiny: "benefit agreement about what you are expected to do",
+      short: "A claimant commitment sets out actions DWP expects you to take while claiming certain benefits.",
+      replaceWith: "benefit agreement about what you are expected to do",
+      tags: ["benefits", "dwp", "universal-credit"],
+      contexts: ["benefits", "universal credit", "work coach"],
+      ambiguous: false,
+      priority: 8
+    },
+    {
+      term: "liability order",
+      aliases: ["council tax liability order"],
+      category: "council",
+      domain: "council",
+      tiny: "court confirmation that council tax is owed",
+      short: "A liability order is a court confirmation that money such as council tax is legally owed and can be collected.",
+      replaceWith: "court confirmation that the council says money is owed",
+      tags: ["council", "council-tax", "debt"],
+      contexts: ["council", "local authority", "council tax"],
+      ambiguous: false,
+      priority: 8
+    },
+    {
+      term: "enforcement agent",
+      aliases: ["bailiff", "certificated enforcement agent"],
+      category: "debt",
+      domain: "debt",
+      tiny: "person authorised to collect certain debts",
+      short: "An enforcement agent is someone authorised to collect some types of debt, often after formal notices or court steps.",
+      replaceWith: "authorised debt collector",
+      tags: ["debt", "enforcement", "council"],
+      contexts: ["debt", "council tax", "court"],
+      ambiguous: true,
+      priority: 8
+    },
+    {
+      term: "default notice",
+      aliases: ["notice of default"],
+      category: "debt",
+      domain: "debt",
+      tiny: "formal warning that a credit agreement is behind",
+      short: "A default notice is a formal warning that payments are behind and the creditor may take further action if it is not resolved.",
+      replaceWith: "formal warning that payments are behind",
+      tags: ["debt", "credit", "arrears"],
+      contexts: ["debt", "creditor", "loan", "credit card"],
+      ambiguous: false,
+      priority: 8
+    },
+    {
+      term: "subject access request",
+      aliases: ["SAR", "data subject access request"],
+      category: "legal",
+      domain: "legal",
+      tiny: "request for personal data an organisation holds about you",
+      short: "A subject access request asks an organisation for copies of personal information it holds about you.",
+      replaceWith: "request for the personal information they hold about you",
+      tags: ["legal", "data", "rights"],
+      contexts: ["legal", "employment", "council", "police"],
+      ambiguous: true,
+      priority: 7
+    },
+    {
+      term: "disciplinary hearing",
+      aliases: ["disciplinary meeting", "disciplinary process"],
+      category: "employment",
+      domain: "employment",
+      tiny: "formal work meeting about alleged conduct or performance issues",
+      short: "A disciplinary hearing is a formal workplace meeting about concerns such as conduct, attendance, or performance.",
+      replaceWith: "formal work meeting about concerns",
+      tags: ["employment", "workplace", "disciplinary"],
+      contexts: ["employment", "employer", "workplace"],
+      ambiguous: false,
+      priority: 8
+    },
+    {
+      term: "without prejudice",
+      aliases: ["without prejudice conversation", "without prejudice discussion"],
+      category: "legal",
+      domain: "legal",
+      tiny: "settlement wording with special legal limits",
+      short: "Without prejudice is legal wording often used for settlement discussions. Its effect depends on context.",
+      replaceWith: "settlement wording with special legal limits",
+      tags: ["legal", "employment", "settlement"],
+      contexts: ["legal", "court", "employment"],
+      ambiguous: true,
+      priority: 7
+    },
+    {
+      term: "released under investigation",
+      aliases: ["RUI", "under investigation"],
+      category: "police",
+      domain: "police",
+      tiny: "allowed to leave while police continue enquiries",
+      short: "Released under investigation usually means someone has left custody while police continue enquiries and no final decision has been made.",
+      replaceWith: "allowed to leave while police continue enquiries",
+      tags: ["police", "custody", "investigation"],
+      contexts: ["police", "arrest", "custody"],
+      ambiguous: false,
+      priority: 8
+    },
+    {
+      term: "conditional caution",
+      aliases: ["caution with conditions"],
+      category: "police",
+      domain: "police",
+      tiny: "police outcome with rules attached",
+      short: "A conditional caution is a police outcome where conditions must usually be followed. It is not the same as being found guilty by a court.",
+      replaceWith: "police outcome with rules attached",
+      tags: ["police", "legal", "caution"],
+      contexts: ["police", "crime", "court"],
+      ambiguous: false,
+      priority: 8
+    },
+    {
+      term: "differential diagnosis",
+      aliases: ["differentials", "ddx"],
+      category: "medical",
+      domain: "medical",
+      tiny: "possible explanations doctors are considering",
+      short: "A differential diagnosis is a list of possible causes a clinician is considering before deciding what is most likely.",
+      replaceWith: "possible explanations doctors are considering",
+      tags: ["medical", "nhs", "clinical"],
+      contexts: ["medical", "hospital", "letter"],
+      ambiguous: false,
+      priority: 7
+    },
+    {
+      term: "safety netting",
+      aliases: ["safety-netting advice", "red flag advice"],
+      category: "medical",
+      domain: "medical",
+      tiny: "advice about what to watch for and when to seek help",
+      short: "Safety netting is advice about warning signs, what to do if things change, and when to seek urgent help.",
+      replaceWith: "advice about warning signs and when to seek help",
+      tags: ["medical", "nhs", "clinical"],
+      contexts: ["medical", "gp", "hospital"],
+      ambiguous: false,
+      priority: 7
+    },
+    {
+      term: "service level agreement",
+      aliases: ["SLA"],
+      category: "technology",
+      domain: "technology",
+      tiny: "promised service standard",
+      short: "A service level agreement sets out the level of service expected, such as response times or uptime.",
+      replaceWith: "service promise",
+      tags: ["technology", "support", "service"],
+      contexts: ["technology", "support ticket", "service desk"],
+      ambiguous: false,
+      priority: 6
+    }
+  ]
+};
+
 const compoundTerms = [
   {
     term: "deploy to prod",
@@ -189,6 +418,7 @@ function mergeGlossaries(entries) {
 
 const glossary = mergeGlossaries([
   ...seedDictionary.terms,
+  ...supportDictionary.terms,
   ...softwareDevelopmentDictionary.terms.map((entry) => ({
     ...entry,
     category: entry.category || softwareDevelopmentDictionary.category,
@@ -273,7 +503,7 @@ export function getGlossary() {
 
 export function getSeedDictionary() {
   return {
-    dictionaries: [seedDictionary, softwareDevelopmentDictionary, postalUkDictionary, postalUsDictionary, logisticsDictionary, healthcareNhsDictionary, radiologyNhsDictionary, mentalHealthNhsDictionary, healthcareUsGeneralDictionary, academiaPhysicsDictionary, academiaChemistryNarcoticsForensicsDictionary, academiaPoliticalScienceDictionary, academiaPoliticalScienceEuropeDictionary, oncologyHospiceUsDictionary, oncologyHospiceNhsDictionary, legalDictionary],
+    dictionaries: [seedDictionary, supportDictionary, softwareDevelopmentDictionary, postalUkDictionary, postalUsDictionary, logisticsDictionary, healthcareNhsDictionary, radiologyNhsDictionary, mentalHealthNhsDictionary, healthcareUsGeneralDictionary, academiaPhysicsDictionary, academiaChemistryNarcoticsForensicsDictionary, academiaPoliticalScienceDictionary, academiaPoliticalScienceEuropeDictionary, oncologyHospiceUsDictionary, oncologyHospiceNhsDictionary, legalDictionary],
     compounds: compoundTerms
   };
 }
