@@ -5,9 +5,9 @@ export const glossaryData = {
   "totalImportsReferenced": 7,
   "importsLoaded": 7,
   "importsMissing": 0,
-  "rawEntriesDiscovered": 561,
-  "normalizedEntries": 561,
-  "mergedEntries": 526,
+  "rawEntriesDiscovered": 637,
+  "normalizedEntries": 637,
+  "mergedEntries": 589,
   "skippedEntries": 0,
   "skippedReasonSummary": [],
   "missingImports": [],
@@ -42,7 +42,7 @@ export const glossaryData = {
       "category": "mental health",
       "domain": "mental health",
       "tinyExplanation": "professional who can apply for someone to be detained for assessment",
-      "shortExplanation": "An Approved Mental Health Professional (AMHP) is a trained professional who assesses whether someone should be detained in hospital under the Mental Health Act.",
+      "shortExplanation": "An Approved Mental Health Professional (AMHP) is a trained professional who assesses whether someone should be detained in hospital under the Mental Health Act. What to check: The AMHP is independent from the doctors and must talk to your nearest relative where possible.",
       "replacementSuggestion": "professional who assesses for detention",
       "ambiguous": false,
       "priority": 10,
@@ -58,12 +58,13 @@ export const glossaryData = {
       "term": "Employment and Support Allowance",
       "aliases": [
         "Employment and Support Allowance",
-        "ESA"
+        "ESA",
+        "new style esa"
       ],
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "benefit for people who cannot work because of illness or disability",
-      "shortExplanation": "Employment and Support Allowance (ESA) is a benefit for people whose health condition or disability limits their ability to work.",
+      "shortExplanation": "Employment and Support Allowance (ESA) is a benefit for people whose health condition or disability limits their ability to work. What to check: Check which group you have been placed in and whether it is 'new style' (based on National Insurance) or income-related. Citizens Advice can check you are getting the right amount.",
       "replacementSuggestion": "the sickness benefit",
       "ambiguous": false,
       "priority": 10,
@@ -84,7 +85,7 @@ export const glossaryData = {
       "category": "debt",
       "domain": "debt",
       "tinyExplanation": "formal agreement to pay what you can afford towards debts",
-      "shortExplanation": "An individual voluntary arrangement is a formal agreement, arranged by an insolvency practitioner, to pay what you can afford towards your debts over a set period.",
+      "shortExplanation": "An individual voluntary arrangement is a formal agreement, arranged by an insolvency practitioner, to pay what you can afford towards your debts over a set period. What to check: Get free, independent advice from StepChange or Citizens Advice before signing up to any IVA, as private companies may charge fees.",
       "replacementSuggestion": "formal agreement to repay what you can afford",
       "ambiguous": false,
       "priority": 10,
@@ -104,7 +105,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "benefit for people with a long-term health condition or disability",
-      "shortExplanation": "Personal Independence Payment (PIP) is a benefit for people with a long-term health condition or disability. It has a daily living part and a mobility part.",
+      "shortExplanation": "Personal Independence Payment (PIP) is a benefit for people with a long-term health condition or disability. It has a daily living part and a mobility part. What to check: Check how long your award lasts and the points you were given. If you disagree with the decision, you can ask for a mandatory reconsideration (check the letter for the deadline and current rules).",
       "replacementSuggestion": "the disability benefit",
       "ambiguous": false,
       "priority": 10,
@@ -125,7 +126,7 @@ export const glossaryData = {
       "category": "council",
       "domain": "council",
       "tinyExplanation": "extra council money that may help with rent",
-      "shortExplanation": "A discretionary housing payment is extra money from the council that may help with rent or housing costs. It is not guaranteed and usually lasts for a limited time.",
+      "shortExplanation": "A discretionary housing payment is extra money from the council that may help with rent or housing costs. It is not guaranteed and usually lasts for a limited time. What to check: These payments are usually temporary, so use the time to speak to Shelter or your council about a longer-term plan.",
       "replacementSuggestion": "extra council help with rent",
       "ambiguous": false,
       "priority": 10,
@@ -142,15 +143,42 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Released under investigation",
+      "aliases": [
+        "Released under investigation",
+        "RUI",
+        "released under investigation",
+        "under investigation"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "when the police let you go home without bail conditions or a return date while they carry",
+      "shortExplanation": "When the police let you go home without bail conditions or a return date while they carry on looking into a case. What to check: Keep your contact details up to date with your solicitor and the police. They will tell you later if the case is closed or if you are charged.",
+      "replacementSuggestion": "when the police let you go home without bail conditions or a return date while they carry",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police",
+        "custody",
+        "investigation"
+      ],
+      "contexts": [
+        "police",
+        "arrest",
+        "custody"
+      ]
+    },
+    {
       "term": "Notice of Seeking Possession",
       "aliases": [
         "Notice of Seeking Possession",
-        "notice seeking possession"
+        "notice seeking possession",
+        "NOSP"
       ],
       "category": "housing",
       "domain": "housing",
       "tinyExplanation": "formal warning that a landlord may ask the court to end your tenancy",
-      "shortExplanation": "A Notice of Seeking Possession is a formal warning from a landlord that they may ask the court for possession of the property. It does not by itself mean you must leave.",
+      "shortExplanation": "A Notice of Seeking Possession is a formal warning from a landlord that they may ask the court for possession of the property. It does not by itself mean you must leave. What to check: This is a warning, not an eviction date. Contact your housing officer immediately to agree a repayment plan and speak to Shelter.",
       "replacementSuggestion": "formal warning the landlord may go to court",
       "ambiguous": false,
       "priority": 10,
@@ -163,6 +191,46 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "House in Multiple Occupation",
+      "aliases": [
+        "House in Multiple Occupation",
+        "HMO"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a rented home shared by people from more than one household who share things like a",
+      "shortExplanation": "A rented home shared by people from more than one household who share things like a kitchen or bathroom. What to check: Landlords of larger HMOs need a special licence from the council and must meet stricter fire safety rules.",
+      "replacementSuggestion": "a rented home shared by people from more than one household who share things like a",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Performance improvement plan",
+      "aliases": [
+        "Performance improvement plan",
+        "PIP"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a written plan from your employer setting out targets to help you improve your work over",
+      "shortExplanation": "A written plan from your employer setting out targets to help you improve your work over a set time. What to check: Make sure the targets are clear, realistic, and that they offer you training or support. Keep copies of all feedback.",
+      "replacementSuggestion": "a written plan from your employer setting out targets to help you improve your work over",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
       "term": "limited capability for work",
       "aliases": [
         "limited capability for work",
@@ -171,7 +239,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "DWP accepts your health limits your ability to work",
-      "shortExplanation": "Limited capability for work means DWP accepts your health condition limits your ability to work.",
+      "shortExplanation": "Limited capability for work means DWP accepts your health condition limits your ability to work. What to check: Check if the letter says LCW (you may still need to do steps to prepare for work) or LCWRA (you do not have to do work-related activities). Check the current extra payment rules with Citizens Advice.",
       "replacementSuggestion": "DWP accepts your health limits your ability to work",
       "ambiguous": false,
       "priority": 10,
@@ -192,7 +260,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "assessment of how your health affects your ability to work",
-      "shortExplanation": "A Work Capability Assessment checks how your health condition affects your ability to work or do work-related activities.",
+      "shortExplanation": "A Work Capability Assessment checks how your health condition affects your ability to work or do work-related activities. What to check: Keep a copy of the form you filled in. You can ask to record the assessment or bring someone with you for support. Check GOV.UK or Citizens Advice for current guidance.",
       "replacementSuggestion": "assessment of how your health affects work",
       "ambiguous": false,
       "priority": 10,
@@ -244,6 +312,73 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Individual funding request",
+      "aliases": [
+        "Individual funding request",
+        "IFR"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a special request from your doctor asking the local NHS to pay for a treatment",
+      "shortExplanation": "A special request from your doctor asking the local NHS to pay for a treatment that is not normally funded, because your case is unusual. What to check: Your doctor handles the paperwork. Ask them how to appeal if the panel turns it down.",
+      "replacementSuggestion": "a special request from your doctor asking the local NHS to pay for a treatment",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Court of Protection deputy",
+      "aliases": [
+        "Court of Protection deputy"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "someone chosen by the Court of Protection to make decisions for a person who can no",
+      "shortExplanation": "Someone chosen by the Court of Protection to make decisions for a person who can no longer make them and does not have a Lasting Power of Attorney. What to check: A deputy must always act in the person's best interests and send regular reports to the Office of the Public Guardian.",
+      "replacementSuggestion": "someone chosen by the Court of Protection to make decisions for a person who can no",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "mandatory reconsideration",
+      "aliases": [
+        "mandatory reconsideration",
+        "MR",
+        "request a reconsideration"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the first step to challenge a benefit decision you think is wrong",
+      "shortExplanation": "The first step to challenge a benefit decision you think is wrong. A different person at the DWP looks at your claim again. What to check: You usually have one month from the date of the letter to ask (check current figure on the letter). Put your reasons in writing and send any extra proof you have. Citizens Advice can help.",
+      "replacementSuggestion": "the first step to challenge a benefit decision you think is wrong",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp",
+        "appeal"
+      ],
+      "contexts": [
+        "benefits",
+        "universal credit",
+        "pip",
+        "dwp"
+      ]
+    },
+    {
       "term": "assured shorthold tenancy",
       "aliases": [
         "assured shorthold tenancy",
@@ -252,7 +387,7 @@ export const glossaryData = {
       "category": "housing",
       "domain": "housing",
       "tinyExplanation": "the most common type of private rented tenancy",
-      "shortExplanation": "An assured shorthold tenancy is the most common type of private rented tenancy in England.",
+      "shortExplanation": "An assured shorthold tenancy is the most common type of private rented tenancy in England. What to check: Check that your deposit was protected in a government-approved scheme and that you were given gas safety and energy certificates.",
       "replacementSuggestion": "the usual private rented tenancy",
       "ambiguous": false,
       "priority": 10,
@@ -294,7 +429,7 @@ export const glossaryData = {
       "category": "police",
       "domain": "police",
       "tinyExplanation": "the service that decides whether to charge and prosecutes criminal cases",
-      "shortExplanation": "The Crown Prosecution Service (CPS) decides whether someone should be charged with a criminal offence and prosecutes cases in court.",
+      "shortExplanation": "The Crown Prosecution Service (CPS) decides whether someone should be charged with a criminal offence and prosecutes cases in court. What to check: The CPS is separate from the police. Your solicitor can track updates on their decision.",
       "replacementSuggestion": "the prosecution service",
       "ambiguous": false,
       "priority": 10,
@@ -306,6 +441,27 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Lasting Power of Attorney",
+      "aliases": [
+        "Lasting Power of Attorney",
+        "LPA"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a legal document where you choose someone you trust to make health or money decisions for",
+      "shortExplanation": "A legal document where you choose someone you trust to make health or money decisions for you if you ever become unable to make them yourself. What to check: There are two types: one for health and care, and one for property and finances. It must be registered with the Office of the Public Guardian before it can be used.",
+      "replacementSuggestion": "a legal document where you choose someone you trust to make health or money decisions for",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
       "term": "homelessness application",
       "aliases": [
         "homelessness application",
@@ -314,7 +470,7 @@ export const glossaryData = {
       "category": "council",
       "domain": "council",
       "tinyExplanation": "asking the council for help because you are homeless or may lose your home",
-      "shortExplanation": "A homelessness application is asking the council for help because you are homeless or threatened with homelessness. The council must look into your situation.",
+      "shortExplanation": "A homelessness application is asking the council for help because you are homeless or threatened with homelessness. The council must look into your situation. What to check: The council should give you a 'Personalised Housing Plan' setting out what steps both you and they will take. Shelter can give free advice on your rights.",
       "replacementSuggestion": "asking the council for homelessness help",
       "ambiguous": false,
       "priority": 10,
@@ -353,7 +509,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "a change in your life that may affect your benefit",
-      "shortExplanation": "A change of circumstances is a change such as moving home, starting work or someone moving in or out, which may affect how much benefit you get.",
+      "shortExplanation": "A change of circumstances is a change such as moving home, starting work or someone moving in or out, which may affect how much benefit you get. What to check: Report changes as soon as they happen in your online account or by phone. Keep a note of the date you told them.",
       "replacementSuggestion": "a change that may affect your benefit",
       "ambiguous": false,
       "priority": 10,
@@ -375,7 +531,7 @@ export const glossaryData = {
       "category": "council",
       "domain": "council",
       "tinyExplanation": "short-term housing provided while longer-term housing is sorted out",
-      "shortExplanation": "Temporary accommodation is short-term housing, such as a hostel or flat, provided while longer-term housing is arranged.",
+      "shortExplanation": "Temporary accommodation is short-term housing, such as a hostel or flat, provided while longer-term housing is arranged. What to check: Check how much rent or service charge you need to pay and claim Housing Benefit or Universal Credit if you need help paying for it. If the place is unsafe, tell the council in writing and contact Shelter.",
       "replacementSuggestion": "short-term housing",
       "ambiguous": false,
       "priority": 10,
@@ -409,12 +565,13 @@ export const glossaryData = {
     {
       "term": "interview under caution",
       "aliases": [
-        "interview under caution"
+        "interview under caution",
+        "IUC"
       ],
       "category": "police",
       "domain": "police",
       "tinyExplanation": "formal police questioning after the caution warning",
-      "shortExplanation": "An interview under caution is formal police questioning after you have been given the caution warning. You are entitled to free legal advice.",
+      "shortExplanation": "An interview under caution is formal police questioning after you have been given the caution warning. You are entitled to free legal advice. What to check: Even if it is 'voluntary', you have the right to a free solicitor before and during the interview. Never feel rushed to go without advice.",
       "replacementSuggestion": "formal police questioning",
       "ambiguous": false,
       "priority": 10,
@@ -443,6 +600,25 @@ export const glossaryData = {
       ],
       "contexts": [
         "employment"
+      ]
+    },
+    {
+      "term": "Deduction from benefits",
+      "aliases": [
+        "Deduction from benefits"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "when the council asks the DWP to take small regular amounts straight from your benefit",
+      "shortExplanation": "When the council asks the DWP to take small regular amounts straight from your benefit payments to pay off unpaid Council Tax. What to check: Check your benefit statement to see how much is being taken. If it causes hardship, speak to Citizens Advice or StepChange.",
+      "replacementSuggestion": "when the council asks the DWP to take small regular amounts straight from your benefit",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
       ]
     },
     {
@@ -483,7 +659,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "the PIP part for everyday tasks",
-      "shortExplanation": "The daily living component is the part of PIP for help with everyday tasks such as washing, dressing, cooking and taking medication.",
+      "shortExplanation": "The daily living component is the part of PIP for help with everyday tasks such as washing, dressing, cooking and taking medication. What to check: Check the points breakdown in the letter to make sure it covers all the tasks you struggle with safely and repeatedly.",
       "replacementSuggestion": "the PIP part for everyday tasks",
       "ambiguous": false,
       "priority": 10,
@@ -499,12 +675,13 @@ export const glossaryData = {
       "term": "attachment of earnings",
       "aliases": [
         "attachment of earnings",
-        "attachment of earnings order"
+        "attachment of earnings order",
+        "AOE"
       ],
       "category": "council",
       "domain": "council",
       "tinyExplanation": "money taken from your wages to pay a debt",
-      "shortExplanation": "An attachment of earnings means money is taken directly from your wages by your employer to pay a debt such as council tax arrears.",
+      "shortExplanation": "An attachment of earnings means money is taken directly from your wages by your employer to pay a debt such as council tax arrears. What to check: Check your payslip to make sure they are taking the right percentage. If it leaves you unable to afford essentials, contact the council to ask for a different arrangement.",
       "replacementSuggestion": "money taken from your wages to pay the debt",
       "ambiguous": false,
       "priority": 10,
@@ -538,15 +715,77 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Single person discount",
+      "aliases": [
+        "Single person discount",
+        "SPD"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "a discount off your Council Tax bill if you are the only adult living in your home",
+      "shortExplanation": "A discount off your Council Tax bill if you are the only adult living in your home. What to check: Tell the council if another adult moves in or out, or if someone turns 18, so you do not build up arrears.",
+      "replacementSuggestion": "a discount off your Council Tax bill if you are the only adult living in your home",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "High Court enforcement",
+      "aliases": [
+        "High Court enforcement",
+        "writ of control",
+        "HCEO"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "when a larger debt is moved up to the High Court so private enforcement officers can",
+      "shortExplanation": "When a larger debt is moved up to the High Court so private enforcement officers can collect it. Their fees are higher than County Court bailiffs. What to check: Do not let them inside your home if they visit. Contact StepChange or Citizens Advice immediately to ask about pausing the writ.",
+      "replacementSuggestion": "when a larger debt is moved up to the High Court so private enforcement officers can",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Constructive dismissal",
+      "aliases": [
+        "Constructive dismissal"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "when your employer breaks your contract so badly that you feel forced to resign",
+      "shortExplanation": "When your employer breaks your contract so badly that you feel forced to resign. What to check: Do not resign in a rush without getting advice from Acas, a union, or a solicitor first, as these claims can be hard to prove.",
+      "replacementSuggestion": "when your employer breaks your contract so badly that you feel forced to resign",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
       "term": "council tax reduction",
       "aliases": [
         "council tax reduction",
-        "council tax support"
+        "council tax support",
+        "CTR",
+        "CTS"
       ],
       "category": "council",
       "domain": "council",
       "tinyExplanation": "discount on council tax for people on a low income",
-      "shortExplanation": "Council tax reduction is a discount on your council tax bill if you are on a low income. Each council runs its own scheme.",
+      "shortExplanation": "Council tax reduction is a discount on your council tax bill if you are on a low income. Each council runs its own scheme. What to check: Universal Credit does not automatically include Council Tax Reduction. You must apply directly to your local council.",
       "replacementSuggestion": "discount on council tax",
       "ambiguous": false,
       "priority": 10,
@@ -574,6 +813,70 @@ export const glossaryData = {
       ],
       "contexts": [
         "debt"
+      ]
+    },
+    {
+      "term": "Council tax exemption",
+      "aliases": [
+        "Council tax exemption"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "when a home does not have to pay Council Tax at all",
+      "shortExplanation": "When a home does not have to pay Council Tax at all, for example if everyone living there is a full-time student or it is empty for certain reasons. What to check: Check the dates the exemption starts and ends so you are not surprised when bills start again.",
+      "replacementSuggestion": "when a home does not have to pay Council Tax at all",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "Conditional discharge",
+      "aliases": [
+        "Conditional discharge"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a court decision where you do not get punished right away",
+      "shortExplanation": "A court decision where you do not get punished right away, as long as you do not commit another offence for a set length of time. What to check: If you commit another offence during that time, you can be punished for both offences.",
+      "replacementSuggestion": "a court decision where you do not get punished right away",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "disciplinary hearing",
+      "aliases": [
+        "disciplinary hearing",
+        "disciplinary meeting",
+        "disciplinary process"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a formal meeting where your employer discusses a concern about your conduct or work and",
+      "shortExplanation": "A formal meeting where your employer discusses a concern about your conduct or work and decides whether to give you a warning or dismiss you. What to check: You have the right to see the evidence beforehand and to bring a work colleague or trade union representative with you.",
+      "replacementSuggestion": "a formal meeting where your employer discusses a concern about your conduct or work and",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "employment",
+        "workplace",
+        "disciplinary"
+      ],
+      "contexts": [
+        "employment",
+        "employer",
+        "workplace"
       ]
     },
     {
@@ -649,12 +952,13 @@ export const glossaryData = {
       "term": "letter before action",
       "aliases": [
         "letter before action",
-        "letter before claim"
+        "letter before claim",
+        "LBA"
       ],
       "category": "debt",
       "domain": "debt",
       "tinyExplanation": "final warning letter before court action",
-      "shortExplanation": "A letter before action is a formal warning that court action may be started if a debt or dispute is not sorted out by a deadline.",
+      "shortExplanation": "A letter before action is a formal warning that court action may be started if a debt or dispute is not sorted out by a deadline. What to check: Do not ignore this letter. Check the deadline to reply and speak to Citizens Advice or StepChange straight away.",
       "replacementSuggestion": "final warning before court action",
       "ambiguous": false,
       "priority": 10,
@@ -693,7 +997,7 @@ export const glossaryData = {
       "category": "employment",
       "domain": "employment",
       "tinyExplanation": "legal agreement to end employment or settle a dispute, usually for a payment",
-      "shortExplanation": "A settlement agreement is a legal agreement, usually to end employment or settle a dispute in return for a payment. You normally give up the right to bring tribunal claims, and you should take independent legal advice before signing.",
+      "shortExplanation": "A settlement agreement is a legal agreement, usually to end employment or settle a dispute in return for a payment. You normally give up the right to bring tribunal claims, and you should take independent legal advice before signing. What to check: You MUST get advice from an independent lawyer before signing it — your employer usually pays for this advice.",
       "replacementSuggestion": "legal agreement to settle and give up claims",
       "ambiguous": false,
       "priority": 10,
@@ -704,6 +1008,136 @@ export const glossaryData = {
       "contexts": [
         "employment",
         "legal"
+      ]
+    },
+    {
+      "term": "Attendance Allowance",
+      "aliases": [
+        "Attendance Allowance"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a benefit for people over State Pension age who need extra help or supervision because of",
+      "shortExplanation": "A benefit for people over State Pension age who need extra help or supervision because of a physical or mental health condition. What to check: You do not have to actually have a carer to get it — it is based on the help you need. Check whether it entitles you to extra Pension Credit.",
+      "replacementSuggestion": "a benefit for people over State Pension age who need extra help or supervision because of",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Antisocial behaviour",
+      "aliases": [
+        "Antisocial behaviour",
+        "anti-social behaviour",
+        "ASB"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "behaviour that causes harassment, alarm, or distress to others",
+      "shortExplanation": "Behaviour that causes harassment, alarm, or distress to others, like loud noise late at night or intimidating people. What to check: Keep notes if you are experiencing or wrongly accused of this, and ask your council or Citizens Advice about your options.",
+      "replacementSuggestion": "behaviour that causes harassment, alarm, or distress to others",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Restrictive covenant",
+      "aliases": [
+        "Restrictive covenant"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a rule in your contract that tries to stop you from working for a competitor or",
+      "shortExplanation": "A rule in your contract that tries to stop you from working for a competitor or contacting old clients for a set time after you leave. What to check: Not all restrictive covenants can be enforced — they have to be reasonable. Get advice from a solicitor or Citizens Advice if you are worried.",
+      "replacementSuggestion": "a rule in your contract that tries to stop you from working for a competitor or",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Capability procedure",
+      "aliases": [
+        "Capability procedure"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a formal process an employer uses if they think you are struggling to do your job because",
+      "shortExplanation": "A formal process an employer uses if they think you are struggling to do your job because of your skills or your health. What to check: If your struggle is linked to a health condition or disability, your employer should consider reasonable adjustments to help you.",
+      "replacementSuggestion": "a formal process an employer uses if they think you are struggling to do your job because",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Claimant commitment",
+      "aliases": [
+        "Claimant commitment",
+        "claimant commitment",
+        "UC commitment",
+        "work search requirements"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the agreement you make with the DWP that lists what you must do to get your benefit",
+      "shortExplanation": "The agreement you make with the DWP that lists what you must do to get your benefit, like applying for jobs or attending meetings. What to check: Read it carefully. If something in it is impossible because of your health, childcare, or caring duties, ask your work coach to change it.",
+      "replacementSuggestion": "the agreement you make with the DWP that lists what you must do to get your benefit",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp",
+        "universal-credit"
+      ],
+      "contexts": [
+        "benefits",
+        "universal credit",
+        "work coach"
+      ]
+    },
+    {
+      "term": "Pre-action protocol",
+      "aliases": [
+        "Pre-action protocol",
+        "pre-action protocol",
+        "pre action protocol"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "rules a lender must follow before taking you to court for a debt",
+      "shortExplanation": "Rules a lender must follow before taking you to court for a debt, including giving you time to reply and get advice. What to check: Fill in the reply form carefully and ask for proof of the debt if you are unsure. Get free advice from StepChange or Citizens Advice before sending it back.",
+      "replacementSuggestion": "rules a lender must follow before taking you to court for a debt",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt",
+        "legal",
+        "courts"
+      ],
+      "contexts": [
+        "debt",
+        "legal",
+        "courts"
       ]
     },
     {
@@ -784,6 +1218,84 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Council tax banding",
+      "aliases": [
+        "Council tax banding",
+        "council tax band"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "the letter group (from A to H in England) your home is put in to decide how much Council",
+      "shortExplanation": "The letter group (from A to H in England) your home is put in to decide how much Council Tax you pay. What to check: If you think your home is in the wrong band, you can ask the Valuation Office Agency (England/Wales) to check it. Keep paying your bill while they look into it.",
+      "replacementSuggestion": "the letter group (from A to H in England) your home is put in to decide how much Council",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "Selective licensing",
+      "aliases": [
+        "Selective licensing"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a scheme where a council requires private landlords in a certain area to hold a licence",
+      "shortExplanation": "A scheme where a council requires private landlords in a certain area to hold a licence to rent out homes, to help keep housing safe. What to check: You can check on your council's website whether your landlord holds a valid licence.",
+      "replacementSuggestion": "a scheme where a council requires private landlords in a certain area to hold a licence",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Employment tribunal",
+      "aliases": [
+        "Employment tribunal"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "an independent court that deals with workplace disputes, like unpaid wages, discrimination",
+      "shortExplanation": "An independent court that deals with workplace disputes, like unpaid wages, discrimination, or unfair dismissal. What to check: It is free to apply to an employment tribunal. Keep copies of all emails, contracts, and letters as evidence.",
+      "replacementSuggestion": "an independent court that deals with workplace disputes, like unpaid wages, discrimination",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Court of Protection",
+      "aliases": [
+        "Court of Protection"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a special court in England and Wales that makes decisions on money or care for people who",
+      "shortExplanation": "A special court in England and Wales that makes decisions on money or care for people who do not have the mental capacity to make those decisions themselves. What to check: Check GOV.UK for plain-English guides on how the Court of Protection works and what fees may apply.",
+      "replacementSuggestion": "a special court in England and Wales that makes decisions on money or care for people who",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
       "term": "mobility component",
       "aliases": [
         "mobility component"
@@ -791,7 +1303,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "the PIP part for getting around",
-      "shortExplanation": "The mobility component is the part of PIP for help with getting around and going out.",
+      "shortExplanation": "The mobility component is the part of PIP for help with getting around and going out. What to check: Check whether it is the 'standard' or 'enhanced' rate. The enhanced rate can also help you get a Blue Badge or a Motability car.",
       "replacementSuggestion": "the PIP part for getting around",
       "ambiguous": false,
       "priority": 10,
@@ -811,7 +1323,7 @@ export const glossaryData = {
       "category": "debt",
       "domain": "debt",
       "tinyExplanation": "court authority for bailiffs to take goods for a debt",
-      "shortExplanation": "A warrant of control is court authority allowing enforcement agents to take goods to pay a debt.",
+      "shortExplanation": "A warrant of control is court authority allowing enforcement agents to take goods to pay a debt. What to check: You can ask the court to pause the warrant (called 'suspending' it) if you offer an affordable monthly payment. Speak to StepChange or Citizens Advice quickly.",
       "replacementSuggestion": "court authority for bailiffs to take goods",
       "ambiguous": false,
       "priority": 10,
@@ -831,7 +1343,7 @@ export const glossaryData = {
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "the court that deals with most criminal cases first",
-      "shortExplanation": "The magistrates' court is where most criminal cases start, and where matters such as council tax liability orders are dealt with.",
+      "shortExplanation": "The magistrates' court is where most criminal cases start, and where matters such as council tax liability orders are dealt with. What to check: Arrive early, dress tidily, and bring your letter. You can ask to speak to the duty solicitor on the day if you do not have a lawyer.",
       "replacementSuggestion": "the magistrates' court",
       "ambiguous": false,
       "priority": 10,
@@ -847,6 +1359,183 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Valuation tribunal",
+      "aliases": [
+        "Valuation tribunal"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "an independent group that looks at appeals about your Council Tax band or whether you",
+      "shortExplanation": "An independent group that looks at appeals about your Council Tax band or whether you should get a discount. What to check: Check the deadline on the letter (check current figure on GOV.UK). It is free to appeal.",
+      "replacementSuggestion": "an independent group that looks at appeals about your Council Tax band or whether you",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "Deposit protection",
+      "aliases": [
+        "Deposit protection",
+        "tenancy deposit scheme",
+        "DPS"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a legal rule requiring private landlords to keep your tenancy deposit safe in a",
+      "shortExplanation": "A legal rule requiring private landlords to keep your tenancy deposit safe in a government-approved scheme until you move out. What to check: Keep the certificate safe. You will need it if you disagree with any money your landlord tries to take from your deposit at the end of the tenancy.",
+      "replacementSuggestion": "a legal rule requiring private landlords to keep your tenancy deposit safe in a",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Absolute discharge",
+      "aliases": [
+        "Absolute discharge"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a court decision where you are found guilty, but the court decides no punishment is needed",
+      "shortExplanation": "A court decision where you are found guilty, but the court decides no punishment is needed. What to check: The matter is finished and you do not have to pay a fine, though the conviction is still on record.",
+      "replacementSuggestion": "a court decision where you are found guilty, but the court decides no punishment is needed",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Suspended sentence",
+      "aliases": [
+        "Suspended sentence"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a prison sentence that you do not have to serve right away",
+      "shortExplanation": "A prison sentence that you do not have to serve right away, as long as you stay out of trouble and follow court rules for a set period. What to check: If you break the rules or commit another offence during that time, you could be sent to prison.",
+      "replacementSuggestion": "a prison sentence that you do not have to serve right away",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Early conciliation",
+      "aliases": [
+        "Early conciliation"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a free service run by Acas that tries to help you and your employer sort out a workplace",
+      "shortExplanation": "A free service run by Acas that tries to help you and your employer sort out a workplace problem without having to go to a tribunal. What to check: Starting early conciliation usually pauses the deadline for making a tribunal claim. Check current deadlines on the Acas website.",
+      "replacementSuggestion": "a free service run by Acas that tries to help you and your employer sort out a workplace",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Statutory Sick Pay",
+      "aliases": [
+        "Statutory Sick Pay",
+        "SSP"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "the minimum amount your employer must pay you by law",
+      "shortExplanation": "The minimum amount your employer must pay you by law if you are too ill to work and meet the basic rules. What to check: Check your contract to see if your employer pays extra 'company sick pay'. Check GOV.UK for current SSP rules and rates.",
+      "replacementSuggestion": "the minimum amount your employer must pay you by law",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Section 21 notice",
+      "aliases": [
+        "Section 21 notice",
+        "section 21",
+        "s21",
+        "no-fault eviction",
+        "s21 notice",
+        "no fault notice"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a formal notice from a private landlord in England asking you to leave your home without",
+      "shortExplanation": "A formal notice from a private landlord in England asking you to leave your home without giving a reason. Note: law changes may affect whether Section 21 is still in use — check current Shelter or GOV.UK guidance. What to check: You do NOT have to leave on the date written on the notice — only a court bailiff can make you leave. Contact Shelter or your council right away to check if the notice is valid.",
+      "replacementSuggestion": "a formal notice from a private landlord in England asking you to leave your home without",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy",
+        "eviction"
+      ],
+      "contexts": [
+        "housing",
+        "landlord",
+        "rent",
+        "tenant"
+      ]
+    },
+    {
+      "term": "Enforcement agent",
+      "aliases": [
+        "Enforcement agent",
+        "enforcement agent",
+        "bailiff",
+        "bailiffs",
+        "certificated enforcement agent"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "a person (often called a bailiff) hired by the council to collect unpaid debts",
+      "shortExplanation": "A person (often called a bailiff) hired by the council to collect unpaid debts. They can add fees to what you owe. What to check: You do not have to let them inside your home for unpaid Council Tax unless they have been let in before. Keep doors locked and get free advice from Citizens Advice or StepChange.",
+      "replacementSuggestion": "a person (often called a bailiff) hired by the council to collect unpaid debts",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "council",
+        "debt",
+        "enforcement"
+      ],
+      "contexts": [
+        "council",
+        "debt",
+        "housing",
+        "council tax",
+        "court"
+      ]
+    },
+    {
       "term": "assessment period",
       "aliases": [
         "assessment period"
@@ -854,7 +1543,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "the monthly period used to work out your Universal Credit",
-      "shortExplanation": "An assessment period is the month DWP uses to work out how much Universal Credit to pay you.",
+      "shortExplanation": "An assessment period is the month DWP uses to work out how much Universal Credit to pay you. What to check: Check the dates carefully. If you get paid twice by your employer in one assessment period, your Universal Credit might drop that month.",
       "replacementSuggestion": "the month used to work out your payment",
       "ambiguous": false,
       "priority": 10,
@@ -915,7 +1604,7 @@ export const glossaryData = {
       "category": "debt",
       "domain": "debt",
       "tinyExplanation": "a way to write off debts if you have little money or property",
-      "shortExplanation": "A debt relief order is a formal way to deal with debts if you have little spare income, few assets and debts below a set limit. Most debts are written off after a year if your situation does not improve.",
+      "shortExplanation": "A debt relief order is a formal way to deal with debts if you have little spare income, few assets and debts below a set limit. Most debts are written off after a year if your situation does not improve. What to check: You must apply through an approved debt adviser (not directly). Check GOV.UK for current debt and income limits.",
       "replacementSuggestion": "formal debt write-off for people with little money",
       "ambiguous": false,
       "priority": 10,
@@ -934,7 +1623,7 @@ export const glossaryData = {
       "category": "police",
       "domain": "police",
       "tinyExplanation": "person who supports a vulnerable person or child in police custody",
-      "shortExplanation": "An appropriate adult supports a child or vulnerable person in police custody and helps make sure they understand what is happening.",
+      "shortExplanation": "An appropriate adult supports a child or vulnerable person in police custody and helps make sure they understand what is happening. What to check: The appropriate adult is not a lawyer — you still have the right to a free solicitor as well.",
       "replacementSuggestion": "support person in police custody",
       "ambiguous": false,
       "priority": 10,
@@ -953,7 +1642,7 @@ export const glossaryData = {
       "category": "mental health",
       "domain": "mental health",
       "tinyExplanation": "the law about detention and treatment for mental disorder",
-      "shortExplanation": "The Mental Health Act is the law that sets out when someone can be detained in hospital for assessment or treatment for a mental disorder, and the rights they have.",
+      "shortExplanation": "The Mental Health Act is the law that sets out when someone can be detained in hospital for assessment or treatment for a mental disorder, and the rights they have. What to check: Mind and Rethink Mental Illness have clear, free guides explaining every section of the Act.",
       "replacementSuggestion": "the law on detention for mental health treatment",
       "ambiguous": false,
       "priority": 10,
@@ -966,6 +1655,47 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Carer's Allowance",
+      "aliases": [
+        "Carer's Allowance",
+        "carers allowance"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a benefit for people who spend a lot of time each week caring for someone who gets",
+      "shortExplanation": "A benefit for people who spend a lot of time each week caring for someone who gets certain disability benefits. What to check: Be aware that Carer's Allowance can affect other benefits the person you care for gets. Always check with Citizens Advice or Carers UK before claiming.",
+      "replacementSuggestion": "a benefit for people who spend a lot of time each week caring for someone who gets",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Allocation scheme",
+      "aliases": [
+        "Allocation scheme",
+        "housing register"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "the council's written rules for deciding who can join the waiting list for council or",
+      "shortExplanation": "The council's written rules for deciding who can join the waiting list for council or housing association homes and who gets priority. What to check: Check which priority band you were placed in. If your health or housing situation gets worse, tell them immediately so they can re-check your band.",
+      "replacementSuggestion": "the council's written rules for deciding who can join the waiting list for council or",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
       "term": "possession order",
       "aliases": [
         "possession order"
@@ -973,7 +1703,7 @@ export const glossaryData = {
       "category": "housing",
       "domain": "housing",
       "tinyExplanation": "court order saying a landlord can take back a property",
-      "shortExplanation": "A possession order is a court order saying a landlord can take back a property. The date and terms in the order matter.",
+      "shortExplanation": "A possession order is a court order saying a landlord can take back a property. The date and terms in the order matter. What to check: Check if it is 'outright' (giving a date to leave) or 'suspended' (you can stay as long as you keep paying what the judge ordered). Contact Shelter right away.",
       "replacementSuggestion": "court order to take back the property",
       "ambiguous": false,
       "priority": 10,
@@ -1022,7 +1752,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "the main benefit for people on a low income or out of work",
-      "shortExplanation": "Universal Credit is the main benefit for people on a low income or out of work. It is usually paid monthly.",
+      "shortExplanation": "Universal Credit is the main benefit for people on a low income or out of work. It is usually paid monthly. What to check: Check your online Universal Credit journal for the full breakdown of how your payment was worked out. If anything looks wrong, leave a message in your journal or speak to Citizens Advice.",
       "replacementSuggestion": "the main low-income benefit",
       "ambiguous": false,
       "priority": 10,
@@ -1058,12 +1788,13 @@ export const glossaryData = {
       "term": "Section 8 notice",
       "aliases": [
         "Section 8 notice",
-        "section 8"
+        "section 8",
+        "s8"
       ],
       "category": "housing",
       "domain": "housing",
       "tinyExplanation": "landlord notice relying on a legal ground to end a tenancy",
-      "shortExplanation": "A Section 8 notice is a landlord notice that relies on a legal ground, such as rent arrears, to ask the court to end a tenancy.",
+      "shortExplanation": "A Section 8 notice is a landlord notice that relies on a legal ground, such as rent arrears, to ask the court to end a tenancy. What to check: Check the 'grounds' (reasons) listed on the notice. You do not have to move out on the notice date — only a court can order an eviction. Get advice from Shelter immediately.",
       "replacementSuggestion": "landlord notice based on a legal ground",
       "ambiguous": false,
       "priority": 10,
@@ -1083,7 +1814,7 @@ export const glossaryData = {
       "category": "employment",
       "domain": "employment",
       "tinyExplanation": "very serious wrongdoing at work that can lead to dismissal without notice",
-      "shortExplanation": "Gross misconduct means very serious wrongdoing at work, such as theft or violence, which can lead to dismissal without notice if proved.",
+      "shortExplanation": "Gross misconduct means very serious wrongdoing at work, such as theft or violence, which can lead to dismissal without notice if proved. What to check: Your employer must still investigate fairly and hold a meeting before firing you. You can bring a colleague or union rep.",
       "replacementSuggestion": "very serious wrongdoing at work",
       "ambiguous": false,
       "priority": 10,
@@ -1102,7 +1833,7 @@ export const glossaryData = {
       "category": "employment",
       "domain": "employment",
       "tinyExplanation": "being sacked in a way the law says is unfair",
-      "shortExplanation": "Unfair dismissal means being sacked for an unfair reason or without a fair process. Claims usually go to an employment tribunal and have strict deadlines.",
+      "shortExplanation": "Unfair dismissal means being sacked for an unfair reason or without a fair process. Claims usually go to an employment tribunal and have strict deadlines. What to check: There are strict time limits to make a claim — contact Acas right away (check current qualifying period and deadline rules on GOV.UK or Acas).",
       "replacementSuggestion": "being sacked unfairly",
       "ambiguous": false,
       "priority": 10,
@@ -1142,7 +1873,7 @@ export const glossaryData = {
       "category": "mental health",
       "domain": "mental health",
       "tinyExplanation": "a family member with specific rights under the Mental Health Act",
-      "shortExplanation": "A nearest relative is a family member who has specific rights under the Mental Health Act, such as being informed and in some cases asking for discharge.",
+      "shortExplanation": "A nearest relative is a family member who has specific rights under the Mental Health Act, such as being informed and in some cases asking for discharge. What to check: Mind explains who counts as the nearest relative and how this can be changed if needed.",
       "replacementSuggestion": "family member with Mental Health Act rights",
       "ambiguous": false,
       "priority": 10,
@@ -1152,6 +1883,70 @@ export const glossaryData = {
       ],
       "contexts": [
         "mental health"
+      ]
+    },
+    {
+      "term": "Victim surcharge",
+      "aliases": [
+        "Victim surcharge"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "an extra fee added by law to most criminal sentences to help fund support services for",
+      "shortExplanation": "An extra fee added by law to most criminal sentences to help fund support services for victims of crime. What to check: This is automatically added to most fines and orders; you will pay it along with your fine.",
+      "replacementSuggestion": "an extra fee added by law to most criminal sentences to help fund support services for",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Custody sergeant",
+      "aliases": [
+        "Custody sergeant",
+        "custody officer"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "the police officer in charge of looking after your welfare and making sure your rights",
+      "shortExplanation": "The police officer in charge of looking after your welfare and making sure your rights are followed while you are at the police station. What to check: You can ask the custody sergeant for a solicitor, a doctor, or an interpreter if you need one.",
+      "replacementSuggestion": "the police officer in charge of looking after your welfare and making sure your rights",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "liability order",
+      "aliases": [
+        "liability order",
+        "council tax liability order"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "permission from a court that lets the council use stronger ways to collect unpaid Council",
+      "shortExplanation": "Permission from a court that lets the council use stronger ways to collect unpaid Council Tax, like taking money from your wages or sending bailiffs. What to check: Contact the council immediately to set up a payment plan before they pass it to enforcement agents. Speak to StepChange or Citizens Advice for free help.",
+      "replacementSuggestion": "permission from a court that lets the council use stronger ways to collect unpaid Council",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council",
+        "council-tax",
+        "debt"
+      ],
+      "contexts": [
+        "council",
+        "local authority",
+        "council tax"
       ]
     },
     {
@@ -1187,7 +1982,7 @@ export const glossaryData = {
       "category": "council",
       "domain": "council",
       "tinyExplanation": "benefit that helps pay rent",
-      "shortExplanation": "Housing Benefit is a benefit, usually paid by the council, that helps people on a low income pay their rent.",
+      "shortExplanation": "Housing Benefit is a benefit, usually paid by the council, that helps people on a low income pay their rent. What to check: If your Housing Benefit does not cover your full rent, ask your council about a Discretionary Housing Payment.",
       "replacementSuggestion": "benefit that helps pay rent",
       "ambiguous": false,
       "priority": 10,
@@ -1230,7 +2025,7 @@ export const glossaryData = {
       "category": "housing",
       "domain": "housing",
       "tinyExplanation": "a tenancy with stronger protection against eviction",
-      "shortExplanation": "An assured tenancy gives stronger protection against eviction than an assured shorthold tenancy; a landlord usually needs a legal ground.",
+      "shortExplanation": "An assured tenancy gives stronger protection against eviction than an assured shorthold tenancy; a landlord usually needs a legal ground. What to check: Keep your rent up to date and read your tenancy handbook so you know your repair rights.",
       "replacementSuggestion": "a tenancy with stronger eviction protection",
       "ambiguous": false,
       "priority": 10,
@@ -1251,7 +2046,7 @@ export const glossaryData = {
       "category": "debt",
       "domain": "debt",
       "tinyExplanation": "60 days where most creditors must pause enforcement and freeze interest",
-      "shortExplanation": "Breathing Space is a scheme giving most people in problem debt 60 days where creditors must pause enforcement and freeze most interest and charges while debt advice is arranged.",
+      "shortExplanation": "Breathing Space is a scheme giving most people in problem debt 60 days where creditors must pause enforcement and freeze most interest and charges while debt advice is arranged. What to check: You can only apply through a regulated debt adviser (like StepChange or Citizens Advice). Keep paying your essential ongoing bills during this time.",
       "replacementSuggestion": "60-day pause on debt enforcement",
       "ambiguous": false,
       "priority": 10,
@@ -1263,6 +2058,212 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Advance payment",
+      "aliases": [
+        "Advance payment",
+        "uc advance"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a loan from the DWP while you wait for your first Universal Credit payment",
+      "shortExplanation": "A loan from the DWP while you wait for your first Universal Credit payment. You have to pay it back out of your future payments. What to check: Remember this is a loan, not extra free money. If the repayments are too high to live on, ask the DWP if they can pause or reduce them.",
+      "replacementSuggestion": "a loan from the DWP while you wait for your first Universal Credit payment",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Housing bidding",
+      "aliases": [
+        "Housing bidding",
+        "choice-based lettings"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "applying for available council or housing association homes online",
+      "shortExplanation": "Applying for available council or housing association homes online. It does not mean paying money — it just means saying 'I would like this home'. What to check: Check how often new homes are advertised (usually weekly) and make sure you keep logging in so your account stays active.",
+      "replacementSuggestion": "applying for available council or housing association homes online",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "Witness summons",
+      "aliases": [
+        "Witness summons"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a court order telling someone they must come to court to give evidence as a witness",
+      "shortExplanation": "A court order telling someone they must come to court to give evidence as a witness. What to check: You must attend. Contact the Witness Service (run by Citizens Advice) if you feel nervous or need help getting there.",
+      "replacementSuggestion": "a court order telling someone they must come to court to give evidence as a witness",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Criminal record",
+      "aliases": [
+        "Criminal record"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "an official record of convictions or cautions kept by the police",
+      "shortExplanation": "An official record of convictions or cautions kept by the police. Some jobs ask to check it. What to check: Unlock is a UK charity that gives free, clear advice on when you have to tell employers about a record.",
+      "replacementSuggestion": "an official record of convictions or cautions kept by the police",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Community order",
+      "aliases": [
+        "Community order"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a punishment carried out outside prison, such as unpaid work, attending probation meetings",
+      "shortExplanation": "A punishment carried out outside prison, such as unpaid work, attending probation meetings, or a curfew. What to check: Attend every appointment with the Probation Service. Missing meetings can bring you back to court.",
+      "replacementSuggestion": "a punishment carried out outside prison, such as unpaid work, attending probation meetings",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Dispersal order",
+      "aliases": [
+        "Dispersal order"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "a temporary police instruction telling people to leave a specific area and not come back",
+      "shortExplanation": "A temporary police instruction telling people to leave a specific area and not come back for a short time. What to check: Follow the direction to leave the area — ignoring it is an offence.",
+      "replacementSuggestion": "a temporary police instruction telling people to leave a specific area and not come back",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Stop and search",
+      "aliases": [
+        "Stop and search"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "when a police officer stops you in public and checks your clothes or bags because they",
+      "shortExplanation": "When a police officer stops you in public and checks your clothes or bags because they have a reason to look for something like weapons or stolen items. What to check: The officer should tell you why you are being stopped and give you a written record. If you felt treated unfairly, you can make a complaint to the police force or the IOPC.",
+      "replacementSuggestion": "when a police officer stops you in public and checks your clothes or bags because they",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Care assessment",
+      "aliases": [
+        "Care assessment",
+        "needs assessment",
+        "assessment"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a meeting or check where health or social care staff talk with you about what help you",
+      "shortExplanation": "A meeting or check where health or social care staff talk with you about what help you need to stay safe and well. What to check: Write down the things you struggle with on a bad day, not just a good day. You can ask a friend or family member to join you.",
+      "replacementSuggestion": "a meeting or check where health or social care staff talk with you about what help you",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Mental capacity",
+      "aliases": [
+        "Mental capacity"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "being able to understand, remember, weigh up information",
+      "shortExplanation": "Being able to understand, remember, weigh up information, and tell others your decision about a specific choice at that time. What to check: Someone is assumed to have capacity unless shown otherwise. You can still have capacity to make small daily choices even if you struggle with bigger ones.",
+      "replacementSuggestion": "being able to understand, remember, weigh up information",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "default notice",
+      "aliases": [
+        "default notice",
+        "notice of default"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a formal warning letter from a lender saying you have missed payments and they will close",
+      "shortExplanation": "A formal warning letter from a lender saying you have missed payments and they will close your account or take further action if you do not catch up soon. What to check: Check the deadline to catch up (check current figure on the letter). A default stays on your credit file for several years. Contact StepChange for free debt advice.",
+      "replacementSuggestion": "a formal warning letter from a lender saying you have missed payments and they will close",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt",
+        "credit",
+        "arrears"
+      ],
+      "contexts": [
+        "debt",
+        "creditor",
+        "loan",
+        "credit card"
+      ]
+    },
+    {
       "term": "work allowance",
       "aliases": [
         "work allowance"
@@ -1270,7 +2271,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "amount you can earn before Universal Credit starts to reduce",
-      "shortExplanation": "A work allowance is the amount some people can earn before their Universal Credit payment starts to go down.",
+      "shortExplanation": "A work allowance is the amount some people can earn before their Universal Credit payment starts to go down. What to check: Check your Universal Credit statement to confirm whether a work allowance was applied if you have children or limited capability for work (check current figure on GOV.UK).",
       "replacementSuggestion": "amount you can earn before your payment reduces",
       "ambiguous": false,
       "priority": 10,
@@ -1290,7 +2291,7 @@ export const glossaryData = {
       "category": "housing",
       "domain": "housing",
       "tinyExplanation": "a council tenancy with strong protection",
-      "shortExplanation": "A secure tenancy is usually a council tenancy with strong protection against eviction.",
+      "shortExplanation": "A secure tenancy is usually a council tenancy with strong protection against eviction. What to check: Check your council's tenant handbook for your rights on repairs, swapping homes, and passing the tenancy on.",
       "replacementSuggestion": "a council tenancy with strong protection",
       "ambiguous": false,
       "priority": 10,
@@ -1350,7 +2351,7 @@ export const glossaryData = {
       "category": "debt",
       "domain": "debt",
       "tinyExplanation": "too old for a creditor to enforce through court",
-      "shortExplanation": "Statute barred means a debt is too old for the creditor to enforce through the courts, usually because of a time limit. The debt itself may still exist.",
+      "shortExplanation": "Statute barred means a debt is too old for the creditor to enforce through the courts, usually because of a time limit. The debt itself may still exist. What to check: Do not make a payment or admit you owe the debt in writing before checking with Citizens Advice or StepChange, as that can restart the clock.",
       "replacementSuggestion": "too old to enforce through court",
       "ambiguous": false,
       "priority": 10,
@@ -1369,7 +2370,7 @@ export const glossaryData = {
       "category": "debt",
       "domain": "debt",
       "tinyExplanation": "court order securing a debt against your home",
-      "shortExplanation": "A charging order secures a debt against your home, so the creditor may get paid when the home is sold.",
+      "shortExplanation": "A charging order secures a debt against your home, so the creditor may get paid when the home is sold. What to check: A charging order does not usually mean you lose your home right away, as long as you keep paying what the court agreed. Get urgent advice from StepChange or Shelter.",
       "replacementSuggestion": "court order securing the debt against your home",
       "ambiguous": false,
       "priority": 10,
@@ -1388,7 +2389,7 @@ export const glossaryData = {
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "free solicitor available at court or the police station",
-      "shortExplanation": "A duty solicitor is a solicitor available free at court or the police station to give advice, whether or not you can pay.",
+      "shortExplanation": "A duty solicitor is a solicitor available free at court or the police station to give advice, whether or not you can pay. What to check: Ask the court usher as soon as you arrive if you would like to speak to the duty solicitor.",
       "replacementSuggestion": "free solicitor at court or the police station",
       "ambiguous": false,
       "priority": 10,
@@ -1404,6 +2405,148 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Pension Credit",
+      "aliases": [
+        "Pension Credit"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "extra money to help with living costs if you are over State Pension age and on a low",
+      "shortExplanation": "Extra money to help with living costs if you are over State Pension age and on a low income. It can also unlock other help like free TV licences or heating bills. What to check: Even if you only get a small amount of Pension Credit, it can open the door to Council Tax Reduction and help with housing costs. Check GOV.UK or Age UK.",
+      "replacementSuggestion": "extra money to help with living costs if you are over State Pension age and on a low",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Service charge",
+      "aliases": [
+        "Service charge"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a regular extra fee paid by leaseholders or some tenants to cover shared costs like",
+      "shortExplanation": "A regular extra fee paid by leaseholders or some tenants to cover shared costs like cleaning hallways, lighting, lifts, or gardening. What to check: Ask for a written breakdown if the amount looks high. Charges must be reasonable — Leasehold Advisory Service (LEASE) can help leaseholders check them.",
+      "replacementSuggestion": "a regular extra fee paid by leaseholders or some tenants to cover shared costs like",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Court sentence",
+      "aliases": [
+        "Court sentence",
+        "sentencing"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "the punishment a court gives someone who has pleaded guilty or been found guilty of an",
+      "shortExplanation": "The punishment a court gives someone who has pleaded guilty or been found guilty of an offence. What to check: Ask your solicitor to explain what your sentence means and how long it will show on your record.",
+      "replacementSuggestion": "the punishment a court gives someone who has pleaded guilty or been found guilty of an",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Penalty notice",
+      "aliases": [
+        "Penalty notice",
+        "penalty notice for disorder",
+        "PND"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "an on-the-spot fine given by the police for minor offences",
+      "shortExplanation": "An on-the-spot fine given by the police for minor offences, so you do not have to go to court. What to check: Check the deadline to either pay the fine or ask for a court hearing if you think it is unfair.",
+      "replacementSuggestion": "an on-the-spot fine given by the police for minor offences",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Did not attend",
+      "aliases": [
+        "Did not attend",
+        "DNA"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a note on your record saying you missed a booked appointment without cancelling or",
+      "shortExplanation": "A note on your record saying you missed a booked appointment without cancelling or rearranging it beforehand. What to check: If you missed it by mistake or never received the letter, call the clinic straight away — they can often rebook you.",
+      "replacementSuggestion": "a note on your record saying you missed a booked appointment without cancelling or",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Prior approval",
+      "aliases": [
+        "Prior approval"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "when your doctor has to ask local NHS decision-makers for permission before giving you a",
+      "shortExplanation": "When your doctor has to ask local NHS decision-makers for permission before giving you a certain treatment. What to check: Ask your clinic how long the decision usually takes and when they will let you know.",
+      "replacementSuggestion": "when your doctor has to ask local NHS decision-makers for permission before giving you a",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Best interests",
+      "aliases": [
+        "Best interests"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "when staff or family make a decision for someone who cannot make it themselves",
+      "shortExplanation": "When staff or family make a decision for someone who cannot make it themselves, choosing what is safest and closest to what that person would have wanted. What to check: Family, carers, and the person's past wishes should be listened to as part of any best interests decision.",
+      "replacementSuggestion": "when staff or family make a decision for someone who cannot make it themselves",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
       "term": "notice period",
       "aliases": [
         "notice period",
@@ -1412,7 +2555,7 @@ export const glossaryData = {
       "category": "employment",
       "domain": "employment",
       "tinyExplanation": "the warning time required before a job or tenancy ends",
-      "shortExplanation": "A notice period is the warning time that must be given before a job, tenancy or contract ends.",
+      "shortExplanation": "A notice period is the warning time that must be given before a job, tenancy or contract ends. What to check: Check your written contract to see how long your notice period should be and whether you will be paid for it.",
       "replacementSuggestion": "required warning time",
       "ambiguous": true,
       "priority": 10,
@@ -1436,7 +2579,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "group for people not expected to work or prepare for work",
-      "shortExplanation": "The support group is for people DWP accepts cannot work or do work-related activities because of their health.",
+      "shortExplanation": "The support group is for people DWP accepts cannot work or do work-related activities because of their health. What to check: Check how long the decision lasts before they review it again. Keep reporting any big changes in your health.",
       "replacementSuggestion": "the group not expected to work",
       "ambiguous": false,
       "priority": 10,
@@ -1473,6 +2616,65 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Token payment",
+      "aliases": [
+        "Token payment"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a very small regular payment that you offer to a lender to show goodwill",
+      "shortExplanation": "A very small regular payment that you offer to a lender to show goodwill when you have no spare money. What to check: Always pay priority debts (rent, Council Tax, energy) before offering token payments to credit cards or loans.",
+      "replacementSuggestion": "a very small regular payment that you offer to a lender to show goodwill",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Priority debt",
+      "aliases": [
+        "Priority debt"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a debt where the consequences of not paying are most serious — like losing your home",
+      "shortExplanation": "A debt where the consequences of not paying are most serious — like losing your home, having your heating cut off, or facing court action. Examples include rent, mortgage, Council Tax, and court fines. What to check: Always pay priority debts before non-priority debts like credit cards or catalogues. StepChange can help you sort your bills into order.",
+      "replacementSuggestion": "a debt where the consequences of not paying are most serious — like losing your home",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Fixed penalty",
+      "aliases": [
+        "Fixed penalty",
+        "fixed penalty notice",
+        "FPN"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "a set fine for a minor rule break, like speeding or littering",
+      "shortExplanation": "A set fine for a minor rule break, like speeding or littering. What to check: Check whether it also adds points to your driving licence. If you ignore it, the fine usually goes up and can go to court.",
+      "replacementSuggestion": "a set fine for a minor rule break, like speeding or littering",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
       "term": "pull request",
       "aliases": [
         "pull request",
@@ -1494,6 +2696,32 @@ export const glossaryData = {
       "contexts": [
         "software-development",
         "version-control"
+      ]
+    },
+    {
+      "term": "Rent arrears",
+      "aliases": [
+        "Rent arrears",
+        "rent arrears",
+        "arrears",
+        "rent debt"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "rent money you owe to your landlord because you missed payments",
+      "shortExplanation": "Rent money you owe to your landlord because you missed payments. What to check: Rent is a priority debt. Talk to your landlord to agree a small, affordable repayment plan, and check with Citizens Advice or Shelter if you are missing any benefits.",
+      "replacementSuggestion": "rent money you owe to your landlord because you missed payments",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "rent",
+        "debt"
+      ],
+      "contexts": [
+        "housing",
+        "tenancy",
+        "rent"
       ]
     },
     {
@@ -1547,7 +2775,7 @@ export const glossaryData = {
       "category": "medical",
       "domain": "medical",
       "tinyExplanation": "the list of people waiting for treatment or an appointment",
-      "shortExplanation": "A waiting list is the list of people waiting for an appointment, treatment or operation.",
+      "shortExplanation": "A waiting list is the list of people waiting for an appointment, treatment or operation. What to check: You can ask the hospital for a rough idea of how long the wait is. Tell your GP if your health gets worse.",
       "replacementSuggestion": "list of people waiting for treatment",
       "ambiguous": false,
       "priority": 10,
@@ -1581,15 +2809,94 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Charge sheet",
+      "aliases": [
+        "Charge sheet"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "the official document that lists the exact offence you are accused of and the date you",
+      "shortExplanation": "The official document that lists the exact offence you are accused of and the date you must go to court. What to check: Check your name, the offence listed, and the court date and address.",
+      "replacementSuggestion": "the official document that lists the exact offence you are accused of and the date you",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Garden leave",
+      "aliases": [
+        "Garden leave"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "when you are still employed and getting paid during your notice period",
+      "shortExplanation": "When you are still employed and getting paid during your notice period, but your employer tells you to stay at home and not come in to work. What to check: You usually cannot start a new job until your garden leave ends. Check your contract carefully.",
+      "replacementSuggestion": "when you are still employed and getting paid during your notice period",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Care package",
+      "aliases": [
+        "Care package"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a mix of regular support services arranged to help you live safely",
+      "shortExplanation": "A mix of regular support services arranged to help you live safely, like carers visiting your home to help with washing or meals. What to check: Check the times carers are meant to come and who to call if a carer is late or you need to change the plan.",
+      "replacementSuggestion": "a mix of regular support services arranged to help you live safely",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Safeguarding",
+      "aliases": [
+        "Safeguarding"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "steps taken by health, social care, or council staff to protect a child or vulnerable",
+      "shortExplanation": "Steps taken by health, social care, or council staff to protect a child or vulnerable adult from harm, abuse, or neglect. What to check: Safeguarding teams aim to listen to what you want and keep you safe. You can ask who your main contact is.",
+      "replacementSuggestion": "steps taken by health, social care, or council staff to protect a child or vulnerable",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
       "term": "overpayment",
       "aliases": [
         "overpayment",
-        "overpayments"
+        "overpayments",
+        "benefit overpayment"
       ],
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "money paid to you by mistake that they want back",
-      "shortExplanation": "An overpayment is money you were paid that the sender says you were not entitled to, and which they want you to repay.",
+      "shortExplanation": "An overpayment is money you were paid that the sender says you were not entitled to, and which they want you to repay. What to check: Check the dates and amounts to see if their maths is right. If paying it back leaves you unable to afford essentials, ask them to lower the repayment amount. Speak to Citizens Advice or StepChange.",
       "replacementSuggestion": "money paid by mistake that they want back",
       "ambiguous": false,
       "priority": 10,
@@ -1636,7 +2943,7 @@ export const glossaryData = {
       "category": "council",
       "domain": "council",
       "tinyExplanation": "the local tax that helps pay for council services",
-      "shortExplanation": "Council tax is the local tax households pay towards council services such as bins, roads and social care.",
+      "shortExplanation": "Council tax is the local tax households pay towards council services such as bins, roads and social care. What to check: Check if you qualify for a discount (like living alone) or Council Tax Reduction if you are on a low income. It is a priority bill.",
       "replacementSuggestion": "the local council tax bill",
       "ambiguous": false,
       "priority": 10,
@@ -1702,7 +3009,7 @@ export const glossaryData = {
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "postponing a hearing to a later date",
-      "shortExplanation": "An adjournment means a court hearing is postponed to a later date.",
+      "shortExplanation": "An adjournment means a court hearing is postponed to a later date. What to check: Make sure you write down the new date, time, and courtroom before you leave, and check if you are still on bail.",
       "replacementSuggestion": "postponing the hearing",
       "ambiguous": false,
       "priority": 10,
@@ -1719,12 +3026,13 @@ export const glossaryData = {
       "aliases": [
         "police bail",
         "released on bail",
-        "bail conditions"
+        "bail conditions",
+        "pre-charge bail"
       ],
       "category": "police",
       "domain": "police",
       "tinyExplanation": "release from custody with conditions and a return date",
-      "shortExplanation": "Police bail means being released from custody, usually with conditions and a date to return, while enquiries continue.",
+      "shortExplanation": "Police bail means being released from custody, usually with conditions and a date to return, while enquiries continue. What to check: Follow every bail condition and turn up on the return date. Your solicitor can ask for updates from the police.",
       "replacementSuggestion": "release from custody with conditions",
       "ambiguous": false,
       "priority": 10,
@@ -1753,6 +3061,45 @@ export const glossaryData = {
       ],
       "contexts": [
         "employment"
+      ]
+    },
+    {
+      "term": "Major works",
+      "aliases": [
+        "Major works",
+        "section 20 consultation"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "big, expensive repairs to a building (like replacing a roof or lifts)",
+      "shortExplanation": "Big, expensive repairs to a building (like replacing a roof or lifts) that leaseholders may have to help pay for. What to check: Your freeholder must usually consult you before spending a large amount. Check the deadline to send your comments and contact LEASE for free advice.",
+      "replacementSuggestion": "big, expensive repairs to a building (like replacing a roof or lifts)",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Leaseholder",
+      "aliases": [
+        "Leaseholder"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "someone who owns the right to live in a flat (or sometimes a house) for a set number of",
+      "shortExplanation": "Someone who owns the right to live in a flat (or sometimes a house) for a set number of years, under a contract called a lease. What to check: Check how many years are left on your lease and keep your service charge receipts.",
+      "replacementSuggestion": "someone who owns the right to live in a flat (or sometimes a house) for a set number of",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
       ]
     },
     {
@@ -1805,12 +3152,13 @@ export const glossaryData = {
       "term": "descriptor",
       "aliases": [
         "descriptor",
-        "descriptors"
+        "descriptors",
+        "pip descriptor"
       ],
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "one of the activities DWP scores in a benefit assessment",
-      "shortExplanation": "A descriptor is one of the set activities DWP scores in assessments such as PIP or the Work Capability Assessment. Points from descriptors decide the outcome.",
+      "shortExplanation": "A descriptor is one of the set activities DWP scores in assessments such as PIP or the Work Capability Assessment. Points from descriptors decide the outcome. What to check: Compare the descriptor they chose with what you actually wrote on your form. If they picked one that does not fit your daily life, challenge it.",
       "replacementSuggestion": "one of the scored assessment activities",
       "ambiguous": true,
       "priority": 10,
@@ -1857,7 +3205,7 @@ export const glossaryData = {
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "the rate at which Universal Credit reduces as earnings rise",
-      "shortExplanation": "The taper rate is how much your Universal Credit goes down for each extra pound you earn above any work allowance.",
+      "shortExplanation": "The taper rate is how much your Universal Credit goes down for each extra pound you earn above any work allowance. What to check: Check your payment statement to see how your wages affected your payment. Check GOV.UK for the current taper rate percentage.",
       "replacementSuggestion": "the rate your payment reduces as you earn more",
       "ambiguous": false,
       "priority": 10,
@@ -1872,12 +3220,13 @@ export const glossaryData = {
     {
       "term": "not guilty",
       "aliases": [
-        "not guilty"
+        "not guilty",
+        "not guilty plea"
       ],
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "denying an offence, so the case must be proved",
-      "shortExplanation": "Not guilty means denying an offence, so the prosecution must prove the case.",
+      "shortExplanation": "Not guilty means denying an offence, so the prosecution must prove the case. What to check: If you plead not guilty, you will get a new date for your trial. Speak to a solicitor about your defence and legal aid.",
       "replacementSuggestion": "denying the offence",
       "ambiguous": false,
       "priority": 10,
@@ -1919,7 +3268,7 @@ export const glossaryData = {
       "category": "employment",
       "domain": "employment",
       "tinyExplanation": "losing your job because the role is no longer needed",
-      "shortExplanation": "Redundancy means losing your job because your role is no longer needed, not because of your conduct or performance.",
+      "shortExplanation": "Redundancy means losing your job because your role is no longer needed, not because of your conduct or performance. What to check: Check your notice period, any unused holiday pay, and whether you qualify for statutory redundancy pay. Acas gives free, impartial advice.",
       "replacementSuggestion": "losing your job because the role is no longer needed",
       "ambiguous": false,
       "priority": 10,
@@ -1962,7 +3311,7 @@ export const glossaryData = {
       "category": "medical",
       "domain": "medical",
       "tinyExplanation": "hospital appointment without staying overnight",
-      "shortExplanation": "Outpatient care means hospital appointments or treatment without staying overnight.",
+      "shortExplanation": "Outpatient care means hospital appointments or treatment without staying overnight. What to check: Check which hospital site and floor to go to, and bring a list of any medicines you take.",
       "replacementSuggestion": "hospital appointment without staying overnight",
       "ambiguous": false,
       "priority": 10,
@@ -1972,6 +3321,124 @@ export const glossaryData = {
       ],
       "contexts": [
         "medical"
+      ]
+    },
+    {
+      "term": "PIP points",
+      "aliases": [
+        "PIP points",
+        "wca points"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the score the DWP gives you in a health assessment",
+      "shortExplanation": "The score the DWP gives you in a health assessment. You need a certain total score to qualify for a benefit or a higher rate. What to check: Check how many points you got for each activity. If you think they missed something, you can ask for a mandatory reconsideration (check current point thresholds on GOV.UK).",
+      "replacementSuggestion": "the score the DWP gives you in a health assessment",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Freeholder",
+      "aliases": [
+        "Freeholder"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "the person or company that owns the actual building and the land it stands on",
+      "shortExplanation": "The person or company that owns the actual building and the land it stands on. What to check: Check your lease to see which repairs the freeholder must pay for and maintain.",
+      "replacementSuggestion": "the person or company that owns the actual building and the land it stands on",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Bankruptcy",
+      "aliases": [
+        "Bankruptcy"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a formal court process to clear most debts when you cannot pay them",
+      "shortExplanation": "A formal court process to clear most debts when you cannot pay them. It usually means someone else manages your money and valuable belongings for a year. What to check: Always speak to a free debt adviser like StepChange or Citizens Advice before going bankrupt to check if it is the best option for you.",
+      "replacementSuggestion": "a formal court process to clear most debts when you cannot pay them",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "StepChange",
+      "aliases": [
+        "StepChange",
+        "stepchange debt charity"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a UK charity that gives free, confidential debt advice and helps people set up affordable",
+      "shortExplanation": "A UK charity that gives free, confidential debt advice and helps people set up affordable repayment plans. What to check: StepChange never charges fees for advice. Watch out for paid companies with similar-sounding names.",
+      "replacementSuggestion": "a UK charity that gives free, confidential debt advice and helps people set up affordable",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Court fine",
+      "aliases": [
+        "Court fine"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "an amount of money the court orders you to pay as a punishment",
+      "shortExplanation": "An amount of money the court orders you to pay as a punishment. What to check: A court fine is a priority debt. If you cannot afford the monthly amount, contact the court's fines office immediately to ask to lower it.",
+      "replacementSuggestion": "an amount of money the court orders you to pay as a punishment",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Disclosure",
+      "aliases": [
+        "Disclosure"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "when the police and prosecution share the evidence they have about the case with you and",
+      "shortExplanation": "When the police and prosecution share the evidence they have about the case with you and your lawyer. What to check: Your solicitor will go through the disclosure paperwork with you to check what evidence exists.",
+      "replacementSuggestion": "when the police and prosecution share the evidence they have about the case with you and",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
       ]
     },
     {
@@ -2007,7 +3474,7 @@ export const glossaryData = {
       "category": "mental health",
       "domain": "mental health",
       "tinyExplanation": "detention in hospital for assessment under the Mental Health Act",
-      "shortExplanation": "Section 2 of the Mental Health Act means being detained in hospital for assessment, usually for up to 28 days. You have the right to appeal to a tribunal.",
+      "shortExplanation": "Section 2 of the Mental Health Act means being detained in hospital for assessment, usually for up to 28 days. You have the right to appeal to a tribunal. What to check: You have the right to ask for an Independent Mental Health Advocate (IMHA) for free help, and the right to appeal to a tribunal (check current deadline on the leaflet).",
       "replacementSuggestion": "detention in hospital for assessment",
       "ambiguous": true,
       "priority": 10,
@@ -2036,7 +3503,7 @@ export const glossaryData = {
       "category": "mental health",
       "domain": "mental health",
       "tinyExplanation": "detention in hospital for treatment under the Mental Health Act",
-      "shortExplanation": "Section 3 of the Mental Health Act means being detained in hospital for treatment, usually for up to six months at first. You have the right to appeal to a tribunal.",
+      "shortExplanation": "Section 3 of the Mental Health Act means being detained in hospital for treatment, usually for up to six months at first. You have the right to appeal to a tribunal. What to check: You have the right to a free Independent Mental Health Advocate (IMHA), to appeal to a tribunal, and to free 'Section 117 aftercare' when you leave.",
       "replacementSuggestion": "detention in hospital for treatment",
       "ambiguous": true,
       "priority": 10,
@@ -2104,12 +3571,13 @@ export const glossaryData = {
     {
       "term": "disrepair",
       "aliases": [
-        "disrepair"
+        "disrepair",
+        "housing disrepair"
       ],
       "category": "housing",
       "domain": "housing",
       "tinyExplanation": "damage or faults in a rented home that need fixing",
-      "shortExplanation": "Disrepair means damage or faults in a rented home, such as leaks, damp or broken heating, that need to be fixed.",
+      "shortExplanation": "Disrepair means damage or faults in a rented home, such as leaks, damp or broken heating, that need to be fixed. What to check: Report problems in writing and take dated photos. Keep paying your rent while waiting for repairs. Shelter has template letters you can use.",
       "replacementSuggestion": "damage or faults needing repair",
       "ambiguous": false,
       "priority": 10,
@@ -2129,7 +3597,7 @@ export const glossaryData = {
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "public money that may help pay for legal advice or representation",
-      "shortExplanation": "Legal aid is public money that may help pay for legal advice or a solicitor, depending on your case and finances.",
+      "shortExplanation": "Legal aid is public money that may help pay for legal advice or a solicitor, depending on your case and finances. What to check: Ask your solicitor to help you apply, or check GOV.UK to see if you qualify.",
       "replacementSuggestion": "help paying for legal advice",
       "ambiguous": false,
       "priority": 10,
@@ -2180,7 +3648,7 @@ export const glossaryData = {
       "category": "employment",
       "domain": "employment",
       "tinyExplanation": "a formal complaint at work",
-      "shortExplanation": "A grievance is a formal complaint you raise at work about how you have been treated.",
+      "shortExplanation": "A grievance is a formal complaint you raise at work about how you have been treated. What to check: Keep a written diary of dates and events. Your employer should follow a fair process and let you appeal if you disagree with the outcome.",
       "replacementSuggestion": "formal complaint at work",
       "ambiguous": false,
       "priority": 10,
@@ -2280,6 +3748,32 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Sanction",
+      "aliases": [
+        "Sanction",
+        "benefit sanction",
+        "sanction",
+        "sanctioned"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a cut to your benefit money because the DWP thinks you missed an appointment or did not",
+      "shortExplanation": "A cut to your benefit money because the DWP thinks you missed an appointment or did not do something you agreed to do. What to check: Check the letter for the reason and how long the cut lasts. If you had a good reason (like being ill), tell them right away and ask for a mandatory reconsideration. Ask about a 'hardship payment' if you cannot afford food or heating.",
+      "replacementSuggestion": "a cut to your benefit money because the DWP thinks you missed an appointment or did not",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp",
+        "universal-credit"
+      ],
+      "contexts": [
+        "benefits",
+        "dwp",
+        "claimant commitment"
+      ]
+    },
+    {
       "term": "eviction",
       "aliases": [
         "eviction",
@@ -2359,12 +3853,13 @@ export const glossaryData = {
       "aliases": [
         "fit note",
         "fit notes",
-        "statement of fitness for work"
+        "statement of fitness for work",
+        "sick note"
       ],
       "category": "benefits",
       "domain": "benefits",
       "tinyExplanation": "note from a doctor saying you are not fit for work, or may be with changes",
-      "shortExplanation": "A fit note is a statement from a doctor or other health professional about whether you are fit for work, or may be fit with changes.",
+      "shortExplanation": "A fit note is a statement from a doctor or other health professional about whether you are fit for work, or may be fit with changes. What to check: Make sure there are no gaps between the dates on your fit notes. Ask your GP surgery for a new one before the old one ends.",
       "replacementSuggestion": "doctor's note about fitness for work",
       "ambiguous": false,
       "priority": 10,
@@ -2385,12 +3880,15 @@ export const glossaryData = {
       "term": "tribunal",
       "aliases": [
         "tribunal",
-        "independent tribunal"
+        "independent tribunal",
+        "benefit tribunal",
+        "social security tribunal",
+        "mental health tribunal"
       ],
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "an independent panel that decides appeals",
-      "shortExplanation": "A tribunal is an independent panel, separate from DWP, the council or your employer, that hears appeals and makes a decision.",
+      "shortExplanation": "A tribunal is an independent panel, separate from DWP, the council or your employer, that hears appeals and makes a decision. What to check: You can attend in person, by phone, or by video. You can bring a friend, family member, or adviser. Citizens Advice can help you prepare.",
       "replacementSuggestion": "independent appeal panel",
       "ambiguous": false,
       "priority": 10,
@@ -2442,7 +3940,7 @@ export const glossaryData = {
       "category": "housing",
       "domain": "housing",
       "tinyExplanation": "a legal ground based on serious rent arrears",
-      "shortExplanation": "Ground 8 is a legal ground a landlord can use to ask the court to end a tenancy when rent arrears reach a set level.",
+      "shortExplanation": "Ground 8 is a legal ground a landlord can use to ask the court to end a tenancy when rent arrears reach a set level. What to check: If you can reduce the arrears below the threshold before the hearing, the court may not have to evict you. Speak to Shelter or StepChange urgently.",
       "replacementSuggestion": "the serious rent arrears ground",
       "ambiguous": false,
       "priority": 10,
@@ -2485,7 +3983,7 @@ export const glossaryData = {
       "category": "police",
       "domain": "police",
       "tinyExplanation": "taken into police custody on suspicion of an offence",
-      "shortExplanation": "Being arrested means the police take you into custody on suspicion of an offence so they can investigate.",
+      "shortExplanation": "Being arrested means the police take you into custody on suspicion of an offence so they can investigate. What to check: You have the right to free legal advice from a solicitor at the police station, and the right to let someone know where you are.",
       "replacementSuggestion": "taken into police custody",
       "ambiguous": false,
       "priority": 10,
@@ -2506,7 +4004,7 @@ export const glossaryData = {
       "category": "medical",
       "domain": "medical",
       "tinyExplanation": "being sent to another service or specialist",
-      "shortExplanation": "A referral means being sent to another service or specialist for assessment or treatment.",
+      "shortExplanation": "A referral means being sent to another service or specialist for assessment or treatment. What to check: Keep the booking reference number on the letter so you can call the hospital if you need to change your appointment.",
       "replacementSuggestion": "being sent to a specialist or service",
       "ambiguous": true,
       "priority": 10,
@@ -2645,12 +4143,14 @@ export const glossaryData = {
       "term": "summons",
       "aliases": [
         "summons",
-        "summoned"
+        "summoned",
+        "council tax summons",
+        "court summons"
       ],
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "official order to attend court",
-      "shortExplanation": "A summons is an official document ordering you to attend court on a set date. Ignoring it can lead to a warrant or a decision in your absence.",
+      "shortExplanation": "A summons is an official document ordering you to attend court on a set date. Ignoring it can lead to a warrant or a decision in your absence. What to check: Do not ignore a court summons — if you miss it, the court may make a decision without you or issue a warrant. Speak to a solicitor or Citizens Advice beforehand.",
       "replacementSuggestion": "official order to attend court",
       "ambiguous": false,
       "priority": 10,
@@ -2695,7 +4195,7 @@ export const glossaryData = {
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "a court session where a case is considered",
-      "shortExplanation": "A hearing is a court or tribunal session where a case is considered and decisions may be made.",
+      "shortExplanation": "A hearing is a court or tribunal session where a case is considered and decisions may be made. What to check: Bring all your paperwork and arrive at least 30 minutes early to get through security.",
       "replacementSuggestion": "court session",
       "ambiguous": true,
       "priority": 10,
@@ -2718,12 +4218,13 @@ export const glossaryData = {
       "aliases": [
         "custody",
         "in custody",
-        "taken into custody"
+        "taken into custody",
+        "police custody"
       ],
       "category": "police",
       "domain": "police",
       "tinyExplanation": "being held by the police",
-      "shortExplanation": "Custody means being held by the police, usually at a police station, while they investigate or decide what happens next.",
+      "shortExplanation": "Custody means being held by the police, usually at a police station, while they investigate or decide what happens next. What to check: While in custody you have rights to food, water, rest, medical care, and free legal advice.",
       "replacementSuggestion": "held by the police",
       "ambiguous": true,
       "priority": 10,
@@ -2742,12 +4243,13 @@ export const glossaryData = {
       "aliases": [
         "caution",
         "cautioned",
-        "police caution"
+        "police caution",
+        "formal caution"
       ],
       "category": "police",
       "domain": "police",
       "tinyExplanation": "formal police warning, or the warning given before questioning",
-      "shortExplanation": "A caution can mean a formal police warning given instead of going to court, or the warning read to you before questioning about your right to silence and legal advice. The letter should make clear which.",
+      "shortExplanation": "A caution can mean a formal police warning given instead of going to court, or the warning read to you before questioning about your right to silence and legal advice. The letter should make clear which. What to check: Make sure you understand whether it will show up on a DBS check for work.",
       "replacementSuggestion": "formal police warning",
       "ambiguous": true,
       "priority": 10,
@@ -2771,7 +4273,7 @@ export const glossaryData = {
       "category": "police",
       "domain": "police",
       "tinyExplanation": "formally accused of an offence, usually leading to court",
-      "shortExplanation": "Being charged means the police or CPS formally accuse you of an offence, usually leading to a court case.",
+      "shortExplanation": "Being charged means the police or CPS formally accuse you of an offence, usually leading to a court case. What to check: Read the court date and bail conditions carefully, and speak to a solicitor straight away.",
       "replacementSuggestion": "formally accused of an offence",
       "ambiguous": true,
       "priority": 10,
@@ -2896,12 +4398,13 @@ export const glossaryData = {
       "aliases": [
         "appeal",
         "appeals",
-        "appeal to a tribunal"
+        "appeal to a tribunal",
+        "benefit appeal"
       ],
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "ask an independent tribunal or court to change a decision",
-      "shortExplanation": "An appeal is asking an independent tribunal or court to change a decision you think is wrong. There is usually a deadline.",
+      "shortExplanation": "An appeal is asking an independent tribunal or court to change a decision you think is wrong. There is usually a deadline. What to check: Check the deadline on your mandatory reconsideration notice (usually one month — check current figure). You do not have to pay to appeal. Citizens Advice can help you fill in the form.",
       "replacementSuggestion": "ask an independent tribunal or court to change the decision",
       "ambiguous": true,
       "priority": 10,
@@ -2925,12 +4428,13 @@ export const glossaryData = {
     {
       "term": "guilty",
       "aliases": [
-        "guilty"
+        "guilty",
+        "guilty plea"
       ],
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "admitting, or being found to have committed, an offence",
-      "shortExplanation": "Guilty means admitting an offence, or a court deciding you committed it.",
+      "shortExplanation": "Guilty means admitting an offence, or a court deciding you committed it. What to check: If you plead guilty early, the court may give you a smaller sentence (check with a solicitor).",
       "replacementSuggestion": "admitting or found to have committed the offence",
       "ambiguous": true,
       "priority": 10,
@@ -2977,7 +4481,7 @@ export const glossaryData = {
       "category": "medical",
       "domain": "medical",
       "tinyExplanation": "sorting patients by how urgent their need is",
-      "shortExplanation": "Triage means assessing how urgent your need is so the most urgent cases are seen first.",
+      "shortExplanation": "Triage means assessing how urgent your need is so the most urgent cases are seen first. What to check: If your symptoms get worse while you wait, call your GP, NHS 111, or 999 in an emergency.",
       "replacementSuggestion": "sorting by urgency",
       "ambiguous": false,
       "priority": 10,
@@ -3008,6 +4512,27 @@ export const glossaryData = {
       ],
       "contexts": [
         "medical"
+      ]
+    },
+    {
+      "term": "Remand",
+      "aliases": [
+        "Remand",
+        "remanded in custody"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "when a court decides someone must stay in prison while waiting for their trial or",
+      "shortExplanation": "When a court decides someone must stay in prison while waiting for their trial or sentencing. What to check: Family or friends should contact the prison's booking line or the person's solicitor for updates.",
+      "replacementSuggestion": "when a court decides someone must stay in prison while waiting for their trial or",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
       ]
     },
     {
@@ -3161,7 +4686,7 @@ export const glossaryData = {
       "category": "legal",
       "domain": "legal",
       "tinyExplanation": "your formal answer in court: guilty or not guilty",
-      "shortExplanation": "A plea is your formal answer in a criminal court case — guilty or not guilty.",
+      "shortExplanation": "A plea is your formal answer in a criminal court case — guilty or not guilty. What to check: Always speak to a solicitor or the duty solicitor before entering a plea so you understand what it means.",
       "replacementSuggestion": "your answer in court: guilty or not guilty",
       "ambiguous": false,
       "priority": 10,
@@ -3181,8 +4706,50 @@ export const glossaryData = {
       "category": "employment",
       "domain": "employment",
       "tinyExplanation": "the independent service for workplace advice and conciliation",
-      "shortExplanation": "Acas is the independent public body that gives free workplace advice and runs conciliation to try to settle employment disputes before a tribunal.",
+      "shortExplanation": "Acas is the independent public body that gives free workplace advice and runs conciliation to try to settle employment disputes before a tribunal. What to check: Acas is usually the first step before you can go to an employment tribunal.",
       "replacementSuggestion": "the workplace advice and conciliation service",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Bail",
+      "aliases": [
+        "Bail",
+        "court bail"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "being allowed to stay out of prison while waiting for your court case",
+      "shortExplanation": "Being allowed to stay out of prison while waiting for your court case, usually with rules you must follow (like living at a certain address). What to check: Follow every bail condition strictly. Breaking a condition can lead to being arrested.",
+      "replacementSuggestion": "being allowed to stay out of prison while waiting for your court case",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal",
+        "police"
+      ]
+    },
+    {
+      "term": "TUPE",
+      "aliases": [
+        "TUPE",
+        "transfer of undertakings"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a law that protects your job, pay, and contract rights",
+      "shortExplanation": "A law that protects your job, pay, and contract rights if the business you work for is sold or taken over by a new company. What to check: Your new employer cannot usually cut your pay or lose your years of service just because of the takeover. Check Acas for full rights.",
+      "replacementSuggestion": "a law that protects your job, pay, and contract rights",
       "ambiguous": false,
       "priority": 10,
       "tags": [
@@ -3313,6 +4880,34 @@ export const glossaryData = {
         "medicine",
         "nhs",
         "emergency-care"
+      ]
+    },
+    {
+      "term": "CHC",
+      "aliases": [
+        "CHC",
+        "nhs continuing healthcare",
+        "continuing healthcare",
+        "Continuing Healthcare"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "care for adults with serious, ongoing health needs",
+      "shortExplanation": "Care for adults with serious, ongoing health needs that is arranged and paid for in full by the NHS (not social services). What to check: You can ask a family member or advocate to sit in on the assessment. If turned down, you have the right to ask for a review.",
+      "replacementSuggestion": "care for adults with serious, ongoing health needs",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical",
+        "healthcare",
+        "care-funding"
+      ],
+      "contexts": [
+        "medical",
+        "medicine",
+        "nhs",
+        "community-care"
       ]
     },
     {
@@ -3505,24 +5100,25 @@ export const glossaryData = {
       "aliases": [
         "CCJ",
         "county court judgment",
+        "county court judgement",
         "County Court Judgment"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "a county court order saying someone owes money",
-      "shortExplanation": "A County Court judgment, often in a debt case, saying money is legally owed.",
-      "replacementSuggestion": "county court debt judgment",
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a court order in England, Wales, or Northern Ireland confirming",
+      "shortExplanation": "A court order in England, Wales, or Northern Ireland confirming that you legally owe a debt and setting out how you must pay it back. What to check: If you pay the full amount within a month it can be removed from your credit file (check current rule). If you cannot afford it, ask the court to set affordable payments. StepChange can help.",
+      "replacementSuggestion": "a court order in England, Wales, or Northern Ireland confirming",
       "ambiguous": false,
       "priority": 10,
       "tags": [
+        "debt",
         "legal",
-        "courts",
-        "debt"
+        "courts"
       ],
       "contexts": [
+        "debt",
         "legal",
-        "courts",
-        "debt"
+        "courts"
       ]
     },
     {
@@ -3645,32 +5241,6 @@ export const glossaryData = {
         "nhs",
         "report",
         "neuroimaging"
-      ]
-    },
-    {
-      "term": "mandatory reconsideration",
-      "aliases": [
-        "mandatory reconsideration",
-        "MR",
-        "request a reconsideration"
-      ],
-      "category": "benefits",
-      "domain": "benefits",
-      "tinyExplanation": "ask DWP to look again at a benefit decision",
-      "shortExplanation": "A mandatory reconsideration is a request for DWP to review a benefits decision before an appeal.",
-      "replacementSuggestion": "ask DWP to look at the decision again",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "benefits",
-        "dwp",
-        "appeal"
-      ],
-      "contexts": [
-        "benefits",
-        "universal credit",
-        "pip",
-        "dwp"
       ]
     },
     {
@@ -3825,31 +5395,6 @@ export const glossaryData = {
         "oncology",
         "palliative-care",
         "clinical-notes"
-      ]
-    },
-    {
-      "term": "rent arrears",
-      "aliases": [
-        "rent arrears",
-        "arrears",
-        "rent debt"
-      ],
-      "category": "housing",
-      "domain": "housing",
-      "tinyExplanation": "rent that is overdue",
-      "shortExplanation": "Rent arrears means rent that has not been paid by the date it was due.",
-      "replacementSuggestion": "overdue rent payments",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "housing",
-        "rent",
-        "debt"
-      ],
-      "contexts": [
-        "housing",
-        "tenancy",
-        "rent"
       ]
     },
     {
@@ -4779,31 +6324,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "released under investigation",
-      "aliases": [
-        "released under investigation",
-        "RUI",
-        "under investigation"
-      ],
-      "category": "police",
-      "domain": "police",
-      "tinyExplanation": "allowed to leave while police continue enquiries",
-      "shortExplanation": "Released under investigation usually means someone has left custody while police continue enquiries and no final decision has been made.",
-      "replacementSuggestion": "allowed to leave while police continue enquiries",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "police",
-        "custody",
-        "investigation"
-      ],
-      "contexts": [
-        "police",
-        "arrest",
-        "custody"
-      ]
-    },
-    {
       "term": "anticipatory prescribing",
       "aliases": [
         "anticipatory prescribing"
@@ -4873,31 +6393,6 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "psychiatry"
-      ]
-    },
-    {
-      "term": "disciplinary hearing",
-      "aliases": [
-        "disciplinary hearing",
-        "disciplinary meeting",
-        "disciplinary process"
-      ],
-      "category": "employment",
-      "domain": "employment",
-      "tinyExplanation": "formal work meeting about alleged conduct or performance issues",
-      "shortExplanation": "A disciplinary hearing is a formal workplace meeting about concerns such as conduct, attendance, or performance.",
-      "replacementSuggestion": "formal work meeting about concerns",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "employment",
-        "workplace",
-        "disciplinary"
-      ],
-      "contexts": [
-        "employment",
-        "employer",
-        "workplace"
       ]
     },
     {
@@ -4980,31 +6475,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "claimant commitment",
-      "aliases": [
-        "claimant commitment",
-        "UC commitment",
-        "work search requirements"
-      ],
-      "category": "benefits",
-      "domain": "benefits",
-      "tinyExplanation": "benefit agreement about what you are expected to do",
-      "shortExplanation": "A claimant commitment sets out actions DWP expects you to take while claiming certain benefits.",
-      "replacementSuggestion": "benefit agreement about what you are expected to do",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "benefits",
-        "dwp",
-        "universal-credit"
-      ],
-      "contexts": [
-        "benefits",
-        "universal credit",
-        "work coach"
-      ]
-    },
-    {
       "term": "conditional caution",
       "aliases": [
         "conditional caution",
@@ -5026,28 +6496,6 @@ export const glossaryData = {
         "police",
         "crime",
         "court"
-      ]
-    },
-    {
-      "term": "pre-action protocol",
-      "aliases": [
-        "pre-action protocol",
-        "pre action protocol"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the steps parties are expected to take before starting court proceedings",
-      "shortExplanation": "Rules and expected steps that parties should follow before taking a dispute to court.",
-      "replacementSuggestion": "pre-court procedure rules",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "legal",
-        "courts"
-      ],
-      "contexts": [
-        "legal",
-        "courts"
       ]
     },
     {
@@ -5097,59 +6545,6 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "psychiatry"
-      ]
-    },
-    {
-      "term": "Section 21 notice",
-      "aliases": [
-        "Section 21 notice",
-        "section 21",
-        "s21 notice",
-        "no fault notice"
-      ],
-      "category": "housing",
-      "domain": "housing",
-      "tinyExplanation": "notice that a landlord may use to start ending a tenancy",
-      "shortExplanation": "A Section 21 notice is a landlord notice that may be used to start the process of ending some assured shorthold tenancies.",
-      "replacementSuggestion": "notice that may start the process of ending your tenancy",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "housing",
-        "tenancy",
-        "eviction"
-      ],
-      "contexts": [
-        "housing",
-        "landlord",
-        "rent",
-        "tenant"
-      ]
-    },
-    {
-      "term": "enforcement agent",
-      "aliases": [
-        "enforcement agent",
-        "bailiff",
-        "bailiffs",
-        "certificated enforcement agent"
-      ],
-      "category": "debt",
-      "domain": "debt",
-      "tinyExplanation": "person authorised to collect certain debts",
-      "shortExplanation": "An enforcement agent is someone authorised to collect some types of debt, often after formal notices or court steps.",
-      "replacementSuggestion": "authorised debt collector",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "debt",
-        "enforcement",
-        "council"
-      ],
-      "contexts": [
-        "debt",
-        "council tax",
-        "court"
       ]
     },
     {
@@ -5221,30 +6616,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "liability order",
-      "aliases": [
-        "liability order",
-        "council tax liability order"
-      ],
-      "category": "council",
-      "domain": "council",
-      "tinyExplanation": "court confirmation that council tax is owed",
-      "shortExplanation": "A liability order is a court confirmation that money such as council tax is legally owed and can be collected.",
-      "replacementSuggestion": "court confirmation that the council says money is owed",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "council",
-        "council-tax",
-        "debt"
-      ],
-      "contexts": [
-        "council",
-        "local authority",
-        "council tax"
-      ]
-    },
-    {
       "term": "consumer rights",
       "aliases": [
         "consumer rights"
@@ -5263,31 +6634,6 @@ export const glossaryData = {
       "contexts": [
         "legal",
         "consumer"
-      ]
-    },
-    {
-      "term": "default notice",
-      "aliases": [
-        "default notice",
-        "notice of default"
-      ],
-      "category": "debt",
-      "domain": "debt",
-      "tinyExplanation": "formal warning that a credit agreement is behind",
-      "shortExplanation": "A default notice is a formal warning that payments are behind and the creditor may take further action if it is not resolved.",
-      "replacementSuggestion": "formal warning that payments are behind",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "debt",
-        "credit",
-        "arrears"
-      ],
-      "contexts": [
-        "debt",
-        "creditor",
-        "loan",
-        "credit card"
       ]
     },
     {
@@ -5799,31 +7145,6 @@ export const glossaryData = {
         "legal",
         "courts",
         "negotiation"
-      ]
-    },
-    {
-      "term": "sanction",
-      "aliases": [
-        "sanction",
-        "benefit sanction",
-        "sanctioned"
-      ],
-      "category": "benefits",
-      "domain": "benefits",
-      "tinyExplanation": "benefit payment reduced or stopped for a period",
-      "shortExplanation": "In benefits letters, a sanction usually means your payment may be reduced or stopped for a period because DWP says a rule was not followed.",
-      "replacementSuggestion": "benefit payment reduced or stopped for a period",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "benefits",
-        "dwp",
-        "universal-credit"
-      ],
-      "contexts": [
-        "benefits",
-        "dwp",
-        "claimant commitment"
       ]
     },
     {
@@ -9391,7 +10712,7 @@ export const glossaryData = {
       "term": "oriented x3",
       "aliases": [
         "oriented x3",
-        "oriented �3",
+        "oriented ×3",
         "oriented to time place and person"
       ],
       "category": "general",
@@ -10517,30 +11838,6 @@ export const glossaryData = {
         "medicine",
         "nhs",
         "ward-notes"
-      ]
-    },
-    {
-      "term": "CHC",
-      "aliases": [
-        "CHC",
-        "Continuing Healthcare"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "NHS-funded long-term care",
-      "shortExplanation": "A package of ongoing care funded by the NHS for people with significant health needs.",
-      "replacementSuggestion": "NHS-funded long-term care",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "healthcare",
-        "nhs",
-        "care-funding"
-      ],
-      "contexts": [
-        "medicine",
-        "nhs",
-        "community-care"
       ]
     },
     {

@@ -1,7 +1,7 @@
 export const glossaryReport = {
-  "totalEntriesFoundInGlossaryPipeline": 561,
-  "totalEntriesNormalized": 561,
-  "totalEntriesLoadedIntoApp": 526,
+  "totalEntriesFoundInGlossaryPipeline": 637,
+  "totalEntriesNormalized": 637,
+  "totalEntriesLoadedIntoApp": 589,
   "totalEntriesSkipped": 0,
   "missingImports": [],
   "invalidImports": [],

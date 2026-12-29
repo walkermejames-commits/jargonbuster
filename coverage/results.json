@@ -9,10 +9,10 @@
   "detections": [
    {
     "m": "sanction",
-    "canon": "sanction",
+    "canon": "Sanction",
     "dom": "benefits",
     "conf": "medium",
-    "expl": "benefit payment reduced or stopped for a period"
+    "expl": "a cut to your benefit money because the DWP thinks you missed an appointment or did not"
    },
    {
     "m": "Universal Credit",
@@ -23,17 +23,17 @@
    },
    {
     "m": "claimant commitment",
-    "canon": "claimant commitment",
+    "canon": "Claimant commitment",
     "dom": "benefits",
     "conf": "medium",
-    "expl": "benefit agreement about what you are expected to do"
+    "expl": "the agreement you make with the DWP that lists what you must do to get your benefit"
    },
    {
     "m": "mandatory reconsideration",
     "canon": "mandatory reconsideration",
     "dom": "benefits",
     "conf": "medium",
-    "expl": "ask DWP to look again at a benefit decision"
+    "expl": "the first step to challenge a benefit decision you think is wrong"
    },
    {
     "m": "work coach",
@@ -57,7 +57,7 @@
     "expl": "emergency money if a sanction leaves you unable to pay for essentials"
    }
   ],
-  "rewrite": "Dear Ms Example, We have decided to apply a benefit payment reduced or stopped for a period (sanction) to your the main low-income benefit (Universal Credit) because you did not attend your appointment on 12 January and did not provide a good reason. This means your payment will be reduced for 91 days. You agreed to the activities in your benefit agreement about what you are expected to do (claimant commitment). If you disagree with this decision you can ask for a ask DWP to look at the decision again (mandatory reconsideration) within one month. Please contact your your Jobcentre adviser (work coach) through your journal. Your next the month used to work out your payment (assessment period) ends on 28 January. You may be able to apply for a emergency money for essentials (hardship payment) if you cannot pay for essentials."
+  "rewrite": "Dear Ms Example, We have decided to apply a a cut to your benefit money because the DWP thinks you missed an appointment or did not (sanction) to your the main low-income benefit (Universal Credit) because you did not attend your appointment on 12 January and did not provide a good reason. This means your payment will be reduced for 91 days. You agreed to the activities in your the agreement you make with the DWP that lists what you must do to get your benefit (claimant commitment). If you disagree with this decision you can ask for a the first step to challenge a benefit decision you think is wrong (mandatory reconsideration) within one month. Please contact your your Jobcentre adviser (work coach) through your journal. Your next the month used to work out your payment (assessment period) ends on 28 January. You may be able to apply for a emergency money for essentials (hardship payment) if you cannot pay for essentials."
  },
  {
   "id": "dwp-pip-decision",
@@ -114,7 +114,7 @@
     "canon": "mandatory reconsideration",
     "dom": "benefits",
     "conf": "high",
-    "expl": "ask DWP to look again at a benefit decision"
+    "expl": "the first step to challenge a benefit decision you think is wrong"
    },
    {
     "m": "appeal",
@@ -131,7 +131,7 @@
     "expl": "an independent panel that decides appeals"
    }
   ],
-  "rewrite": "Dear Mr Example, We have looked at your claim for the disability benefit (Personal Independence Payment) (the disability benefit). We have decided you are not entitled to the the PIP part for everyday tasks (daily living component) or the the PIP part for getting around (mobility component). This is because you did not score enough points against the one of the scored assessment activities (descriptors) at your a check to decide about your benefit (assessment). If you think this decision is wrong, you must ask us to look at it again (a ask DWP to look at the decision again (mandatory reconsideration)) before you can ask an independent tribunal or court to change the decision (appeal) to an independent appeal panel (independent tribunal)."
+  "rewrite": "Dear Mr Example, We have looked at your claim for the disability benefit (Personal Independence Payment) (the disability benefit). We have decided you are not entitled to the the PIP part for everyday tasks (daily living component) or the the PIP part for getting around (mobility component). This is because you did not score enough points against the one of the scored assessment activities (descriptors) at your a check to decide about your benefit (assessment). If you think this decision is wrong, you must ask us to look at it again (a the first step to challenge a benefit decision you think is wrong (mandatory reconsideration)) before you can ask an independent tribunal or court to change the decision (appeal) to an independent appeal panel (independent tribunal)."
  },
  {
   "id": "dwp-esa-wca",
@@ -181,10 +181,10 @@
     "canon": "mandatory reconsideration",
     "dom": "benefits",
     "conf": "medium",
-    "expl": "ask DWP to look again at a benefit decision"
+    "expl": "the first step to challenge a benefit decision you think is wrong"
    }
   ],
-  "rewrite": "Dear Mrs Example, Following your assessment of how your health affects work (Work Capability Assessment), we have decided you have DWP accepts your health limits your ability to work (limited capability for work) and have been placed in the the group not expected to work (support group) for the sickness benefit (Employment and Support Allowance). You do not need to send doctor's note about fitness for work (fit notes). If your condition changes you must tell us straight away. If you disagree you can ask for a ask DWP to look at the decision again (mandatory reconsideration)."
+  "rewrite": "Dear Mrs Example, Following your assessment of how your health affects work (Work Capability Assessment), we have decided you have DWP accepts your health limits your ability to work (limited capability for work) and have been placed in the the group not expected to work (support group) for the sickness benefit (Employment and Support Allowance). You do not need to send doctor's note about fitness for work (fit notes). If your condition changes you must tell us straight away. If you disagree you can ask for a the first step to challenge a benefit decision you think is wrong (mandatory reconsideration)."
  },
  {
   "id": "council-tax-arrears",
@@ -213,7 +213,7 @@
     "canon": "liability order",
     "dom": "council",
     "conf": "medium",
-    "expl": "court confirmation that council tax is owed"
+    "expl": "permission from a court that lets the council use stronger ways to collect unpaid Council"
    },
    {
     "m": "summons",
@@ -227,14 +227,14 @@
     "canon": "liability order",
     "dom": "council",
     "conf": "medium",
-    "expl": "court confirmation that council tax is owed"
+    "expl": "permission from a court that lets the council use stronger ways to collect unpaid Council"
    },
    {
     "m": "enforcement agent",
-    "canon": "enforcement agent",
-    "dom": "debt",
+    "canon": "Enforcement agent",
+    "dom": "council",
     "conf": "medium",
-    "expl": "person authorised to collect certain debts"
+    "expl": "a person (often called a bailiff) hired by the council to collect unpaid debts"
    },
    {
     "m": "attachment of earnings",
@@ -244,7 +244,7 @@
     "expl": "money taken from your wages to pay a debt"
    }
   ],
-  "rewrite": "Dear Resident, Our records show overdue council tax (council tax arrears) of £842. 16 for the current year. If you do not pay or contact us within 14 days we will apply to the the magistrates' court (magistrates' court) for a court confirmation that the council says money is owed (liability order). A official order to attend court (summons) will be issued and costs added. Once a court confirmation that the council says money is owed is granted we may instruct an authorised debt collector (enforcement agent) or apply for an money taken from your wages to pay the debt (attachment of earnings)."
+  "rewrite": "Dear Resident, Our records show overdue council tax (council tax arrears) of £842. 16 for the current year. If you do not pay or contact us within 14 days we will apply to the the magistrates' court (magistrates' court) for a permission from a court that lets the council use stronger ways to collect unpaid Council (liability order). A official order to attend court (summons) will be issued and costs added. Once a permission from a court that lets the council use stronger ways to collect unpaid Council is granted we may instruct an a person (often called a bailiff) hired by the council to collect unpaid debts (enforcement agent) or apply for an money taken from your wages to pay the debt (attachment of earnings)."
  },
  {
   "id": "council-housing-benefit-overpayment",
@@ -319,7 +319,7 @@
     "canon": "Section 21 notice",
     "dom": "housing",
     "conf": "high",
-    "expl": "notice that a landlord may use to start ending a tenancy"
+    "expl": "a formal notice from a private landlord in England asking you to leave your home without"
    },
    {
     "m": "assured shorthold tenancy",
@@ -357,7 +357,7 @@
     "expl": "money held as protection against damage or unpaid rent"
    }
   ],
-  "rewrite": "Dear person renting the property (Tenant), We are writing to give you notice under notice that may start the process of ending your tenancy (Section 21) of the Housing Act 1988. Your the usual private rented tenancy (assured shorthold tenancy) will end on 30 April and you must leave the property by that date. This notice that the landlord wants the tenancy to end (notice to quit) does not end your the rental contract (tenancy agreement) immediately; if you do not leave we may start court process about whether you must leave the property (possession proceedings) in court. Your money held as security (deposit) is held in a government-backed scheme."
+  "rewrite": "Dear person renting the property (Tenant), We are writing to give you notice under a formal notice from a private landlord in England asking you to leave your home without (Section 21) of the Housing Act 1988. Your the usual private rented tenancy (assured shorthold tenancy) will end on 30 April and you must leave the property by that date. This notice that the landlord wants the tenancy to end (notice to quit) does not end your the rental contract (tenancy agreement) immediately; if you do not leave we may start court process about whether you must leave the property (possession proceedings) in court. Your money held as security (deposit) is held in a government-backed scheme."
  },
  {
   "id": "housing-arrears-nosp",
@@ -369,10 +369,10 @@
   "detections": [
    {
     "m": "rent arrears",
-    "canon": "rent arrears",
+    "canon": "Rent arrears",
     "dom": "housing",
     "conf": "medium",
-    "expl": "rent that is overdue"
+    "expl": "rent money you owe to your landlord because you missed payments"
    },
    {
     "m": "Notice of Seeking Possession",
@@ -418,10 +418,10 @@
    },
    {
     "m": "arrears",
-    "canon": "rent arrears",
+    "canon": "Rent arrears",
     "dom": "housing",
     "conf": "medium",
-    "expl": "rent that is overdue"
+    "expl": "rent money you owe to your landlord because you missed payments"
    },
    {
     "m": "tenancy",
@@ -431,7 +431,7 @@
     "expl": "the legal arrangement for renting a property"
    }
   ],
-  "rewrite": "Dear Mr Example, Your overdue rent payments (rent arrears) now stand at £1,530. We enclose a formal warning the landlord may go to court (Notice of Seeking Possession) under landlord notice based on a legal ground (Section 8), the serious rent arrears ground (Ground 8) of the Housing Act 1988. If the overdue payment (arrears) are not cleared we will apply to court for a court order to take back the property (possession order). The court may grant a court order letting you stay if you keep to the terms (suspended possession order) if you agree to pay the overdue rent payments by instalments and keep to the terms of your rental agreement (tenancy)."
+  "rewrite": "Dear Mr Example, Your rent money you owe to your landlord because you missed payments (rent arrears) now stand at £1,530. We enclose a formal warning the landlord may go to court (Notice of Seeking Possession) under landlord notice based on a legal ground (Section 8), the serious rent arrears ground (Ground 8) of the Housing Act 1988. If the overdue payment (arrears) are not cleared we will apply to court for a court order to take back the property (possession order). The court may grant a court order letting you stay if you keep to the terms (suspended possession order) if you agree to pay the rent money you owe to your landlord because you missed payments by instalments and keep to the terms of your rental agreement (tenancy)."
  },
  {
   "id": "housing-disrepair",
@@ -513,7 +513,7 @@
     "canon": "default notice",
     "dom": "debt",
     "conf": "high",
-    "expl": "formal warning that a credit agreement is behind"
+    "expl": "a formal warning letter from a lender saying you have missed payments and they will close"
    },
    {
     "m": "Consumer Credit Act",
@@ -558,7 +558,7 @@
     "expl": "company that holds records of borrowing and repayments"
    }
   ],
-  "rewrite": "Dear Customer, This is a formal warning that payments are behind (default notice) served under Section 87(1) of the the borrowing protection law (Consumer Credit Act) 1974. You are in overdue payment (arrears) of £312. 45. If you do not pay within 14 days we may ending the agreement (end your agreement) (ending the agreement), demand the full balance, and register a seriously behind on a credit agreement (default) with company holding your credit record (credit reference agencies), which may affect your ability to obtain credit."
+  "rewrite": "Dear Customer, This is a a formal warning letter from a lender saying you have missed payments and they will close (default notice) served under Section 87(1) of the the borrowing protection law (Consumer Credit Act) 1974. You are in overdue payment (arrears) of £312. 45. If you do not pay within 14 days we may ending the agreement (end your agreement) (ending the agreement), demand the full balance, and register a seriously behind on a credit agreement (default) with company holding your credit record (credit reference agencies), which may affect your ability to obtain credit."
  },
  {
   "id": "debt-bailiff-visit",
@@ -577,10 +577,10 @@
    },
    {
     "m": "bailiffs",
-    "canon": "enforcement agent",
-    "dom": "debt",
+    "canon": "Enforcement agent",
+    "dom": "council",
     "conf": "medium",
-    "expl": "person authorised to collect certain debts"
+    "expl": "a person (often called a bailiff) hired by the council to collect unpaid debts"
    },
    {
     "m": "Notice of Enforcement",
@@ -601,17 +601,17 @@
     "canon": "CCJ",
     "dom": "debt",
     "conf": "medium",
-    "expl": "a county court order saying someone owes money"
+    "expl": "a court order in England, Wales, or Northern Ireland confirming"
    },
    {
     "m": "CCJ",
     "canon": "CCJ",
     "dom": "debt",
     "conf": "medium",
-    "expl": "a county court order saying someone owes money"
+    "expl": "a court order in England, Wales, or Northern Ireland confirming"
    }
   ],
-  "rewrite": "Dear Occupier, We are forcing compliance through legal steps (enforcement) agents (authorised debt collector (bailiffs)) acting on behalf of the council. A formal warning before bailiffs can visit (Notice of Enforcement) was sent to you giving 7 clear days to pay. We will attend your address to take control of goods unless payment is made or a agreement listing goods while you pay (controlled goods agreement) is signed. This relates to an unpaid county court debt judgment (county court judgment) (county court debt judgment)."
+  "rewrite": "Dear Occupier, We are forcing compliance through legal steps (enforcement) agents (a person (often called a bailiff) hired by the council to collect unpaid debts (bailiffs)) acting on behalf of the council. A formal warning before bailiffs can visit (Notice of Enforcement) was sent to you giving 7 clear days to pay. We will attend your address to take control of goods unless payment is made or a agreement listing goods while you pay (controlled goods agreement) is signed. This relates to an unpaid a court order in England, Wales, or Northern Ireland confirming (county court judgment) (a court order in England, Wales, or Northern Ireland confirming)."
  },
  {
   "id": "debt-breathing-space",
@@ -992,8 +992,8 @@
     "m": "disciplinary hearing",
     "canon": "disciplinary hearing",
     "dom": "employment",
-    "conf": "high",
-    "expl": "formal work meeting about alleged conduct or performance issues"
+    "conf": "medium",
+    "expl": "a formal meeting where your employer discusses a concern about your conduct or work and"
    },
    {
     "m": "gross misconduct",
@@ -1045,7 +1045,7 @@
     "expl": "the independent service for workplace advice and conciliation"
    }
   ],
-  "rewrite": "Dear Employee, You are invited to a formal work meeting about concerns (disciplinary hearing) on 22 January to consider allegations of very serious wrongdoing at work (gross misconduct). You remain on told not to come to work during an investigation (suspension on full pay). You have the right to bring a rep or colleague (right to be accompanied) by a trade workers' representative organisation (union representative) or a colleague. If the outcome is being sacked (dismissal) you will have the right of ask an independent tribunal or court to change the decision (appeal). the workplace advice and conciliation service (Acas) guidance applies to this process."
+  "rewrite": "Dear Employee, You are invited to a a formal meeting where your employer discusses a concern about your conduct or work and (disciplinary hearing) on 22 January to consider allegations of very serious wrongdoing at work (gross misconduct). You remain on told not to come to work during an investigation (suspension on full pay). You have the right to bring a rep or colleague (right to be accompanied) by a trade workers' representative organisation (union representative) or a colleague. If the outcome is being sacked (dismissal) you will have the right of ask an independent tribunal or court to change the decision (appeal). the workplace advice and conciliation service (Acas) guidance applies to this process."
  },
  {
   "id": "employment-redundancy",
@@ -1138,10 +1138,10 @@
    },
    {
     "m": "released under investigation",
-    "canon": "released under investigation",
+    "canon": "Released under investigation",
     "dom": "police",
     "conf": "high",
-    "expl": "allowed to leave while police continue enquiries"
+    "expl": "when the police let you go home without bail conditions or a return date while they carry"
    },
    {
     "m": "police bail",
@@ -1165,7 +1165,7 @@
     "expl": "a qualified lawyer who advises and represents people"
    }
   ],
-  "rewrite": "Dear Mr Example, You were taken into police custody (arrested) and held by the police (taken into custody), where you were interviewed under formal police warning (caution). You have been allowed to leave while police continue enquiries (released under investigation) / on release from custody with conditions (police bail) to return on 3 March. You have not been formally accused of an offence (charged). You are entitled to free legal advice from a qualified lawyer (solicitor)."
+  "rewrite": "Dear Mr Example, You were taken into police custody (arrested) and held by the police (taken into custody), where you were interviewed under formal police warning (caution). You have been when the police let you go home without bail conditions or a return date while they carry (released under investigation) / on release from custody with conditions (police bail) to return on 3 March. You have not been formally accused of an offence (charged). You are entitled to free legal advice from a qualified lawyer (solicitor)."
  },
  {
   "id": "police-victim-update",
