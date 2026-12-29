@@ -373,3 +373,29 @@ h1 {
     justify-content: flex-start;
   }
 }
+
+/* Landing, trust, accessibility (29 Dec 2026) */
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.7rem 1rem;z-index:10;border-radius:0 0 .5rem 0}
+.skip-link:focus{left:0}
+.privacy-line{max-width:62ch;line-height:1.65;color:var(--muted)}
+.a11y-toolbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.worked-card{margin-bottom:1.25rem}
+.worked-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin-top:1rem}
+.worked-example{background:var(--surface-alt);border:1px solid var(--border);border-radius:.85rem;padding:1rem;line-height:1.6}
+.worked-example h3{margin:0 0 .5rem}
+.worked-before{color:var(--muted)}
+.signposting{margin-top:1.25rem;padding:1rem;border:1px solid var(--border);border-radius:.85rem;background:var(--surface-alt);line-height:1.65}
+.signposting h3{margin:0 0 .4rem}
+.signposting a,.report-line a{color:var(--accent);font-weight:700}
+.report-line{line-height:1.6;color:var(--muted)}
+.app-footer{margin-top:1.5rem;color:var(--muted);line-height:1.65}
+a:focus-visible,button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+html.large-text{font-size:125%}
+html.large-text .source-text,html.large-text .rewrite-output,html.large-text .highlighted-text{font-size:1.25rem;line-height:1.9}
+html.high-contrast{--bg:#000;--surface:#000;--surface-alt:#111;--text:#fff;--muted:#f2f2f2;--border:#fff;--accent:#ffd700;--accent-soft:#333;--highlight:#ffd700;color-scheme:dark}
+html.high-contrast body{background:#000;color:#fff}
+html.high-contrast .notice,html.high-contrast .secondary-action,html.high-contrast .example-button,html.high-contrast .domain-select,html.high-contrast .source-text,html.high-contrast .copy-fallback{background:#000;color:#fff;border-color:#fff}
+html.high-contrast .primary-action{background:#ffd700;color:#000;border-color:#ffd700}
+html.high-contrast .highlight-chip{background:#ffd700;color:#000}
+html.high-contrast .eyebrow,html.high-contrast .copy-status,html.high-contrast .signposting a,html.high-contrast .report-line a{color:#ffd700}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

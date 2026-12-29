@@ -51,6 +51,25 @@ const examples = [
 
 const sampleText = examples[0].text;
 
+const signposting = {
+  benefits: [["Citizens Advice", "https://www.citizensadvice.org.uk/benefits/"], ["GOV.UK benefits", "https://www.gov.uk/browse/benefits"]],
+  council: [["Citizens Advice", "https://www.citizensadvice.org.uk/housing/council-tax/"], ["Shelter", "https://england.shelter.org.uk/"]],
+  housing: [["Shelter", "https://england.shelter.org.uk/housing_advice"], ["Citizens Advice", "https://www.citizensadvice.org.uk/housing/"]],
+  debt: [["StepChange", "https://www.stepchange.org/"], ["Citizens Advice debt help", "https://www.citizensadvice.org.uk/debt-and-money/"]],
+  employment: [["Acas", "https://www.acas.org.uk/"], ["Citizens Advice work", "https://www.citizensadvice.org.uk/work/"]],
+  legal: [["Citizens Advice law and courts", "https://www.citizensadvice.org.uk/law-and-courts/"], ["GOV.UK courts", "https://www.gov.uk/browse/justice/courts-sentencing-tribunals"]],
+  police: [["Citizens Advice police", "https://www.citizensadvice.org.uk/law-and-courts/civil-rights/police/"], ["Victim Support", "https://www.victimsupport.org.uk/"]],
+  medical: [["NHS conditions and services", "https://www.nhs.uk/"], ["Citizens Advice health", "https://www.citizensadvice.org.uk/health/"]],
+  "mental health": [["Mind", "https://www.mind.org.uk/"], ["NHS mental health", "https://www.nhs.uk/mental-health/"]]
+};
+const defaultSignposting = [["Citizens Advice", "https://www.citizensadvice.org.uk/"]];
+
+const workedExamples = [
+  { title: "Benefits sanction", before: "Your Universal Credit may be subject to a sanction because you did not meet your claimant commitment.", after: "Your main low-income benefit may be cut because the DWP thinks you did not do what you agreed in your claimant commitment. You can usually ask them to look at the decision again." },
+  { title: "Council tax", before: "The local authority has obtained a liability order for council tax. Recovery action may continue.", after: "The council has a court order saying you owe council tax. They may keep trying to collect the money, for example from wages or benefits." },
+  { title: "Housing notice", before: "We have served a Section 21 notice and may begin possession proceedings if the rent arrears are not resolved.", after: "Your landlord has given you a formal notice to leave and may ask a court to evict you if the overdue rent is not sorted out. Check the dates on the original letter." }
+];
+
 function renderHighlights(container, segments, onSelect) {
   container.replaceChildren();
 
@@ -68,6 +87,7 @@ function renderHighlights(container, segments, onSelect) {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "highlight-chip";
+    button.setAttribute("aria-label", `Explain: ${segment.text}`);
     button.textContent = segment.text;
     button.addEventListener("mouseenter", () => onSelect(segment.detection));
     button.addEventListener("focus", () => onSelect(segment.detection));
@@ -174,16 +194,27 @@ export function createApp(root) {
   };
 
   root.innerHTML = `
+    <a class="skip-link" href="#source-text">Skip to the text box</a>
     <main class="app-shell">
       <header class="hero">
         <div>
-          <p class="eyebrow">Local-first plain English helper</p>
+          <p class="eyebrow">Private, on your device. No account. No uploads.</p>
           <h1>JargonBuster</h1>
-          <p class="hero-copy">Paste confusing official language from letters, forms, support tickets, or notices and get a calmer explanation.</p>
+          <p class="hero-copy"><strong>Paste the confusing bit. We'll translate it.</strong> Official letters from DWP, councils, housing, NHS, debt collectors, courts and employers — explained in plain English, calmly.</p>
+          <p class="privacy-line">Your letter never leaves your phone or computer. Nothing you paste is sent anywhere, stored, or used to train anything. Every explanation comes from a written glossary you can check — no AI guessing.</p>
+        </div>
+        <div class="a11y-toolbar" role="group" aria-label="Reading settings">
+          <button class="secondary-action" id="large-text-toggle" type="button" aria-pressed="false">Large text</button>
+          <button class="secondary-action" id="contrast-toggle" type="button" aria-pressed="false">High contrast</button>
         </div>
       </header>
-      <section class="notice" role="note">
-        JargonBuster explains wording in plain English. It is not legal, medical, financial, or professional advice.
+      <section class="notice" role="note" aria-label="Important">
+        <strong>JargonBuster explains wording — it is not advice.</strong> It cannot tell you what to do, whether a decision is right, or what you are entitled to.
+        Always check the original letter for dates, amounts and deadlines, and get free advice (links below your result) before you act.
+      </section>
+      <section class="card worked-card" aria-labelledby="worked-heading">
+        <div class="card-heading"><h2 id="worked-heading">See how it works</h2><p>Three real-style examples. Yours stays private in the same way.</p></div>
+        <div class="worked-grid" id="worked-grid"></div>
       </section>
       <section class="workspace">
         <section class="card examples-card" aria-labelledby="examples-heading">
@@ -230,6 +261,7 @@ export function createApp(root) {
               <p>Use this as a reading aid alongside the original wording.</p>
             </div>
             <div class="copy-controls">
+              <button class="secondary-action" id="read-button" type="button">Read result aloud</button>
               <button class="secondary-action" id="copy-button" type="button">Copy plain-English version</button>
               <span class="copy-status" id="copy-status" aria-live="polite"></span>
             </div>
@@ -248,8 +280,13 @@ export function createApp(root) {
               <ul id="check-next" class="check-list" aria-live="polite"></ul>
             </section>
           </div>
+          <div class="signposting" id="signposting" aria-live="polite"></div>
+          <p class="report-line">Spotted a wrong or confusing explanation? <a id="report-link" href="mailto:?subject=JargonBuster%20wrong%20explanation">Report it by email</a> — please do not include personal details from your letter, just the term and what looked wrong.</p>
         </section>
       </section>
+      <footer class="app-footer">
+        <p><strong>Privacy in plain English:</strong> this page works on your device. Text you paste is not uploaded, not saved, and not shared. If you install it, it can work offline. Closing the page clears what you pasted.</p>
+      </footer>
     </main>
   `;
 
@@ -265,6 +302,12 @@ export function createApp(root) {
   const analyseButton = root.querySelector("#analyse-button");
   const copyButton = root.querySelector("#copy-button");
   const copyStatus = root.querySelector("#copy-status");
+  const readButton = root.querySelector("#read-button");
+  const signpostingBox = root.querySelector("#signposting");
+  const reportLink = root.querySelector("#report-link");
+  const workedGrid = root.querySelector("#worked-grid");
+  const largeTextToggle = root.querySelector("#large-text-toggle");
+  const contrastToggle = root.querySelector("#contrast-toggle");
   const copyFallback = document.createElement("textarea");
   copyFallback.className = "copy-fallback";
   copyFallback.readOnly = true;
@@ -314,6 +357,56 @@ export function createApp(root) {
     exampleGrid.append(button);
   }
 
+  for (const ex of workedExamples) {
+    const article = document.createElement("article");
+    article.className = "worked-example";
+    const h = document.createElement("h3"); h.textContent = ex.title;
+    const b = document.createElement("p"); b.className = "worked-before";
+    const bl = document.createElement("strong"); bl.textContent = "Letter says: "; b.append(bl, ex.before);
+    const a = document.createElement("p"); a.className = "worked-after";
+    const al = document.createElement("strong"); al.textContent = "In plain English: "; a.append(al, ex.after);
+    article.append(h, b, a);
+    workedGrid.append(article);
+  }
+
+  function bindToggle(button, className) {
+    button.addEventListener("click", () => {
+      const on = document.documentElement.classList.toggle(className);
+      button.setAttribute("aria-pressed", String(on));
+    });
+  }
+  bindToggle(largeTextToggle, "large-text");
+  bindToggle(contrastToggle, "high-contrast");
+
+  readButton.addEventListener("click", () => {
+    if (!("speechSynthesis" in window)) { copyStatus.textContent = "Read-aloud is not available in this browser."; return; }
+    if (window.speechSynthesis.speaking) { window.speechSynthesis.cancel(); readButton.textContent = "Read result aloud"; return; }
+    const utterance = new SpeechSynthesisUtterance(
+      `Plain-English rewrite. ${state.rewrite} What this probably means. ${state.probableMeaning} Always check the original letter for dates, amounts and deadlines.`
+    );
+    utterance.lang = "en-GB";
+    utterance.rate = 0.95;
+    utterance.onend = () => { readButton.textContent = "Read result aloud"; };
+    readButton.textContent = "Stop reading";
+    window.speechSynthesis.speak(utterance);
+  });
+
+  function renderSignposting() {
+    const links = signposting[state.selectedDomain] || defaultSignposting;
+    signpostingBox.replaceChildren();
+    const h = document.createElement("h3"); h.textContent = "Free help with this kind of letter";
+    const p = document.createElement("p");
+    p.append("JargonBuster explains wording, not what to do. For advice: ");
+    links.forEach(([label, url], i) => {
+      const a = document.createElement("a");
+      a.href = url; a.textContent = label; a.rel = "noopener noreferrer"; a.target = "_blank";
+      p.append(a, i < links.length - 1 ? " · " : ".");
+    });
+    signpostingBox.append(h, p);
+    const term = state.activeDetection ? state.activeDetection.canonicalTerm : "";
+    reportLink.href = `mailto:?subject=${encodeURIComponent("JargonBuster wrong explanation" + (term ? `: ${term}` : ""))}&body=${encodeURIComponent("Term: " + term + "\nWhat looked wrong (no personal details please): ")}`;
+  }
+
   function syncView() {
     state.detections = detectTerms(state.text, state.selectedDomain);
     state.activeDetection = state.detections[0] || null;
@@ -331,6 +424,7 @@ export function createApp(root) {
     rewrite.textContent = state.rewrite;
     probableMeaning.textContent = state.probableMeaning;
     renderList(checkNext, state.checkNextItems);
+    renderSignposting();
 
     const foundCount = state.detections.length;
     const hasInput = state.text.trim().length > 0;

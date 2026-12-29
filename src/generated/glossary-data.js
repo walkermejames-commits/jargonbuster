@@ -5,9 +5,9 @@ export const glossaryData = {
   "totalImportsReferenced": 7,
   "importsLoaded": 7,
   "importsMissing": 0,
-  "rawEntriesDiscovered": 637,
-  "normalizedEntries": 637,
-  "mergedEntries": 589,
+  "rawEntriesDiscovered": 667,
+  "normalizedEntries": 667,
+  "mergedEntries": 618,
   "skippedEntries": 0,
   "skippedReasonSummary": [],
   "missingImports": [],
@@ -353,6 +353,66 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "indefinite leave to remain",
+      "aliases": [
+        "indefinite leave to remain",
+        "ILR",
+        "settled status"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "permission to live in the UK permanently",
+      "shortExplanation": "Indefinite leave to remain means you can live in the UK permanently, with no time limit. What to check: It can be lost after long absences from the UK. Keep evidence of your status safe.",
+      "replacementSuggestion": "permission to live in the UK permanently",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "biometric residence permit",
+      "aliases": [
+        "biometric residence permit",
+        "BRP"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a card that proved your immigration status",
+      "shortExplanation": "A biometric residence permit was a card showing your immigration status and permission to work or rent. Status is now mostly digital (an eVisa). What to check: Check GOV.UK for how to prove your status online.",
+      "replacementSuggestion": "a card proving immigration status",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Priority Services Register",
+      "aliases": [
+        "Priority Services Register"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "free extra help from energy and water companies if you are vulnerable",
+      "shortExplanation": "The Priority Services Register is a free scheme giving extra help from energy and water companies if you are older, disabled, ill or otherwise vulnerable. What to check: You can join through your supplier, and it can help in a power cut.",
+      "replacementSuggestion": "free extra help for vulnerable customers",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
       "term": "mandatory reconsideration",
       "aliases": [
         "mandatory reconsideration",
@@ -498,6 +558,45 @@ export const glossaryData = {
       ],
       "contexts": [
         "employment"
+      ]
+    },
+    {
+      "term": "independent review panel",
+      "aliases": [
+        "independent review panel"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "an independent group that checks a school exclusion decision",
+      "shortExplanation": "An independent review panel checks whether a permanent exclusion decision was lawful and fair. It can ask the governing board to think again. What to check: There is a deadline to apply, and you can bring a representative.",
+      "replacementSuggestion": "an independent panel that checks the decision",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "driving disqualification",
+      "aliases": [
+        "driving disqualification",
+        "disqualification from driving"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "being banned from driving",
+      "shortExplanation": "Disqualification means a court has banned you from driving for a set time. What to check: Driving while disqualified is a serious offence. Check the exact end date of the ban.",
+      "replacementSuggestion": "a ban from driving",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
       ]
     },
     {
@@ -775,6 +874,46 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "HM Revenue and Customs",
+      "aliases": [
+        "HM Revenue and Customs",
+        "HMRC"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the government department for tax",
+      "shortExplanation": "HM Revenue and Customs (HMRC) is the government department that collects tax and pays some benefits such as Child Benefit. What to check: Real HMRC letters never ask for bank details by text or email. If unsure, contact HMRC using the number on GOV.UK, not the letter.",
+      "replacementSuggestion": "the tax department",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "fixed period exclusion",
+      "aliases": [
+        "fixed period exclusion",
+        "suspension from school"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "sent home from school for a set number of days",
+      "shortExplanation": "A fixed period exclusion means a pupil is sent home from school for a set number of days, then returns. What to check: The school should set work for the pupil and tell you the return date.",
+      "replacementSuggestion": "sent home from school for a set time",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
       "term": "council tax reduction",
       "aliases": [
         "council tax reduction",
@@ -849,6 +988,25 @@ export const glossaryData = {
       "tags": [
         "legal",
         "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "administrative review",
+      "aliases": [
+        "administrative review"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "asking the Home Office to check its own decision for mistakes",
+      "shortExplanation": "An administrative review is asking the Home Office to check its decision for a caseworking error. What to check: There is a short deadline and usually a fee. It is not the same as an appeal.",
+      "replacementSuggestion": "asking the Home Office to check for mistakes",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
       ],
       "contexts": [
         "legal"
@@ -1090,6 +1248,46 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "energy disconnection",
+      "aliases": [
+        "energy disconnection",
+        "disconnection"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "having your gas or electricity cut off",
+      "shortExplanation": "Disconnection means your gas or electricity supply is cut off, usually for unpaid debt. It is meant to be a last resort. What to check: Contact your supplier and Citizens Advice straight away; extra protection applies to some households.",
+      "replacementSuggestion": "having your energy cut off",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "fixed penalty notice",
+      "aliases": [
+        "fixed penalty notice",
+        "FPN"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "an on-the-spot fine you can pay instead of going to court",
+      "shortExplanation": "A fixed penalty notice is a fine offered for an offence such as speeding or littering. Paying it usually ends the matter. What to check: Check the deadline; ignoring it can lead to court and higher costs.",
+      "replacementSuggestion": "an on-the-spot fine",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
       "term": "Claimant commitment",
       "aliases": [
         "Claimant commitment",
@@ -1293,6 +1491,85 @@ export const glossaryData = {
       ],
       "contexts": [
         "medical"
+      ]
+    },
+    {
+      "term": "permanent exclusion",
+      "aliases": [
+        "permanent exclusion"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "expelled from school for good",
+      "shortExplanation": "A permanent exclusion means a pupil is expelled and cannot return to that school. What to check: You can ask the governing board to review it, then an independent review panel. The council must arrange alternative education.",
+      "replacementSuggestion": "expelled from school for good",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "pupil referral unit",
+      "aliases": [
+        "pupil referral unit",
+        "PRU"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a school for pupils who cannot attend mainstream school",
+      "shortExplanation": "A pupil referral unit is a type of school for pupils who cannot attend a mainstream school, often after exclusion. What to check: Ask how long the placement lasts and how your child can return to mainstream school.",
+      "replacementSuggestion": "a school for pupils who cannot attend mainstream school",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "immigration sponsor",
+      "aliases": [
+        "immigration sponsor",
+        "sponsor licence"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "an employer or organisation that supports a visa application",
+      "shortExplanation": "An immigration sponsor is an employer or organisation licensed by the Home Office to support someone's visa application. What to check: If your sponsor loses its licence, your visa may be affected. Get advice quickly.",
+      "replacementSuggestion": "the organisation supporting the visa",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "licence endorsement",
+      "aliases": [
+        "licence endorsement",
+        "endorsement"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a record of a driving offence on your licence",
+      "shortExplanation": "An endorsement is the record of a driving offence and penalty points on your licence. What to check: You may need to tell your insurer about endorsements.",
+      "replacementSuggestion": "an offence record on your licence",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
       ]
     },
     {
@@ -1926,6 +2203,66 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "school exclusion",
+      "aliases": [
+        "school exclusion",
+        "exclusion from school"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "being sent home from school as a punishment",
+      "shortExplanation": "A school exclusion means a pupil is sent home and not allowed in school for a set time, or permanently. What to check: The school must tell you the reason and length in writing. You can make representations to the governing board.",
+      "replacementSuggestion": "being sent home from school",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "prepayment meter",
+      "aliases": [
+        "prepayment meter",
+        "pay as you go meter"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a meter where you pay for energy before you use it",
+      "shortExplanation": "A prepayment meter means you pay for gas or electricity in advance by topping up. What to check: Suppliers must follow rules before fitting one for debt, and cannot force-fit for some vulnerable households. Citizens Advice can help.",
+      "replacementSuggestion": "a pay-before-you-use energy meter",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Energy Ombudsman",
+      "aliases": [
+        "Energy Ombudsman",
+        "ombudsman"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "an independent service that settles complaints about energy companies",
+      "shortExplanation": "The Energy Ombudsman is an independent service that can settle complaints about energy companies for free. What to check: Usually you must complain to the supplier first and give them time to respond.",
+      "replacementSuggestion": "an independent complaints service",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
       "term": "liability order",
       "aliases": [
         "liability order",
@@ -2239,6 +2576,83 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "governing board",
+      "aliases": [
+        "governing board",
+        "school governors"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "the group that oversees a school",
+      "shortExplanation": "The governing board is the group of volunteers who oversee a school and can review decisions such as exclusions. What to check: You usually have the right to make representations to them in writing or in person.",
+      "replacementSuggestion": "the group that oversees the school",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "leave to remain",
+      "aliases": [
+        "leave to remain"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "permission to live in the UK",
+      "shortExplanation": "Leave to remain is permission from the Home Office to live in the UK for a set time. What to check: Check the expiry date and conditions, such as whether you can work or claim benefits. Get immigration advice before it expires.",
+      "replacementSuggestion": "permission to live in the UK",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "standing charge",
+      "aliases": [
+        "standing charge"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a daily charge for being connected to energy",
+      "shortExplanation": "A standing charge is a fixed daily amount you pay for gas or electricity connection, even if you use none. What to check: Compare both the standing charge and unit rate when switching tariff.",
+      "replacementSuggestion": "a daily connection charge",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "driving licence",
+      "aliases": [
+        "driving licence"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "the official document that lets you drive",
+      "shortExplanation": "A driving licence is the official document showing you are allowed to drive certain vehicles. What to check: Keep your address up to date with DVLA or you may be fined.",
+      "replacementSuggestion": "your licence to drive",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
       "term": "default notice",
       "aliases": [
         "default notice",
@@ -2547,6 +2961,25 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "penalty points",
+      "aliases": [
+        "penalty points"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "points added to your licence for driving offences",
+      "shortExplanation": "Penalty points are added to your driving licence for offences such as speeding. Reaching 12 points usually means a driving ban. What to check: Points stay on your record for a set number of years.",
+      "replacementSuggestion": "points on your driving licence",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
       "term": "notice period",
       "aliases": [
         "notice period",
@@ -2672,6 +3105,45 @@ export const glossaryData = {
       ],
       "contexts": [
         "police"
+      ]
+    },
+    {
+      "term": "Child Benefit",
+      "aliases": [
+        "Child Benefit"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "money to help with the cost of raising a child",
+      "shortExplanation": "Child Benefit is money paid to help with the cost of raising a child. What to check: Check who in the household claims it, as it can affect National Insurance credits and may need to be paid back through tax at higher incomes.",
+      "replacementSuggestion": "money to help raise a child",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "energy tariff",
+      "aliases": [
+        "energy tariff",
+        "tariff"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "the price plan for your gas or electricity",
+      "shortExplanation": "An energy tariff is the price plan for your gas or electricity, made up of a unit rate and a standing charge. What to check: Check when a fixed tariff ends and what you will move onto.",
+      "replacementSuggestion": "your energy price plan",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
       ]
     },
     {
@@ -2867,22 +3339,25 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "Safeguarding",
+      "term": "safeguarding",
       "aliases": [
+        "safeguarding",
         "Safeguarding"
       ],
-      "category": "medical",
-      "domain": "medical",
-      "tinyExplanation": "steps taken by health, social care, or council staff to protect a child or vulnerable",
-      "shortExplanation": "Steps taken by health, social care, or council staff to protect a child or vulnerable adult from harm, abuse, or neglect. What to check: Safeguarding teams aim to listen to what you want and keep you safe. You can ask who your main contact is.",
-      "replacementSuggestion": "steps taken by health, social care, or council staff to protect a child or vulnerable",
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "keeping children and vulnerable people safe from harm",
+      "shortExplanation": "Safeguarding means the steps organisations must take to keep children and vulnerable adults safe from harm or neglect. What to check: If you are worried about someone's safety, contact your council's safeguarding team or the police in an emergency.",
+      "replacementSuggestion": "keeping people safe from harm",
       "ambiguous": false,
       "priority": 10,
       "tags": [
+        "legal",
         "nhs",
         "medical"
       ],
       "contexts": [
+        "legal",
         "medical"
       ]
     },
@@ -3100,6 +3575,64 @@ export const glossaryData = {
       ],
       "contexts": [
         "housing"
+      ]
+    },
+    {
+      "term": "tax credits",
+      "aliases": [
+        "tax credits"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "older payments to help with living costs and children",
+      "shortExplanation": "Tax credits were payments from HMRC to help people on low incomes and families with children. Most people have now moved to Universal Credit. What to check: Check whether you should now be on Universal Credit, and check any overpayment dates and amounts carefully.",
+      "replacementSuggestion": "older payments to help with living costs",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "tax penalty",
+      "aliases": [
+        "tax penalty",
+        "penalty charge"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a fine for late or wrong tax information",
+      "shortExplanation": "A tax penalty is a fine HMRC charges for things like late tax returns or wrong information. What to check: Check the deadline to appeal and whether you had a reasonable excuse. Citizens Advice can help.",
+      "replacementSuggestion": "a fine for late or wrong tax information",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "deportation",
+      "aliases": [
+        "deportation"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "being forced to leave the UK",
+      "shortExplanation": "Deportation means the Home Office forces someone to leave the UK, usually after a serious criminal conviction. What to check: There may be a right to appeal. Get immigration advice urgently.",
+      "replacementSuggestion": "being forced to leave the UK",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
       ]
     },
     {
@@ -4536,6 +5069,27 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "asylum",
+      "aliases": [
+        "asylum",
+        "asylum claim",
+        "asylum seeker"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "asking the UK for protection because it is not safe at home",
+      "shortExplanation": "Asylum means asking the UK government for protection because you would be in danger in your home country. What to check: Get specialist immigration advice as soon as possible, for example from a charity such as the Refugee Council.",
+      "replacementSuggestion": "asking the UK for protection",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
       "term": "HTTP",
       "aliases": [
         "HTTP",
@@ -4757,6 +5311,26 @@ export const glossaryData = {
       ],
       "contexts": [
         "employment"
+      ]
+    },
+    {
+      "term": "SORN",
+      "aliases": [
+        "SORN",
+        "statutory off road notification"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "telling DVLA your vehicle is off the road and not taxed",
+      "shortExplanation": "A SORN (Statutory Off Road Notification) tells DVLA your vehicle is kept off public roads, so you do not pay vehicle tax. What to check: The vehicle must not be driven or parked on a public road while SORN is in place.",
+      "replacementSuggestion": "telling DVLA the vehicle is off the road",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal"
+      ],
+      "contexts": [
+        "legal"
       ]
     },
     {
