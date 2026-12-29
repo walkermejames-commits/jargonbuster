@@ -622,10 +622,10 @@
       "caseSensitiveAliases": [],
       "domain": "hmrc-tax",
       "ambiguity": "Courts also make attachment of earnings orders for other debts or fines. DWP Direct Earnings Attachment and coding out are separate routes.",
-      "definition": "If a court makes this order, your employer must take money from your wages to pay the debt named in it.",
+      "definition": "If a court makes this order, your employer must take money from your wages to pay the debt named in it. The order states a normal deduction rate (how much is taken) and a protected earnings rate (the minimum take-home pay your employer must leave you).",
       "exampleSentence": "The court has issued an attachment of earnings order for tax debt.",
-      "whatToCheck": "Check the court, creditor and deduction amounts. Ask the court or a debt adviser about your options.",
-      "confidence": "medium",
+      "whatToCheck": "Check the court, creditor, normal deduction rate and protected earnings rate. You can ask the court to change (vary) the order, for example if your circumstances change; a debt adviser can help you work out your options.",
+      "confidence": "high",
       "flagged": false
     },
     {

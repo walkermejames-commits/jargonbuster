@@ -141,10 +141,10 @@
       "caseSensitiveAliases": [],
       "domain": "employment",
       "ambiguity": "A without prejudice discussion uses a separate legal rule and usually involves an existing dispute.",
-      "definition": "A discussion about ending employment on agreed terms. The law can keep it out of evidence in some ordinary unfair dismissal claims, subject to exceptions.",
+      "definition": "A discussion about ending employment on agreed terms. The law can keep it out of evidence in some ordinary unfair dismissal claims. It does not cover discrimination, automatically unfair dismissal (for example whistleblowing) or breach-of-contract claims, and protection can be lost if the employer behaves improperly.",
       "exampleSentence": "We invite you to a protected conversation about a proposed settlement.",
-      "whatToCheck": "Ask what is being proposed and when you need to respond. Consider independent advice before agreeing terms.",
-      "confidence": "medium",
+      "whatToCheck": "Ask what is being proposed and when you need to respond. Bullying, undue pressure or not being given reasonable time to consider can affect the protection; the Acas Code suggests 10 calendar days to consider a written settlement offer. Consider independent advice before agreeing terms.",
+      "confidence": "high",
       "flagged": false
     }
   ]
