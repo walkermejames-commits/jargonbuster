@@ -146,6 +146,15 @@ function matchesKeyword(text, keyword) {
 }
 
 export function inferDomain(term) {
+  // An explicit, recognised domain on the entry wins. Keyword
+  // inference over tags/contexts mislabels cross-domain terms
+  // (Housing Benefit -> housing, creditor -> council, referral ->
+  // benefits), which then distorts same-domain scoring.
+  const explicitDomain = normalizeValue(term.domain);
+  if (explicitDomain !== "general" && domainOptions.some((option) => option.value === explicitDomain)) {
+    return explicitDomain;
+  }
+
   const haystack = [
     normalizeValue(term.domain) === "general" ? "" : term.domain,
     normalizeValue(term.category) === "general" ? "" : term.category,

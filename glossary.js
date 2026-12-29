@@ -1,18 +1,17 @@
 import { softwareDevelopmentDictionary } from "./software-development-dictionary.js";
-import { postalUkDictionary } from "./postal-uk-dictionary.js";
-import { postalUsDictionary } from "./postal-us-dictionary.js";
-import { logisticsDictionary } from "./logistics-dictionary.js";
 import { healthcareNhsDictionary } from "./healthcare-nhs-dictionary.js";
 import { radiologyNhsDictionary } from "./radiology-nhs-dictionary.js";
 import { mentalHealthNhsDictionary } from "./mental-health-nhs-dictionary.js";
-import { healthcareUsGeneralDictionary } from "./healthcare-us-general-dictionary.js";
-import { academiaPhysicsDictionary } from "./academia-physics-dictionary.js";
-import { academiaChemistryNarcoticsForensicsDictionary } from "./academia-chemistry-narcotics-forensics-dictionary.js";
-import { academiaPoliticalScienceDictionary } from "./academia-political-science-dictionary.js";
-import { academiaPoliticalScienceEuropeDictionary } from "./academia-political-science-europe-dictionary.js";
-import { oncologyHospiceUsDictionary } from "./oncology-hospice-us-dictionary.js";
 import { oncologyHospiceNhsDictionary } from "./oncology-hospice-nhs-dictionary.js";
 import { legalDictionary } from "./legal-dictionary.js";
+import { ukOfficialLettersDictionary } from "./uk-official-letters-dictionary.js";
+
+// Deliberately NOT loaded by default (Dec 2026 coverage check): the
+// academia-*, healthcare-us-*, oncology-hospice-us, postal-* and
+// logistics dictionaries. Their terms (BE = cocaine metabolite,
+// top = quark, attachment = mailpiece) caused false positives in
+// official letters. The files remain in the repo for possible
+// opt-in use; do not re-add them to the default build.
 
 const seedDictionary = {
   version: "1.0",
@@ -116,7 +115,7 @@ const supportDictionary = {
     },
     {
       term: "possession proceedings",
-      aliases: ["possession claim", "possession order", "possession hearing"],
+      aliases: ["possession claim", "possession hearing"],
       category: "housing",
       domain: "housing",
       tiny: "court process about whether someone must leave a home",
@@ -194,7 +193,7 @@ const supportDictionary = {
     },
     {
       term: "enforcement agent",
-      aliases: ["bailiff", "certificated enforcement agent"],
+      aliases: ["bailiff", "bailiffs", "certificated enforcement agent"],
       category: "debt",
       domain: "debt",
       tiny: "person authorised to collect certain debts",
@@ -424,21 +423,6 @@ const glossary = mergeGlossaries([
     category: entry.category || softwareDevelopmentDictionary.category,
     domain: softwareDevelopmentDictionary.category
   })),
-  ...postalUkDictionary.terms.map((entry) => ({
-    ...entry,
-    category: entry.category || postalUkDictionary.category,
-    domain: postalUkDictionary.category
-  })),
-  ...postalUsDictionary.terms.map((entry) => ({
-    ...entry,
-    category: entry.category || postalUsDictionary.category,
-    domain: postalUsDictionary.category
-  })),
-  ...logisticsDictionary.terms.map((entry) => ({
-    ...entry,
-    category: entry.category || logisticsDictionary.category,
-    domain: logisticsDictionary.category
-  })),
   ...healthcareNhsDictionary.terms.map((entry) => ({
     ...entry,
     category: entry.category || healthcareNhsDictionary.category,
@@ -454,36 +438,6 @@ const glossary = mergeGlossaries([
     category: entry.category || mentalHealthNhsDictionary.category,
     domain: mentalHealthNhsDictionary.category
   })),
-  ...healthcareUsGeneralDictionary.terms.map((entry) => ({
-    ...entry,
-    category: entry.category || healthcareUsGeneralDictionary.category,
-    domain: healthcareUsGeneralDictionary.category
-  })),
-  ...academiaPhysicsDictionary.terms.map((entry) => ({
-    ...entry,
-    category: entry.category || academiaPhysicsDictionary.category,
-    domain: academiaPhysicsDictionary.category
-  })),
-  ...academiaChemistryNarcoticsForensicsDictionary.terms.map((entry) => ({
-    ...entry,
-    category: entry.category || academiaChemistryNarcoticsForensicsDictionary.category,
-    domain: academiaChemistryNarcoticsForensicsDictionary.category
-  })),
-  ...academiaPoliticalScienceDictionary.terms.map((entry) => ({
-    ...entry,
-    category: entry.category || academiaPoliticalScienceDictionary.category,
-    domain: academiaPoliticalScienceDictionary.category
-  })),
-  ...academiaPoliticalScienceEuropeDictionary.terms.map((entry) => ({
-    ...entry,
-    category: entry.category || academiaPoliticalScienceEuropeDictionary.category,
-    domain: academiaPoliticalScienceEuropeDictionary.category
-  })),
-  ...oncologyHospiceUsDictionary.terms.map((entry) => ({
-    ...entry,
-    category: entry.category || oncologyHospiceUsDictionary.category,
-    domain: oncologyHospiceUsDictionary.category
-  })),
   ...oncologyHospiceNhsDictionary.terms.map((entry) => ({
     ...entry,
     category: entry.category || oncologyHospiceNhsDictionary.category,
@@ -494,6 +448,11 @@ const glossary = mergeGlossaries([
     category: entry.category || legalDictionary.category,
     domain: legalDictionary.category
   })),
+  ...ukOfficialLettersDictionary.terms.map((entry) => ({
+    ...entry,
+    category: entry.category || ukOfficialLettersDictionary.category,
+    domain: entry.domain || ukOfficialLettersDictionary.category
+  })),
   ...compoundTerms
 ]);
 
@@ -503,7 +462,7 @@ export function getGlossary() {
 
 export function getSeedDictionary() {
   return {
-    dictionaries: [seedDictionary, supportDictionary, softwareDevelopmentDictionary, postalUkDictionary, postalUsDictionary, logisticsDictionary, healthcareNhsDictionary, radiologyNhsDictionary, mentalHealthNhsDictionary, healthcareUsGeneralDictionary, academiaPhysicsDictionary, academiaChemistryNarcoticsForensicsDictionary, academiaPoliticalScienceDictionary, academiaPoliticalScienceEuropeDictionary, oncologyHospiceUsDictionary, oncologyHospiceNhsDictionary, legalDictionary],
+    dictionaries: [seedDictionary, supportDictionary, softwareDevelopmentDictionary, healthcareNhsDictionary, radiologyNhsDictionary, mentalHealthNhsDictionary, oncologyHospiceNhsDictionary, legalDictionary, ukOfficialLettersDictionary],
     compounds: compoundTerms
   };
 }

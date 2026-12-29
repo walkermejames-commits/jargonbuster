@@ -54,7 +54,7 @@ npm test
 
 The app stays offline-first by using local dictionary files.
 
-1. Add or update terms in `glossary.js` or one of the `*-dictionary.js` files.
+1. Add or update terms in `glossary.js`, `uk-official-letters-dictionary.js` (UK benefits/council/housing/debt/court/police/employment/NHS terms — the file to extend with new term databases), or one of the other `*-dictionary.js` files. Acronym aliases (PIP, CPS) match case-sensitively; never add aliases that are ordinary English words (be, us, fit, top, mr). The academia-*, US healthcare, postal-* and logistics dictionaries are deliberately not loaded by default — they caused false positives in official letters.
 2. Include a clear `term`, useful `aliases`, a short explanation, and a `replaceWith` plain-English suggestion.
 3. Add `tags`, `contexts`, `category`, `domain`, `ambiguous`, and `priority` where helpful.
 4. Run `npm run prepare:glossary` or `npm run build`.

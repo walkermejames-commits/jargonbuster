@@ -2,22 +2,630 @@ export const glossaryData = {
   "version": "1.0",
   "name": "jargon-buster-glossary",
   "extractedFrom": "glossary.js",
-  "totalImportsReferenced": 15,
-  "importsLoaded": 15,
+  "totalImportsReferenced": 7,
+  "importsLoaded": 7,
   "importsMissing": 0,
-  "rawEntriesDiscovered": 836,
-  "normalizedEntries": 836,
-  "mergedEntries": 757,
+  "rawEntriesDiscovered": 637,
+  "normalizedEntries": 637,
+  "mergedEntries": 589,
   "skippedEntries": 0,
   "skippedReasonSummary": [],
   "missingImports": [],
   "terms": [
     {
+      "term": "limited capability for work and work-related activity",
+      "aliases": [
+        "limited capability for work and work-related activity",
+        "LCWRA"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "DWP accepts you cannot work or prepare for work",
+      "shortExplanation": "Limited capability for work and work-related activity means DWP accepts you cannot work and cannot do activities to prepare for work.",
+      "replacementSuggestion": "DWP accepts you cannot work or prepare for work",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Approved Mental Health Professional",
+      "aliases": [
+        "Approved Mental Health Professional",
+        "AMHP"
+      ],
+      "category": "mental health",
+      "domain": "mental health",
+      "tinyExplanation": "professional who can apply for someone to be detained for assessment",
+      "shortExplanation": "An Approved Mental Health Professional (AMHP) is a trained professional who assesses whether someone should be detained in hospital under the Mental Health Act. What to check: The AMHP is independent from the doctors and must talk to your nearest relative where possible.",
+      "replacementSuggestion": "professional who assesses for detention",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "mental-health",
+        "nhs"
+      ],
+      "contexts": [
+        "mental health"
+      ]
+    },
+    {
+      "term": "Employment and Support Allowance",
+      "aliases": [
+        "Employment and Support Allowance",
+        "ESA",
+        "new style esa"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "benefit for people who cannot work because of illness or disability",
+      "shortExplanation": "Employment and Support Allowance (ESA) is a benefit for people whose health condition or disability limits their ability to work. What to check: Check which group you have been placed in and whether it is 'new style' (based on National Insurance) or income-related. Citizens Advice can check you are getting the right amount.",
+      "replacementSuggestion": "the sickness benefit",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "individual voluntary arrangement",
+      "aliases": [
+        "individual voluntary arrangement",
+        "IVA"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "formal agreement to pay what you can afford towards debts",
+      "shortExplanation": "An individual voluntary arrangement is a formal agreement, arranged by an insolvency practitioner, to pay what you can afford towards your debts over a set period. What to check: Get free, independent advice from StepChange or Citizens Advice before signing up to any IVA, as private companies may charge fees.",
+      "replacementSuggestion": "formal agreement to repay what you can afford",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Personal Independence Payment",
+      "aliases": [
+        "Personal Independence Payment",
+        "PIP"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "benefit for people with a long-term health condition or disability",
+      "shortExplanation": "Personal Independence Payment (PIP) is a benefit for people with a long-term health condition or disability. It has a daily living part and a mobility part. What to check: Check how long your award lasts and the points you were given. If you disagree with the decision, you can ask for a mandatory reconsideration (check the letter for the deadline and current rules).",
+      "replacementSuggestion": "the disability benefit",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "discretionary housing payment",
+      "aliases": [
+        "discretionary housing payment",
+        "DHP"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "extra council money that may help with rent",
+      "shortExplanation": "A discretionary housing payment is extra money from the council that may help with rent or housing costs. It is not guaranteed and usually lasts for a limited time. What to check: These payments are usually temporary, so use the time to speak to Shelter or your council about a longer-term plan.",
+      "replacementSuggestion": "extra council help with rent",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "council",
+        "housing"
+      ],
+      "contexts": [
+        "benefits",
+        "council",
+        "housing",
+        "rent"
+      ]
+    },
+    {
+      "term": "Released under investigation",
+      "aliases": [
+        "Released under investigation",
+        "RUI",
+        "released under investigation",
+        "under investigation"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "when the police let you go home without bail conditions or a return date while they carry",
+      "shortExplanation": "When the police let you go home without bail conditions or a return date while they carry on looking into a case. What to check: Keep your contact details up to date with your solicitor and the police. They will tell you later if the case is closed or if you are charged.",
+      "replacementSuggestion": "when the police let you go home without bail conditions or a return date while they carry",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police",
+        "custody",
+        "investigation"
+      ],
+      "contexts": [
+        "police",
+        "arrest",
+        "custody"
+      ]
+    },
+    {
+      "term": "Notice of Seeking Possession",
+      "aliases": [
+        "Notice of Seeking Possession",
+        "notice seeking possession",
+        "NOSP"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "formal warning that a landlord may ask the court to end your tenancy",
+      "shortExplanation": "A Notice of Seeking Possession is a formal warning from a landlord that they may ask the court for possession of the property. It does not by itself mean you must leave. What to check: This is a warning, not an eviction date. Contact your housing officer immediately to agree a repayment plan and speak to Shelter.",
+      "replacementSuggestion": "formal warning the landlord may go to court",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "House in Multiple Occupation",
+      "aliases": [
+        "House in Multiple Occupation",
+        "HMO"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a rented home shared by people from more than one household who share things like a",
+      "shortExplanation": "A rented home shared by people from more than one household who share things like a kitchen or bathroom. What to check: Landlords of larger HMOs need a special licence from the council and must meet stricter fire safety rules.",
+      "replacementSuggestion": "a rented home shared by people from more than one household who share things like a",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Performance improvement plan",
+      "aliases": [
+        "Performance improvement plan",
+        "PIP"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a written plan from your employer setting out targets to help you improve your work over",
+      "shortExplanation": "A written plan from your employer setting out targets to help you improve your work over a set time. What to check: Make sure the targets are clear, realistic, and that they offer you training or support. Keep copies of all feedback.",
+      "replacementSuggestion": "a written plan from your employer setting out targets to help you improve your work over",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "limited capability for work",
+      "aliases": [
+        "limited capability for work",
+        "LCW"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "DWP accepts your health limits your ability to work",
+      "shortExplanation": "Limited capability for work means DWP accepts your health condition limits your ability to work. What to check: Check if the letter says LCW (you may still need to do steps to prepare for work) or LCWRA (you do not have to do work-related activities). Check the current extra payment rules with Citizens Advice.",
+      "replacementSuggestion": "DWP accepts your health limits your ability to work",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Work Capability Assessment",
+      "aliases": [
+        "Work Capability Assessment",
+        "WCA"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "assessment of how your health affects your ability to work",
+      "shortExplanation": "A Work Capability Assessment checks how your health condition affects your ability to work or do work-related activities. What to check: Keep a copy of the form you filled in. You can ask to record the assessment or bring someone with you for support. Check GOV.UK or Citizens Advice for current guidance.",
+      "replacementSuggestion": "assessment of how your health affects work",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "suspended possession order",
+      "aliases": [
+        "suspended possession order"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "court order that lets you stay if you keep to payment terms",
+      "shortExplanation": "A suspended possession order means the court has made a possession order but you can stay in the property if you keep to the terms, usually paying rent plus an amount towards arrears.",
+      "replacementSuggestion": "court order letting you stay if you keep to the terms",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "controlled goods agreement",
+      "aliases": [
+        "controlled goods agreement"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "agreement where bailiffs list goods but leave them while you pay",
+      "shortExplanation": "A controlled goods agreement is where enforcement agents list goods they could take, but leave them with you while you pay as agreed. Breaking the agreement can mean they return to take the goods.",
+      "replacementSuggestion": "agreement listing goods while you pay",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Individual funding request",
+      "aliases": [
+        "Individual funding request",
+        "IFR"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a special request from your doctor asking the local NHS to pay for a treatment",
+      "shortExplanation": "A special request from your doctor asking the local NHS to pay for a treatment that is not normally funded, because your case is unusual. What to check: Your doctor handles the paperwork. Ask them how to appeal if the panel turns it down.",
+      "replacementSuggestion": "a special request from your doctor asking the local NHS to pay for a treatment",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Court of Protection deputy",
+      "aliases": [
+        "Court of Protection deputy"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "someone chosen by the Court of Protection to make decisions for a person who can no",
+      "shortExplanation": "Someone chosen by the Court of Protection to make decisions for a person who can no longer make them and does not have a Lasting Power of Attorney. What to check: A deputy must always act in the person's best interests and send regular reports to the Office of the Public Guardian.",
+      "replacementSuggestion": "someone chosen by the Court of Protection to make decisions for a person who can no",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "mandatory reconsideration",
+      "aliases": [
+        "mandatory reconsideration",
+        "MR",
+        "request a reconsideration"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the first step to challenge a benefit decision you think is wrong",
+      "shortExplanation": "The first step to challenge a benefit decision you think is wrong. A different person at the DWP looks at your claim again. What to check: You usually have one month from the date of the letter to ask (check current figure on the letter). Put your reasons in writing and send any extra proof you have. Citizens Advice can help.",
+      "replacementSuggestion": "the first step to challenge a benefit decision you think is wrong",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp",
+        "appeal"
+      ],
+      "contexts": [
+        "benefits",
+        "universal credit",
+        "pip",
+        "dwp"
+      ]
+    },
+    {
+      "term": "assured shorthold tenancy",
+      "aliases": [
+        "assured shorthold tenancy",
+        "AST"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "the most common type of private rented tenancy",
+      "shortExplanation": "An assured shorthold tenancy is the most common type of private rented tenancy in England. What to check: Check that your deposit was protected in a government-approved scheme and that you were given gas safety and energy certificates.",
+      "replacementSuggestion": "the usual private rented tenancy",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "acknowledgment of service",
+      "aliases": [
+        "acknowledgment of service",
+        "acknowledgement of service"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "form telling the court you received a claim and what you intend to do",
+      "shortExplanation": "An acknowledgment of service is a form telling the court you received a claim and whether you intend to defend it. There is a deadline.",
+      "replacementSuggestion": "form confirming you received the claim",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "court",
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Crown Prosecution Service",
+      "aliases": [
+        "Crown Prosecution Service",
+        "CPS"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "the service that decides whether to charge and prosecutes criminal cases",
+      "shortExplanation": "The Crown Prosecution Service (CPS) decides whether someone should be charged with a criminal offence and prosecutes cases in court. What to check: The CPS is separate from the police. Your solicitor can track updates on their decision.",
+      "replacementSuggestion": "the prosecution service",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Lasting Power of Attorney",
+      "aliases": [
+        "Lasting Power of Attorney",
+        "LPA"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a legal document where you choose someone you trust to make health or money decisions for",
+      "shortExplanation": "A legal document where you choose someone you trust to make health or money decisions for you if you ever become unable to make them yourself. What to check: There are two types: one for health and care, and one for property and finances. It must be registered with the Office of the Public Guardian before it can be used.",
+      "replacementSuggestion": "a legal document where you choose someone you trust to make health or money decisions for",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "homelessness application",
+      "aliases": [
+        "homelessness application",
+        "homeless application"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "asking the council for help because you are homeless or may lose your home",
+      "shortExplanation": "A homelessness application is asking the council for help because you are homeless or threatened with homelessness. The council must look into your situation. What to check: The council should give you a 'Personalised Housing Plan' setting out what steps both you and they will take. Shelter can give free advice on your rights.",
+      "replacementSuggestion": "asking the council for homelessness help",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "statutory redundancy pay",
+      "aliases": [
+        "statutory redundancy pay"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "the minimum redundancy payment set by law",
+      "shortExplanation": "Statutory redundancy pay is the minimum redundancy payment set by law, based on age, pay and length of service.",
+      "replacementSuggestion": "minimum redundancy payment set by law",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "change of circumstances",
+      "aliases": [
+        "change of circumstances",
+        "changes of circumstances"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a change in your life that may affect your benefit",
+      "shortExplanation": "A change of circumstances is a change such as moving home, starting work or someone moving in or out, which may affect how much benefit you get. What to check: Report changes as soon as they happen in your online account or by phone. Keep a note of the date you told them.",
+      "replacementSuggestion": "a change that may affect your benefit",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "council",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits",
+        "council"
+      ]
+    },
+    {
+      "term": "temporary accommodation",
+      "aliases": [
+        "temporary accommodation"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "short-term housing provided while longer-term housing is sorted out",
+      "shortExplanation": "Temporary accommodation is short-term housing, such as a hostel or flat, provided while longer-term housing is arranged. What to check: Check how much rent or service charge you need to pay and claim Housing Benefit or Universal Credit if you need help paying for it. If the place is unsafe, tell the council in writing and contact Shelter.",
+      "replacementSuggestion": "short-term housing",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "credit reference agency",
+      "aliases": [
+        "credit reference agency",
+        "credit reference agencies"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "company that holds records of borrowing and repayments",
+      "shortExplanation": "A credit reference agency holds records of your borrowing and repayments, which lenders check when you apply for credit.",
+      "replacementSuggestion": "company holding your credit record",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "interview under caution",
+      "aliases": [
+        "interview under caution",
+        "IUC"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "formal police questioning after the caution warning",
+      "shortExplanation": "An interview under caution is formal police questioning after you have been given the caution warning. You are entitled to free legal advice. What to check: Even if it is 'voluntary', you have the right to a free solicitor before and during the interview. Never feel rushed to go without advice.",
+      "replacementSuggestion": "formal police questioning",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "right to be accompanied",
+      "aliases": [
+        "right to be accompanied",
+        "accompanied"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "the right to bring a union rep or colleague to certain meetings",
+      "shortExplanation": "The right to be accompanied means you can bring a trade union representative or a colleague to certain disciplinary or grievance meetings.",
+      "replacementSuggestion": "right to bring a rep or colleague",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Deduction from benefits",
+      "aliases": [
+        "Deduction from benefits"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "when the council asks the DWP to take small regular amounts straight from your benefit",
+      "shortExplanation": "When the council asks the DWP to take small regular amounts straight from your benefit payments to pay off unpaid Council Tax. What to check: Check your benefit statement to see how much is being taken. If it causes hardship, speak to Citizens Advice or StepChange.",
+      "replacementSuggestion": "when the council asks the DWP to take small regular amounts straight from your benefit",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
       "term": "possession proceedings",
       "aliases": [
         "possession proceedings",
         "possession claim",
-        "possession order",
         "possession hearing"
       ],
       "category": "housing",
@@ -40,6 +648,235 @@ export const glossaryData = {
         "tenancy",
         "legal",
         "courts"
+      ]
+    },
+    {
+      "term": "daily living component",
+      "aliases": [
+        "daily living component",
+        "daily living"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the PIP part for everyday tasks",
+      "shortExplanation": "The daily living component is the part of PIP for help with everyday tasks such as washing, dressing, cooking and taking medication. What to check: Check the points breakdown in the letter to make sure it covers all the tasks you struggle with safely and repeatedly.",
+      "replacementSuggestion": "the PIP part for everyday tasks",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "attachment of earnings",
+      "aliases": [
+        "attachment of earnings",
+        "attachment of earnings order",
+        "AOE"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "money taken from your wages to pay a debt",
+      "shortExplanation": "An attachment of earnings means money is taken directly from your wages by your employer to pay a debt such as council tax arrears. What to check: Check your payslip to make sure they are taking the right percentage. If it leaves you unable to afford essentials, contact the council to ask for a different arrangement.",
+      "replacementSuggestion": "money taken from your wages to pay the debt",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council",
+        "debt"
+      ],
+      "contexts": [
+        "council",
+        "council tax",
+        "debt"
+      ]
+    },
+    {
+      "term": "crime reference number",
+      "aliases": [
+        "crime reference number"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "the police reference for a reported crime",
+      "shortExplanation": "A crime reference number is the police reference for a reported crime. Quote it when you contact the police about the case.",
+      "replacementSuggestion": "police reference number for the crime",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Single person discount",
+      "aliases": [
+        "Single person discount",
+        "SPD"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "a discount off your Council Tax bill if you are the only adult living in your home",
+      "shortExplanation": "A discount off your Council Tax bill if you are the only adult living in your home. What to check: Tell the council if another adult moves in or out, or if someone turns 18, so you do not build up arrears.",
+      "replacementSuggestion": "a discount off your Council Tax bill if you are the only adult living in your home",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "High Court enforcement",
+      "aliases": [
+        "High Court enforcement",
+        "writ of control",
+        "HCEO"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "when a larger debt is moved up to the High Court so private enforcement officers can",
+      "shortExplanation": "When a larger debt is moved up to the High Court so private enforcement officers can collect it. Their fees are higher than County Court bailiffs. What to check: Do not let them inside your home if they visit. Contact StepChange or Citizens Advice immediately to ask about pausing the writ.",
+      "replacementSuggestion": "when a larger debt is moved up to the High Court so private enforcement officers can",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Constructive dismissal",
+      "aliases": [
+        "Constructive dismissal"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "when your employer breaks your contract so badly that you feel forced to resign",
+      "shortExplanation": "When your employer breaks your contract so badly that you feel forced to resign. What to check: Do not resign in a rush without getting advice from Acas, a union, or a solicitor first, as these claims can be hard to prove.",
+      "replacementSuggestion": "when your employer breaks your contract so badly that you feel forced to resign",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "council tax reduction",
+      "aliases": [
+        "council tax reduction",
+        "council tax support",
+        "CTR",
+        "CTS"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "discount on council tax for people on a low income",
+      "shortExplanation": "Council tax reduction is a discount on your council tax bill if you are on a low income. Each council runs its own scheme. What to check: Universal Credit does not automatically include Council Tax Reduction. You must apply directly to your local council.",
+      "replacementSuggestion": "discount on council tax",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "Notice of Enforcement",
+      "aliases": [
+        "Notice of Enforcement"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "formal warning before bailiffs can visit",
+      "shortExplanation": "A Notice of Enforcement is a formal warning giving you time to pay or agree payments before enforcement agents can visit.",
+      "replacementSuggestion": "formal warning before bailiffs can visit",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Council tax exemption",
+      "aliases": [
+        "Council tax exemption"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "when a home does not have to pay Council Tax at all",
+      "shortExplanation": "When a home does not have to pay Council Tax at all, for example if everyone living there is a full-time student or it is empty for certain reasons. What to check: Check the dates the exemption starts and ends so you are not surprised when bills start again.",
+      "replacementSuggestion": "when a home does not have to pay Council Tax at all",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "Conditional discharge",
+      "aliases": [
+        "Conditional discharge"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a court decision where you do not get punished right away",
+      "shortExplanation": "A court decision where you do not get punished right away, as long as you do not commit another offence for a set length of time. What to check: If you commit another offence during that time, you can be punished for both offences.",
+      "replacementSuggestion": "a court decision where you do not get punished right away",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "disciplinary hearing",
+      "aliases": [
+        "disciplinary hearing",
+        "disciplinary meeting",
+        "disciplinary process"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a formal meeting where your employer discusses a concern about your conduct or work and",
+      "shortExplanation": "A formal meeting where your employer discusses a concern about your conduct or work and decides whether to give you a warning or dismiss you. What to check: You have the right to see the evidence beforehand and to bring a work colleague or trade union representative with you.",
+      "replacementSuggestion": "a formal meeting where your employer discusses a concern about your conduct or work and",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "employment",
+        "workplace",
+        "disciplinary"
+      ],
+      "contexts": [
+        "employment",
+        "employer",
+        "workplace"
       ]
     },
     {
@@ -69,26 +906,1047 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "possession order",
+      "term": "repairing obligation",
       "aliases": [
-        "possession order"
+        "repairing obligation"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "a court order allowing a landlord to take back a property",
-      "shortExplanation": "A court order saying a landlord can regain possession of a property.",
-      "replacementSuggestion": "court order to take back the property",
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "the landlord's legal duty to carry out certain repairs",
+      "shortExplanation": "A repairing obligation is the landlord's legal duty to keep parts of the property, such as the structure and heating, in repair.",
+      "replacementSuggestion": "the landlord's duty to do repairs",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "environmental health",
+      "aliases": [
+        "environmental health",
+        "environmental health officer"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "council team that deals with unsafe housing and health risks",
+      "shortExplanation": "Environmental health is the council team that deals with problems such as unsafe housing, damp, pests and noise.",
+      "replacementSuggestion": "the council team for unsafe housing",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council",
+        "housing"
+      ],
+      "contexts": [
+        "council",
+        "disrepair",
+        "housing"
+      ]
+    },
+    {
+      "term": "letter before action",
+      "aliases": [
+        "letter before action",
+        "letter before claim",
+        "LBA"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "final warning letter before court action",
+      "shortExplanation": "A letter before action is a formal warning that court action may be started if a debt or dispute is not sorted out by a deadline. What to check: Do not ignore this letter. Check the deadline to reply and speak to Citizens Advice or StepChange straight away.",
+      "replacementSuggestion": "final warning before court action",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "particulars of claim",
+      "aliases": [
+        "particulars of claim"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "the details of what the claimant says happened and what they want",
+      "shortExplanation": "Particulars of claim set out the details of a court claim: what the claimant says happened and what they are asking the court for.",
+      "replacementSuggestion": "details of the court claim",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "court",
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "settlement agreement",
+      "aliases": [
+        "settlement agreement"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "legal agreement to end employment or settle a dispute, usually for a payment",
+      "shortExplanation": "A settlement agreement is a legal agreement, usually to end employment or settle a dispute in return for a payment. You normally give up the right to bring tribunal claims, and you should take independent legal advice before signing. What to check: You MUST get advice from an independent lawyer before signing it — your employer usually pays for this advice.",
+      "replacementSuggestion": "legal agreement to settle and give up claims",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment",
+        "legal"
+      ],
+      "contexts": [
+        "employment",
+        "legal"
+      ]
+    },
+    {
+      "term": "Attendance Allowance",
+      "aliases": [
+        "Attendance Allowance"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a benefit for people over State Pension age who need extra help or supervision because of",
+      "shortExplanation": "A benefit for people over State Pension age who need extra help or supervision because of a physical or mental health condition. What to check: You do not have to actually have a carer to get it — it is based on the help you need. Check whether it entitles you to extra Pension Credit.",
+      "replacementSuggestion": "a benefit for people over State Pension age who need extra help or supervision because of",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Antisocial behaviour",
+      "aliases": [
+        "Antisocial behaviour",
+        "anti-social behaviour",
+        "ASB"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "behaviour that causes harassment, alarm, or distress to others",
+      "shortExplanation": "Behaviour that causes harassment, alarm, or distress to others, like loud noise late at night or intimidating people. What to check: Keep notes if you are experiencing or wrongly accused of this, and ask your council or Citizens Advice about your options.",
+      "replacementSuggestion": "behaviour that causes harassment, alarm, or distress to others",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Restrictive covenant",
+      "aliases": [
+        "Restrictive covenant"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a rule in your contract that tries to stop you from working for a competitor or",
+      "shortExplanation": "A rule in your contract that tries to stop you from working for a competitor or contacting old clients for a set time after you leave. What to check: Not all restrictive covenants can be enforced — they have to be reasonable. Get advice from a solicitor or Citizens Advice if you are worried.",
+      "replacementSuggestion": "a rule in your contract that tries to stop you from working for a competitor or",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Capability procedure",
+      "aliases": [
+        "Capability procedure"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a formal process an employer uses if they think you are struggling to do your job because",
+      "shortExplanation": "A formal process an employer uses if they think you are struggling to do your job because of your skills or your health. What to check: If your struggle is linked to a health condition or disability, your employer should consider reasonable adjustments to help you.",
+      "replacementSuggestion": "a formal process an employer uses if they think you are struggling to do your job because",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Claimant commitment",
+      "aliases": [
+        "Claimant commitment",
+        "claimant commitment",
+        "UC commitment",
+        "work search requirements"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the agreement you make with the DWP that lists what you must do to get your benefit",
+      "shortExplanation": "The agreement you make with the DWP that lists what you must do to get your benefit, like applying for jobs or attending meetings. What to check: Read it carefully. If something in it is impossible because of your health, childcare, or caring duties, ask your work coach to change it.",
+      "replacementSuggestion": "the agreement you make with the DWP that lists what you must do to get your benefit",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp",
+        "universal-credit"
+      ],
+      "contexts": [
+        "benefits",
+        "universal credit",
+        "work coach"
+      ]
+    },
+    {
+      "term": "Pre-action protocol",
+      "aliases": [
+        "Pre-action protocol",
+        "pre-action protocol",
+        "pre action protocol"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "rules a lender must follow before taking you to court for a debt",
+      "shortExplanation": "Rules a lender must follow before taking you to court for a debt, including giving you time to reply and get advice. What to check: Fill in the reply form carefully and ask for proof of the debt if you are unsure. Get free advice from StepChange or Citizens Advice before sending it back.",
+      "replacementSuggestion": "rules a lender must follow before taking you to court for a debt",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt",
+        "legal",
+        "courts"
+      ],
+      "contexts": [
+        "debt",
+        "legal",
+        "courts"
+      ]
+    },
+    {
+      "term": "council tax arrears",
+      "aliases": [
+        "council tax arrears"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "council tax that is overdue",
+      "shortExplanation": "Council tax arrears means council tax that has not been paid by the date it was due.",
+      "replacementSuggestion": "overdue council tax",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "housing association",
+      "aliases": [
+        "housing association"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a not-for-profit landlord providing social housing",
+      "shortExplanation": "A housing association is a not-for-profit landlord that provides social and affordable housing.",
+      "replacementSuggestion": "social housing landlord",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Debt Respite Scheme",
+      "aliases": [
+        "Debt Respite Scheme"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "the official name for Breathing Space",
+      "shortExplanation": "The Debt Respite Scheme is the official name for Breathing Space, which pauses most debt enforcement for 60 days.",
+      "replacementSuggestion": "the Breathing Space scheme",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Consumer Credit Act",
+      "aliases": [
+        "Consumer Credit Act"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "the law that protects people who borrow money",
+      "shortExplanation": "The Consumer Credit Act is the law that gives people rights when they borrow money or buy on credit, including rules about default notices.",
+      "replacementSuggestion": "the borrowing protection law",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Council tax banding",
+      "aliases": [
+        "Council tax banding",
+        "council tax band"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "the letter group (from A to H in England) your home is put in to decide how much Council",
+      "shortExplanation": "The letter group (from A to H in England) your home is put in to decide how much Council Tax you pay. What to check: If you think your home is in the wrong band, you can ask the Valuation Office Agency (England/Wales) to check it. Keep paying your bill while they look into it.",
+      "replacementSuggestion": "the letter group (from A to H in England) your home is put in to decide how much Council",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "Selective licensing",
+      "aliases": [
+        "Selective licensing"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a scheme where a council requires private landlords in a certain area to hold a licence",
+      "shortExplanation": "A scheme where a council requires private landlords in a certain area to hold a licence to rent out homes, to help keep housing safe. What to check: You can check on your council's website whether your landlord holds a valid licence.",
+      "replacementSuggestion": "a scheme where a council requires private landlords in a certain area to hold a licence",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Employment tribunal",
+      "aliases": [
+        "Employment tribunal"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "an independent court that deals with workplace disputes, like unpaid wages, discrimination",
+      "shortExplanation": "An independent court that deals with workplace disputes, like unpaid wages, discrimination, or unfair dismissal. What to check: It is free to apply to an employment tribunal. Keep copies of all emails, contracts, and letters as evidence.",
+      "replacementSuggestion": "an independent court that deals with workplace disputes, like unpaid wages, discrimination",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Court of Protection",
+      "aliases": [
+        "Court of Protection"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a special court in England and Wales that makes decisions on money or care for people who",
+      "shortExplanation": "A special court in England and Wales that makes decisions on money or care for people who do not have the mental capacity to make those decisions themselves. What to check: Check GOV.UK for plain-English guides on how the Court of Protection works and what fees may apply.",
+      "replacementSuggestion": "a special court in England and Wales that makes decisions on money or care for people who",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "mobility component",
+      "aliases": [
+        "mobility component"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the PIP part for getting around",
+      "shortExplanation": "The mobility component is the part of PIP for help with getting around and going out. What to check: Check whether it is the 'standard' or 'enhanced' rate. The enhanced rate can also help you get a Blue Badge or a Motability car.",
+      "replacementSuggestion": "the PIP part for getting around",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "warrant of control",
+      "aliases": [
+        "warrant of control"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "court authority for bailiffs to take goods for a debt",
+      "shortExplanation": "A warrant of control is court authority allowing enforcement agents to take goods to pay a debt. What to check: You can ask the court to pause the warrant (called 'suspending' it) if you offer an affordable monthly payment. Speak to StepChange or Citizens Advice quickly.",
+      "replacementSuggestion": "court authority for bailiffs to take goods",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "magistrates' court",
+      "aliases": [
+        "magistrates' court",
+        "magistrates court"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "the court that deals with most criminal cases first",
+      "shortExplanation": "The magistrates' court is where most criminal cases start, and where matters such as council tax liability orders are dealt with. What to check: Arrive early, dress tidily, and bring your letter. You can ask to speak to the duty solicitor on the day if you do not have a lawyer.",
+      "replacementSuggestion": "the magistrates' court",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council",
+        "court",
+        "legal"
+      ],
+      "contexts": [
+        "council",
+        "council tax",
+        "legal"
+      ]
+    },
+    {
+      "term": "Valuation tribunal",
+      "aliases": [
+        "Valuation tribunal"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "an independent group that looks at appeals about your Council Tax band or whether you",
+      "shortExplanation": "An independent group that looks at appeals about your Council Tax band or whether you should get a discount. What to check: Check the deadline on the letter (check current figure on GOV.UK). It is free to appeal.",
+      "replacementSuggestion": "an independent group that looks at appeals about your Council Tax band or whether you",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "Deposit protection",
+      "aliases": [
+        "Deposit protection",
+        "tenancy deposit scheme",
+        "DPS"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a legal rule requiring private landlords to keep your tenancy deposit safe in a",
+      "shortExplanation": "A legal rule requiring private landlords to keep your tenancy deposit safe in a government-approved scheme until you move out. What to check: Keep the certificate safe. You will need it if you disagree with any money your landlord tries to take from your deposit at the end of the tenancy.",
+      "replacementSuggestion": "a legal rule requiring private landlords to keep your tenancy deposit safe in a",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Absolute discharge",
+      "aliases": [
+        "Absolute discharge"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a court decision where you are found guilty, but the court decides no punishment is needed",
+      "shortExplanation": "A court decision where you are found guilty, but the court decides no punishment is needed. What to check: The matter is finished and you do not have to pay a fine, though the conviction is still on record.",
+      "replacementSuggestion": "a court decision where you are found guilty, but the court decides no punishment is needed",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Suspended sentence",
+      "aliases": [
+        "Suspended sentence"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a prison sentence that you do not have to serve right away",
+      "shortExplanation": "A prison sentence that you do not have to serve right away, as long as you stay out of trouble and follow court rules for a set period. What to check: If you break the rules or commit another offence during that time, you could be sent to prison.",
+      "replacementSuggestion": "a prison sentence that you do not have to serve right away",
       "ambiguous": false,
       "priority": 10,
       "tags": [
         "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Early conciliation",
+      "aliases": [
+        "Early conciliation"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a free service run by Acas that tries to help you and your employer sort out a workplace",
+      "shortExplanation": "A free service run by Acas that tries to help you and your employer sort out a workplace problem without having to go to a tribunal. What to check: Starting early conciliation usually pauses the deadline for making a tribunal claim. Check current deadlines on the Acas website.",
+      "replacementSuggestion": "a free service run by Acas that tries to help you and your employer sort out a workplace",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Statutory Sick Pay",
+      "aliases": [
+        "Statutory Sick Pay",
+        "SSP"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "the minimum amount your employer must pay you by law",
+      "shortExplanation": "The minimum amount your employer must pay you by law if you are too ill to work and meet the basic rules. What to check: Check your contract to see if your employer pays extra 'company sick pay'. Check GOV.UK for current SSP rules and rates.",
+      "replacementSuggestion": "the minimum amount your employer must pay you by law",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Section 21 notice",
+      "aliases": [
+        "Section 21 notice",
+        "section 21",
+        "s21",
+        "no-fault eviction",
+        "s21 notice",
+        "no fault notice"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a formal notice from a private landlord in England asking you to leave your home without",
+      "shortExplanation": "A formal notice from a private landlord in England asking you to leave your home without giving a reason. Note: law changes may affect whether Section 21 is still in use — check current Shelter or GOV.UK guidance. What to check: You do NOT have to leave on the date written on the notice — only a court bailiff can make you leave. Contact Shelter or your council right away to check if the notice is valid.",
+      "replacementSuggestion": "a formal notice from a private landlord in England asking you to leave your home without",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
         "housing",
+        "tenancy",
+        "eviction"
+      ],
+      "contexts": [
+        "housing",
+        "landlord",
+        "rent",
+        "tenant"
+      ]
+    },
+    {
+      "term": "Enforcement agent",
+      "aliases": [
+        "Enforcement agent",
+        "enforcement agent",
+        "bailiff",
+        "bailiffs",
+        "certificated enforcement agent"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "a person (often called a bailiff) hired by the council to collect unpaid debts",
+      "shortExplanation": "A person (often called a bailiff) hired by the council to collect unpaid debts. They can add fees to what you owe. What to check: You do not have to let them inside your home for unpaid Council Tax unless they have been let in before. Keep doors locked and get free advice from Citizens Advice or StepChange.",
+      "replacementSuggestion": "a person (often called a bailiff) hired by the council to collect unpaid debts",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "council",
+        "debt",
+        "enforcement"
+      ],
+      "contexts": [
+        "council",
+        "debt",
+        "housing",
+        "council tax",
+        "court"
+      ]
+    },
+    {
+      "term": "assessment period",
+      "aliases": [
+        "assessment period"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the monthly period used to work out your Universal Credit",
+      "shortExplanation": "An assessment period is the month DWP uses to work out how much Universal Credit to pay you. What to check: Check the dates carefully. If you get paid twice by your employer in one assessment period, your Universal Credit might drop that month.",
+      "replacementSuggestion": "the month used to work out your payment",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "tenancy agreement",
+      "aliases": [
+        "tenancy agreement"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "the contract between tenant and landlord",
+      "shortExplanation": "A tenancy agreement is the contract between tenant and landlord setting out rent, responsibilities and rules.",
+      "replacementSuggestion": "the rental contract",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Housing Ombudsman",
+      "aliases": [
+        "Housing Ombudsman"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "independent service for complaints about social landlords",
+      "shortExplanation": "The Housing Ombudsman is an independent service that looks into complaints about social landlords such as housing associations and councils.",
+      "replacementSuggestion": "the independent housing complaints service",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "debt relief order",
+      "aliases": [
+        "debt relief order",
+        "DRO"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a way to write off debts if you have little money or property",
+      "shortExplanation": "A debt relief order is a formal way to deal with debts if you have little spare income, few assets and debts below a set limit. Most debts are written off after a year if your situation does not improve. What to check: You must apply through an approved debt adviser (not directly). Check GOV.UK for current debt and income limits.",
+      "replacementSuggestion": "formal debt write-off for people with little money",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "appropriate adult",
+      "aliases": [
+        "appropriate adult"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "person who supports a vulnerable person or child in police custody",
+      "shortExplanation": "An appropriate adult supports a child or vulnerable person in police custody and helps make sure they understand what is happening. What to check: The appropriate adult is not a lawyer — you still have the right to a free solicitor as well.",
+      "replacementSuggestion": "support person in police custody",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Mental Health Act",
+      "aliases": [
+        "Mental Health Act"
+      ],
+      "category": "mental health",
+      "domain": "mental health",
+      "tinyExplanation": "the law about detention and treatment for mental disorder",
+      "shortExplanation": "The Mental Health Act is the law that sets out when someone can be detained in hospital for assessment or treatment for a mental disorder, and the rights they have. What to check: Mind and Rethink Mental Illness have clear, free guides explaining every section of the Act.",
+      "replacementSuggestion": "the law on detention for mental health treatment",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "mental-health",
+        "nhs"
+      ],
+      "contexts": [
+        "mental health"
+      ]
+    },
+    {
+      "term": "Carer's Allowance",
+      "aliases": [
+        "Carer's Allowance",
+        "carers allowance"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a benefit for people who spend a lot of time each week caring for someone who gets",
+      "shortExplanation": "A benefit for people who spend a lot of time each week caring for someone who gets certain disability benefits. What to check: Be aware that Carer's Allowance can affect other benefits the person you care for gets. Always check with Citizens Advice or Carers UK before claiming.",
+      "replacementSuggestion": "a benefit for people who spend a lot of time each week caring for someone who gets",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Allocation scheme",
+      "aliases": [
+        "Allocation scheme",
+        "housing register"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "the council's written rules for deciding who can join the waiting list for council or",
+      "shortExplanation": "The council's written rules for deciding who can join the waiting list for council or housing association homes and who gets priority. What to check: Check which priority band you were placed in. If your health or housing situation gets worse, tell them immediately so they can re-check your band.",
+      "replacementSuggestion": "the council's written rules for deciding who can join the waiting list for council or",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "possession order",
+      "aliases": [
+        "possession order"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "court order saying a landlord can take back a property",
+      "shortExplanation": "A possession order is a court order saying a landlord can take back a property. The date and terms in the order matter. What to check: Check if it is 'outright' (giving a date to leave) or 'suspended' (you can stay as long as you keep paying what the judge ordered). Contact Shelter right away.",
+      "replacementSuggestion": "court order to take back the property",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy",
+        "legal",
         "courts"
       ],
       "contexts": [
-        "legal",
         "housing",
+        "legal",
         "courts"
+      ]
+    },
+    {
+      "term": "default judgment",
+      "aliases": [
+        "default judgment"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "court decision against you because you did not respond in time",
+      "shortExplanation": "A default judgment is a court decision made against you because you did not respond to a claim in time. It may be possible to ask the court to cancel it.",
+      "replacementSuggestion": "court decision because you did not respond",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "court",
+        "legal",
+        "courts",
+        "debt"
+      ],
+      "contexts": [
+        "legal",
+        "courts",
+        "debt"
+      ]
+    },
+    {
+      "term": "Universal Credit",
+      "aliases": [
+        "Universal Credit",
+        "UC"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the main benefit for people on a low income or out of work",
+      "shortExplanation": "Universal Credit is the main benefit for people on a low income or out of work. It is usually paid monthly. What to check: Check your online Universal Credit journal for the full breakdown of how your payment was worked out. If anything looks wrong, leave a message in your journal or speak to Citizens Advice.",
+      "replacementSuggestion": "the main low-income benefit",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "hardship payment",
+      "aliases": [
+        "hardship payment"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "emergency money if a sanction leaves you unable to pay for essentials",
+      "shortExplanation": "A hardship payment is emergency money you may be able to get if a benefit sanction leaves you unable to pay for essentials like food and heating.",
+      "replacementSuggestion": "emergency money for essentials",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Section 8 notice",
+      "aliases": [
+        "Section 8 notice",
+        "section 8",
+        "s8"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "landlord notice relying on a legal ground to end a tenancy",
+      "shortExplanation": "A Section 8 notice is a landlord notice that relies on a legal ground, such as rent arrears, to ask the court to end a tenancy. What to check: Check the 'grounds' (reasons) listed on the notice. You do not have to move out on the notice date — only a court can order an eviction. Get advice from Shelter immediately.",
+      "replacementSuggestion": "landlord notice based on a legal ground",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "gross misconduct",
+      "aliases": [
+        "gross misconduct"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "very serious wrongdoing at work that can lead to dismissal without notice",
+      "shortExplanation": "Gross misconduct means very serious wrongdoing at work, such as theft or violence, which can lead to dismissal without notice if proved. What to check: Your employer must still investigate fairly and hold a meeting before firing you. You can bring a colleague or union rep.",
+      "replacementSuggestion": "very serious wrongdoing at work",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "unfair dismissal",
+      "aliases": [
+        "unfair dismissal"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "being sacked in a way the law says is unfair",
+      "shortExplanation": "Unfair dismissal means being sacked for an unfair reason or without a fair process. Claims usually go to an employment tribunal and have strict deadlines. What to check: There are strict time limits to make a claim — contact Acas right away (check current qualifying period and deadline rules on GOV.UK or Acas).",
+      "replacementSuggestion": "being sacked unfairly",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "contraindication",
+      "aliases": [
+        "contraindication",
+        "contraindications"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a reason a treatment or medicine may not be safe for you",
+      "shortExplanation": "A contraindication is a reason a treatment or medicine may not be safe for you, such as an allergy or another condition.",
+      "replacementSuggestion": "reason a treatment may not be safe for you",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "medical",
+        "nhs"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "nearest relative",
+      "aliases": [
+        "nearest relative"
+      ],
+      "category": "mental health",
+      "domain": "mental health",
+      "tinyExplanation": "a family member with specific rights under the Mental Health Act",
+      "shortExplanation": "A nearest relative is a family member who has specific rights under the Mental Health Act, such as being informed and in some cases asking for discharge. What to check: Mind explains who counts as the nearest relative and how this can be changed if needed.",
+      "replacementSuggestion": "family member with Mental Health Act rights",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "mental-health",
+        "nhs"
+      ],
+      "contexts": [
+        "mental health"
+      ]
+    },
+    {
+      "term": "Victim surcharge",
+      "aliases": [
+        "Victim surcharge"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "an extra fee added by law to most criminal sentences to help fund support services for",
+      "shortExplanation": "An extra fee added by law to most criminal sentences to help fund support services for victims of crime. What to check: This is automatically added to most fines and orders; you will pay it along with your fine.",
+      "replacementSuggestion": "an extra fee added by law to most criminal sentences to help fund support services for",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Custody sergeant",
+      "aliases": [
+        "Custody sergeant",
+        "custody officer"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "the police officer in charge of looking after your welfare and making sure your rights",
+      "shortExplanation": "The police officer in charge of looking after your welfare and making sure your rights are followed while you are at the police station. What to check: You can ask the custody sergeant for a solicitor, a doctor, or an interpreter if you need one.",
+      "replacementSuggestion": "the police officer in charge of looking after your welfare and making sure your rights",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "liability order",
+      "aliases": [
+        "liability order",
+        "council tax liability order"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "permission from a court that lets the council use stronger ways to collect unpaid Council",
+      "shortExplanation": "Permission from a court that lets the council use stronger ways to collect unpaid Council Tax, like taking money from your wages or sending bailiffs. What to check: Contact the council immediately to set up a payment plan before they pass it to enforcement agents. Speak to StepChange or Citizens Advice for free help.",
+      "replacementSuggestion": "permission from a court that lets the council use stronger ways to collect unpaid Council",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council",
+        "council-tax",
+        "debt"
+      ],
+      "contexts": [
+        "council",
+        "local authority",
+        "council tax"
       ]
     },
     {
@@ -117,6 +1975,706 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Housing Benefit",
+      "aliases": [
+        "Housing Benefit"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "benefit that helps pay rent",
+      "shortExplanation": "Housing Benefit is a benefit, usually paid by the council, that helps people on a low income pay their rent. What to check: If your Housing Benefit does not cover your full rent, ask your council about a Discretionary Housing Payment.",
+      "replacementSuggestion": "benefit that helps pay rent",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "council",
+        "housing"
+      ],
+      "contexts": [
+        "benefits",
+        "council",
+        "housing",
+        "rent"
+      ]
+    },
+    {
+      "term": "local authority",
+      "aliases": [
+        "local authority"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "the council",
+      "shortExplanation": "A local authority is your council — the organisation responsible for local services such as council tax, housing and social care.",
+      "replacementSuggestion": "the council",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "assured tenancy",
+      "aliases": [
+        "assured tenancy"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a tenancy with stronger protection against eviction",
+      "shortExplanation": "An assured tenancy gives stronger protection against eviction than an assured shorthold tenancy; a landlord usually needs a legal ground. What to check: Keep your rent up to date and read your tenancy handbook so you know your repair rights.",
+      "replacementSuggestion": "a tenancy with stronger eviction protection",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Breathing Space",
+      "aliases": [
+        "Breathing Space",
+        "breathing space scheme"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "60 days where most creditors must pause enforcement and freeze interest",
+      "shortExplanation": "Breathing Space is a scheme giving most people in problem debt 60 days where creditors must pause enforcement and freeze most interest and charges while debt advice is arranged. What to check: You can only apply through a regulated debt adviser (like StepChange or Citizens Advice). Keep paying your essential ongoing bills during this time.",
+      "replacementSuggestion": "60-day pause on debt enforcement",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Advance payment",
+      "aliases": [
+        "Advance payment",
+        "uc advance"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a loan from the DWP while you wait for your first Universal Credit payment",
+      "shortExplanation": "A loan from the DWP while you wait for your first Universal Credit payment. You have to pay it back out of your future payments. What to check: Remember this is a loan, not extra free money. If the repayments are too high to live on, ask the DWP if they can pause or reduce them.",
+      "replacementSuggestion": "a loan from the DWP while you wait for your first Universal Credit payment",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Housing bidding",
+      "aliases": [
+        "Housing bidding",
+        "choice-based lettings"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "applying for available council or housing association homes online",
+      "shortExplanation": "Applying for available council or housing association homes online. It does not mean paying money — it just means saying 'I would like this home'. What to check: Check how often new homes are advertised (usually weekly) and make sure you keep logging in so your account stays active.",
+      "replacementSuggestion": "applying for available council or housing association homes online",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "Witness summons",
+      "aliases": [
+        "Witness summons"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a court order telling someone they must come to court to give evidence as a witness",
+      "shortExplanation": "A court order telling someone they must come to court to give evidence as a witness. What to check: You must attend. Contact the Witness Service (run by Citizens Advice) if you feel nervous or need help getting there.",
+      "replacementSuggestion": "a court order telling someone they must come to court to give evidence as a witness",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Criminal record",
+      "aliases": [
+        "Criminal record"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "an official record of convictions or cautions kept by the police",
+      "shortExplanation": "An official record of convictions or cautions kept by the police. Some jobs ask to check it. What to check: Unlock is a UK charity that gives free, clear advice on when you have to tell employers about a record.",
+      "replacementSuggestion": "an official record of convictions or cautions kept by the police",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Community order",
+      "aliases": [
+        "Community order"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a punishment carried out outside prison, such as unpaid work, attending probation meetings",
+      "shortExplanation": "A punishment carried out outside prison, such as unpaid work, attending probation meetings, or a curfew. What to check: Attend every appointment with the Probation Service. Missing meetings can bring you back to court.",
+      "replacementSuggestion": "a punishment carried out outside prison, such as unpaid work, attending probation meetings",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Dispersal order",
+      "aliases": [
+        "Dispersal order"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "a temporary police instruction telling people to leave a specific area and not come back",
+      "shortExplanation": "A temporary police instruction telling people to leave a specific area and not come back for a short time. What to check: Follow the direction to leave the area — ignoring it is an offence.",
+      "replacementSuggestion": "a temporary police instruction telling people to leave a specific area and not come back",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Stop and search",
+      "aliases": [
+        "Stop and search"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "when a police officer stops you in public and checks your clothes or bags because they",
+      "shortExplanation": "When a police officer stops you in public and checks your clothes or bags because they have a reason to look for something like weapons or stolen items. What to check: The officer should tell you why you are being stopped and give you a written record. If you felt treated unfairly, you can make a complaint to the police force or the IOPC.",
+      "replacementSuggestion": "when a police officer stops you in public and checks your clothes or bags because they",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Care assessment",
+      "aliases": [
+        "Care assessment",
+        "needs assessment",
+        "assessment"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a meeting or check where health or social care staff talk with you about what help you",
+      "shortExplanation": "A meeting or check where health or social care staff talk with you about what help you need to stay safe and well. What to check: Write down the things you struggle with on a bad day, not just a good day. You can ask a friend or family member to join you.",
+      "replacementSuggestion": "a meeting or check where health or social care staff talk with you about what help you",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Mental capacity",
+      "aliases": [
+        "Mental capacity"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "being able to understand, remember, weigh up information",
+      "shortExplanation": "Being able to understand, remember, weigh up information, and tell others your decision about a specific choice at that time. What to check: Someone is assumed to have capacity unless shown otherwise. You can still have capacity to make small daily choices even if you struggle with bigger ones.",
+      "replacementSuggestion": "being able to understand, remember, weigh up information",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "default notice",
+      "aliases": [
+        "default notice",
+        "notice of default"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a formal warning letter from a lender saying you have missed payments and they will close",
+      "shortExplanation": "A formal warning letter from a lender saying you have missed payments and they will close your account or take further action if you do not catch up soon. What to check: Check the deadline to catch up (check current figure on the letter). A default stays on your credit file for several years. Contact StepChange for free debt advice.",
+      "replacementSuggestion": "a formal warning letter from a lender saying you have missed payments and they will close",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt",
+        "credit",
+        "arrears"
+      ],
+      "contexts": [
+        "debt",
+        "creditor",
+        "loan",
+        "credit card"
+      ]
+    },
+    {
+      "term": "work allowance",
+      "aliases": [
+        "work allowance"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "amount you can earn before Universal Credit starts to reduce",
+      "shortExplanation": "A work allowance is the amount some people can earn before their Universal Credit payment starts to go down. What to check: Check your Universal Credit statement to confirm whether a work allowance was applied if you have children or limited capability for work (check current figure on GOV.UK).",
+      "replacementSuggestion": "amount you can earn before your payment reduces",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "secure tenancy",
+      "aliases": [
+        "secure tenancy"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a council tenancy with strong protection",
+      "shortExplanation": "A secure tenancy is usually a council tenancy with strong protection against eviction. What to check: Check your council's tenant handbook for your rights on repairs, swapping homes, and passing the tenancy on.",
+      "replacementSuggestion": "a council tenancy with strong protection",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "notice to quit",
+      "aliases": [
+        "notice to quit"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "notice telling a tenant the landlord wants the tenancy to end",
+      "shortExplanation": "A notice to quit is a notice telling a tenant the landlord wants the tenancy to end. Whether it is valid depends on the tenancy type and the notice given.",
+      "replacementSuggestion": "notice that the landlord wants the tenancy to end",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "damp and mould",
+      "aliases": [
+        "damp and mould"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "moisture and mould growth in a home, which can affect health",
+      "shortExplanation": "Damp and mould means moisture and mould growth in a home. It can damage the property and affect health, and landlords should deal with the cause.",
+      "replacementSuggestion": "damp and mould growth",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "statute barred",
+      "aliases": [
+        "statute barred"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "too old for a creditor to enforce through court",
+      "shortExplanation": "Statute barred means a debt is too old for the creditor to enforce through the courts, usually because of a time limit. The debt itself may still exist. What to check: Do not make a payment or admit you owe the debt in writing before checking with Citizens Advice or StepChange, as that can restart the clock.",
+      "replacementSuggestion": "too old to enforce through court",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "charging order",
+      "aliases": [
+        "charging order"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "court order securing a debt against your home",
+      "shortExplanation": "A charging order secures a debt against your home, so the creditor may get paid when the home is sold. What to check: A charging order does not usually mean you lose your home right away, as long as you keep paying what the court agreed. Get urgent advice from StepChange or Shelter.",
+      "replacementSuggestion": "court order securing the debt against your home",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "duty solicitor",
+      "aliases": [
+        "duty solicitor"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "free solicitor available at court or the police station",
+      "shortExplanation": "A duty solicitor is a solicitor available free at court or the police station to give advice, whether or not you can pay. What to check: Ask the court usher as soon as you arrive if you would like to speak to the duty solicitor.",
+      "replacementSuggestion": "free solicitor at court or the police station",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "court",
+        "legal",
+        "police"
+      ],
+      "contexts": [
+        "custody",
+        "legal",
+        "police"
+      ]
+    },
+    {
+      "term": "Pension Credit",
+      "aliases": [
+        "Pension Credit"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "extra money to help with living costs if you are over State Pension age and on a low",
+      "shortExplanation": "Extra money to help with living costs if you are over State Pension age and on a low income. It can also unlock other help like free TV licences or heating bills. What to check: Even if you only get a small amount of Pension Credit, it can open the door to Council Tax Reduction and help with housing costs. Check GOV.UK or Age UK.",
+      "replacementSuggestion": "extra money to help with living costs if you are over State Pension age and on a low",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Service charge",
+      "aliases": [
+        "Service charge"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a regular extra fee paid by leaseholders or some tenants to cover shared costs like",
+      "shortExplanation": "A regular extra fee paid by leaseholders or some tenants to cover shared costs like cleaning hallways, lighting, lifts, or gardening. What to check: Ask for a written breakdown if the amount looks high. Charges must be reasonable — Leasehold Advisory Service (LEASE) can help leaseholders check them.",
+      "replacementSuggestion": "a regular extra fee paid by leaseholders or some tenants to cover shared costs like",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Court sentence",
+      "aliases": [
+        "Court sentence",
+        "sentencing"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "the punishment a court gives someone who has pleaded guilty or been found guilty of an",
+      "shortExplanation": "The punishment a court gives someone who has pleaded guilty or been found guilty of an offence. What to check: Ask your solicitor to explain what your sentence means and how long it will show on your record.",
+      "replacementSuggestion": "the punishment a court gives someone who has pleaded guilty or been found guilty of an",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Penalty notice",
+      "aliases": [
+        "Penalty notice",
+        "penalty notice for disorder",
+        "PND"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "an on-the-spot fine given by the police for minor offences",
+      "shortExplanation": "An on-the-spot fine given by the police for minor offences, so you do not have to go to court. What to check: Check the deadline to either pay the fine or ask for a court hearing if you think it is unfair.",
+      "replacementSuggestion": "an on-the-spot fine given by the police for minor offences",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Did not attend",
+      "aliases": [
+        "Did not attend",
+        "DNA"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a note on your record saying you missed a booked appointment without cancelling or",
+      "shortExplanation": "A note on your record saying you missed a booked appointment without cancelling or rearranging it beforehand. What to check: If you missed it by mistake or never received the letter, call the clinic straight away — they can often rebook you.",
+      "replacementSuggestion": "a note on your record saying you missed a booked appointment without cancelling or",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Prior approval",
+      "aliases": [
+        "Prior approval"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "when your doctor has to ask local NHS decision-makers for permission before giving you a",
+      "shortExplanation": "When your doctor has to ask local NHS decision-makers for permission before giving you a certain treatment. What to check: Ask your clinic how long the decision usually takes and when they will let you know.",
+      "replacementSuggestion": "when your doctor has to ask local NHS decision-makers for permission before giving you a",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Best interests",
+      "aliases": [
+        "Best interests"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "when staff or family make a decision for someone who cannot make it themselves",
+      "shortExplanation": "When staff or family make a decision for someone who cannot make it themselves, choosing what is safest and closest to what that person would have wanted. What to check: Family, carers, and the person's past wishes should be listened to as part of any best interests decision.",
+      "replacementSuggestion": "when staff or family make a decision for someone who cannot make it themselves",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "notice period",
+      "aliases": [
+        "notice period",
+        "period of notice"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "the warning time required before a job or tenancy ends",
+      "shortExplanation": "A notice period is the warning time that must be given before a job, tenancy or contract ends. What to check: Check your written contract to see how long your notice period should be and whether you will be paid for it.",
+      "replacementSuggestion": "required warning time",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "employment",
+        "housing",
+        "legal"
+      ],
+      "contexts": [
+        "employment",
+        "housing",
+        "tenancy",
+        "legal"
+      ]
+    },
+    {
+      "term": "support group",
+      "aliases": [
+        "support group"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "group for people not expected to work or prepare for work",
+      "shortExplanation": "The support group is for people DWP accepts cannot work or do work-related activities because of their health. What to check: Check how long the decision lasts before they review it again. Keep reporting any big changes in your health.",
+      "replacementSuggestion": "the group not expected to work",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "investigation",
+      "aliases": [
+        "investigation",
+        "investigations"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "police enquiries into a reported crime",
+      "shortExplanation": "An investigation means the police are making enquiries into a reported crime or allegation.",
+      "replacementSuggestion": "police enquiries",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "employment",
+        "police"
+      ],
+      "contexts": [
+        "benefits",
+        "employment",
+        "police"
+      ]
+    },
+    {
+      "term": "Token payment",
+      "aliases": [
+        "Token payment"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a very small regular payment that you offer to a lender to show goodwill",
+      "shortExplanation": "A very small regular payment that you offer to a lender to show goodwill when you have no spare money. What to check: Always pay priority debts (rent, Council Tax, energy) before offering token payments to credit cards or loans.",
+      "replacementSuggestion": "a very small regular payment that you offer to a lender to show goodwill",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Priority debt",
+      "aliases": [
+        "Priority debt"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a debt where the consequences of not paying are most serious — like losing your home",
+      "shortExplanation": "A debt where the consequences of not paying are most serious — like losing your home, having your heating cut off, or facing court action. Examples include rent, mortgage, Council Tax, and court fines. What to check: Always pay priority debts before non-priority debts like credit cards or catalogues. StepChange can help you sort your bills into order.",
+      "replacementSuggestion": "a debt where the consequences of not paying are most serious — like losing your home",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Fixed penalty",
+      "aliases": [
+        "Fixed penalty",
+        "fixed penalty notice",
+        "FPN"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "a set fine for a minor rule break, like speeding or littering",
+      "shortExplanation": "A set fine for a minor rule break, like speeding or littering. What to check: Check whether it also adds points to your driving licence. If you ignore it, the fine usually goes up and can go to court.",
+      "replacementSuggestion": "a set fine for a minor rule break, like speeding or littering",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
       "term": "pull request",
       "aliases": [
         "pull request",
@@ -141,6 +2699,749 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "Rent arrears",
+      "aliases": [
+        "Rent arrears",
+        "rent arrears",
+        "arrears",
+        "rent debt"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "rent money you owe to your landlord because you missed payments",
+      "shortExplanation": "Rent money you owe to your landlord because you missed payments. What to check: Rent is a priority debt. Talk to your landlord to agree a small, affordable repayment plan, and check with Citizens Advice or Shelter if you are missing any benefits.",
+      "replacementSuggestion": "rent money you owe to your landlord because you missed payments",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "rent",
+        "debt"
+      ],
+      "contexts": [
+        "housing",
+        "tenancy",
+        "rent"
+      ]
+    },
+    {
+      "term": "county court",
+      "aliases": [
+        "county court"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "the court that deals with most civil money claims",
+      "shortExplanation": "The county court deals with most civil cases, such as money claims, housing possession and debt judgments.",
+      "replacementSuggestion": "the civil court",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "court",
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "consultation",
+      "aliases": [
+        "consultation",
+        "consultation period",
+        "consulted"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "discussions with staff before changes such as redundancies",
+      "shortExplanation": "Consultation means your employer must discuss proposed changes, such as redundancies, with staff or representatives before deciding.",
+      "replacementSuggestion": "discussions before changes are decided",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "employment",
+        "medical"
+      ],
+      "contexts": [
+        "employment",
+        "medical"
+      ]
+    },
+    {
+      "term": "waiting list",
+      "aliases": [
+        "waiting list"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "the list of people waiting for treatment or an appointment",
+      "shortExplanation": "A waiting list is the list of people waiting for an appointment, treatment or operation. What to check: You can ask the hospital for a rough idea of how long the wait is. Tell your GP if your health gets worse.",
+      "replacementSuggestion": "list of people waiting for treatment",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "medical",
+        "nhs"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "prescription",
+      "aliases": [
+        "prescription",
+        "prescriptions"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "authorisation for medicine from a pharmacy",
+      "shortExplanation": "A prescription is authorisation from a doctor or other prescriber for medicine to be supplied by a pharmacy.",
+      "replacementSuggestion": "authorisation for medicine",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "medical",
+        "nhs"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Charge sheet",
+      "aliases": [
+        "Charge sheet"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "the official document that lists the exact offence you are accused of and the date you",
+      "shortExplanation": "The official document that lists the exact offence you are accused of and the date you must go to court. What to check: Check your name, the offence listed, and the court date and address.",
+      "replacementSuggestion": "the official document that lists the exact offence you are accused of and the date you",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "Garden leave",
+      "aliases": [
+        "Garden leave"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "when you are still employed and getting paid during your notice period",
+      "shortExplanation": "When you are still employed and getting paid during your notice period, but your employer tells you to stay at home and not come in to work. What to check: You usually cannot start a new job until your garden leave ends. Check your contract carefully.",
+      "replacementSuggestion": "when you are still employed and getting paid during your notice period",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Care package",
+      "aliases": [
+        "Care package"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a mix of regular support services arranged to help you live safely",
+      "shortExplanation": "A mix of regular support services arranged to help you live safely, like carers visiting your home to help with washing or meals. What to check: Check the times carers are meant to come and who to call if a carer is late or you need to change the plan.",
+      "replacementSuggestion": "a mix of regular support services arranged to help you live safely",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Safeguarding",
+      "aliases": [
+        "Safeguarding"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "steps taken by health, social care, or council staff to protect a child or vulnerable",
+      "shortExplanation": "Steps taken by health, social care, or council staff to protect a child or vulnerable adult from harm, abuse, or neglect. What to check: Safeguarding teams aim to listen to what you want and keep you safe. You can ask who your main contact is.",
+      "replacementSuggestion": "steps taken by health, social care, or council staff to protect a child or vulnerable",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "overpayment",
+      "aliases": [
+        "overpayment",
+        "overpayments",
+        "benefit overpayment"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "money paid to you by mistake that they want back",
+      "shortExplanation": "An overpayment is money you were paid that the sender says you were not entitled to, and which they want you to repay. What to check: Check the dates and amounts to see if their maths is right. If paying it back leaves you unable to afford essentials, ask them to lower the repayment amount. Speak to Citizens Advice or StepChange.",
+      "replacementSuggestion": "money paid by mistake that they want back",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "council",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits",
+        "council",
+        "housing benefit"
+      ]
+    },
+    {
+      "term": "entitlement",
+      "aliases": [
+        "entitlement"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "whether you qualify for something, and how much",
+      "shortExplanation": "Entitlement means whether you qualify for a benefit or payment, and how much you should get.",
+      "replacementSuggestion": "whether you qualify, and how much",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "council",
+        "dwp",
+        "housing"
+      ],
+      "contexts": [
+        "benefits",
+        "council",
+        "housing"
+      ]
+    },
+    {
+      "term": "council tax",
+      "aliases": [
+        "council tax"
+      ],
+      "category": "council",
+      "domain": "council",
+      "tinyExplanation": "the local tax that helps pay for council services",
+      "shortExplanation": "Council tax is the local tax households pay towards council services such as bins, roads and social care. What to check: Check if you qualify for a discount (like living alone) or Council Tax Reduction if you are on a low income. It is a priority bill.",
+      "replacementSuggestion": "the local council tax bill",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council"
+      ],
+      "contexts": [
+        "council"
+      ]
+    },
+    {
+      "term": "debt advice",
+      "aliases": [
+        "debt advice",
+        "debt adviser",
+        "debt advisor"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "free help to deal with debts",
+      "shortExplanation": "Debt advice is help from a trained adviser to deal with debts. Free advice is available from charities such as StepChange and Citizens Advice.",
+      "replacementSuggestion": "free help with debts",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "termination",
+      "aliases": [
+        "termination",
+        "terminate your agreement",
+        "terminate the agreement"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "ending an agreement",
+      "shortExplanation": "Termination means ending an agreement. In debt letters it often means the lender ends the credit agreement and may demand the full balance.",
+      "replacementSuggestion": "ending the agreement",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "debt",
+        "employment",
+        "housing"
+      ],
+      "contexts": [
+        "debt",
+        "employment",
+        "housing"
+      ]
+    },
+    {
+      "term": "adjournment",
+      "aliases": [
+        "adjournment",
+        "adjourned"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "postponing a hearing to a later date",
+      "shortExplanation": "An adjournment means a court hearing is postponed to a later date. What to check: Make sure you write down the new date, time, and courtroom before you leave, and check if you are still on bail.",
+      "replacementSuggestion": "postponing the hearing",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "court",
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "police bail",
+      "aliases": [
+        "police bail",
+        "released on bail",
+        "bail conditions",
+        "pre-charge bail"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "release from custody with conditions and a return date",
+      "shortExplanation": "Police bail means being released from custody, usually with conditions and a date to return, while enquiries continue. What to check: Follow every bail condition and turn up on the return date. Your solicitor can ask for updates from the police.",
+      "replacementSuggestion": "release from custody with conditions",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "trade union",
+      "aliases": [
+        "trade union",
+        "union representative"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "organisation that represents workers",
+      "shortExplanation": "A trade union is an organisation that represents workers and can support members in workplace meetings and disputes.",
+      "replacementSuggestion": "workers' representative organisation",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Major works",
+      "aliases": [
+        "Major works",
+        "section 20 consultation"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "big, expensive repairs to a building (like replacing a roof or lifts)",
+      "shortExplanation": "Big, expensive repairs to a building (like replacing a roof or lifts) that leaseholders may have to help pay for. What to check: Your freeholder must usually consult you before spending a large amount. Check the deadline to send your comments and contact LEASE for free advice.",
+      "replacementSuggestion": "big, expensive repairs to a building (like replacing a roof or lifts)",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Leaseholder",
+      "aliases": [
+        "Leaseholder"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "someone who owns the right to live in a flat (or sometimes a house) for a set number of",
+      "shortExplanation": "Someone who owns the right to live in a flat (or sometimes a house) for a set number of years, under a contract called a lease. What to check: Check how many years are left on your lease and keep your service charge receipts.",
+      "replacementSuggestion": "someone who owns the right to live in a flat (or sometimes a house) for a set number of",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "consultant",
+      "aliases": [
+        "consultant",
+        "consultants"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a senior specialist doctor",
+      "shortExplanation": "A consultant is a senior specialist doctor.",
+      "replacementSuggestion": "senior specialist doctor",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "medical",
+        "nhs",
+        "healthcare",
+        "staff-roles"
+      ],
+      "contexts": [
+        "medical",
+        "medicine",
+        "nhs",
+        "hospital"
+      ]
+    },
+    {
+      "term": "work coach",
+      "aliases": [
+        "work coach"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the DWP person who agrees your benefit activities with you",
+      "shortExplanation": "A work coach is the Jobcentre person who agrees what you must do while claiming and checks your progress.",
+      "replacementSuggestion": "your Jobcentre adviser",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "descriptor",
+      "aliases": [
+        "descriptor",
+        "descriptors",
+        "pip descriptor"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "one of the activities DWP scores in a benefit assessment",
+      "shortExplanation": "A descriptor is one of the set activities DWP scores in assessments such as PIP or the Work Capability Assessment. Points from descriptors decide the outcome. What to check: Compare the descriptor they chose with what you actually wrote on your form. If they picked one that does not fit your daily life, challenge it.",
+      "replacementSuggestion": "one of the scored assessment activities",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp",
+        "medical"
+      ],
+      "contexts": [
+        "benefits",
+        "medical"
+      ]
+    },
+    {
+      "term": "assessment",
+      "aliases": [
+        "assessment",
+        "benefit assessment"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a check DWP uses to decide about your benefit",
+      "shortExplanation": "In benefit letters, an assessment is a check DWP uses to decide whether you qualify or how much you get. It may involve forms, evidence or an appointment.",
+      "replacementSuggestion": "a check to decide about your benefit",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "council",
+        "dwp",
+        "medical"
+      ],
+      "contexts": [
+        "benefits",
+        "council",
+        "medical"
+      ]
+    },
+    {
+      "term": "taper rate",
+      "aliases": [
+        "taper rate"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the rate at which Universal Credit reduces as earnings rise",
+      "shortExplanation": "The taper rate is how much your Universal Credit goes down for each extra pound you earn above any work allowance. What to check: Check your payment statement to see how your wages affected your payment. Check GOV.UK for the current taper rate percentage.",
+      "replacementSuggestion": "the rate your payment reduces as you earn more",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "not guilty",
+      "aliases": [
+        "not guilty",
+        "not guilty plea"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "denying an offence, so the case must be proved",
+      "shortExplanation": "Not guilty means denying an offence, so the prosecution must prove the case. What to check: If you plead not guilty, you will get a new date for your trial. Speak to a solicitor about your defence and legal aid.",
+      "replacementSuggestion": "denying the offence",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "court",
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "claim form",
+      "aliases": [
+        "claim form"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "the court document that starts a civil claim",
+      "shortExplanation": "A claim form is the court document that starts a civil court claim against someone.",
+      "replacementSuggestion": "the document starting a court claim",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "court",
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "redundancy",
+      "aliases": [
+        "redundancy",
+        "redundant",
+        "made redundant"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "losing your job because the role is no longer needed",
+      "shortExplanation": "Redundancy means losing your job because your role is no longer needed, not because of your conduct or performance. What to check: Check your notice period, any unused holiday pay, and whether you qualify for statutory redundancy pay. Acas gives free, impartial advice.",
+      "replacementSuggestion": "losing your job because the role is no longer needed",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "suspension",
+      "aliases": [
+        "suspension",
+        "suspended from work",
+        "suspension on full pay"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "being told not to come to work while something is investigated",
+      "shortExplanation": "Suspension at work means being told not to come in while something is investigated. It is not itself a punishment, and pay usually continues unless your contract says otherwise.",
+      "replacementSuggestion": "told not to come to work during an investigation",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "employment"
+      ],
+      "contexts": [
+        "benefits",
+        "employment"
+      ]
+    },
+    {
+      "term": "outpatient",
+      "aliases": [
+        "outpatient",
+        "outpatients"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "hospital appointment without staying overnight",
+      "shortExplanation": "Outpatient care means hospital appointments or treatment without staying overnight. What to check: Check which hospital site and floor to go to, and bring a list of any medicines you take.",
+      "replacementSuggestion": "hospital appointment without staying overnight",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "medical",
+        "nhs"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "PIP points",
+      "aliases": [
+        "PIP points",
+        "wca points"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "the score the DWP gives you in a health assessment",
+      "shortExplanation": "The score the DWP gives you in a health assessment. You need a certain total score to qualify for a benefit or a higher rate. What to check: Check how many points you got for each activity. If you think they missed something, you can ask for a mandatory reconsideration (check current point thresholds on GOV.UK).",
+      "replacementSuggestion": "the score the DWP gives you in a health assessment",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp"
+      ],
+      "contexts": [
+        "benefits"
+      ]
+    },
+    {
+      "term": "Freeholder",
+      "aliases": [
+        "Freeholder"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "the person or company that owns the actual building and the land it stands on",
+      "shortExplanation": "The person or company that owns the actual building and the land it stands on. What to check: Check your lease to see which repairs the freeholder must pay for and maintain.",
+      "replacementSuggestion": "the person or company that owns the actual building and the land it stands on",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "Bankruptcy",
+      "aliases": [
+        "Bankruptcy"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a formal court process to clear most debts when you cannot pay them",
+      "shortExplanation": "A formal court process to clear most debts when you cannot pay them. It usually means someone else manages your money and valuable belongings for a year. What to check: Always speak to a free debt adviser like StepChange or Citizens Advice before going bankrupt to check if it is the best option for you.",
+      "replacementSuggestion": "a formal court process to clear most debts when you cannot pay them",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "StepChange",
+      "aliases": [
+        "StepChange",
+        "stepchange debt charity"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a UK charity that gives free, confidential debt advice and helps people set up affordable",
+      "shortExplanation": "A UK charity that gives free, confidential debt advice and helps people set up affordable repayment plans. What to check: StepChange never charges fees for advice. Watch out for paid companies with similar-sounding names.",
+      "replacementSuggestion": "a UK charity that gives free, confidential debt advice and helps people set up affordable",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "debt"
+      ],
+      "contexts": [
+        "debt"
+      ]
+    },
+    {
+      "term": "Court fine",
+      "aliases": [
+        "Court fine"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "an amount of money the court orders you to pay as a punishment",
+      "shortExplanation": "An amount of money the court orders you to pay as a punishment. What to check: A court fine is a priority debt. If you cannot afford the monthly amount, contact the court's fines office immediately to ask to lower it.",
+      "replacementSuggestion": "an amount of money the court orders you to pay as a punishment",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Disclosure",
+      "aliases": [
+        "Disclosure"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "when the police and prosecution share the evidence they have about the case with you and",
+      "shortExplanation": "When the police and prosecution share the evidence they have about the case with you and your lawyer. What to check: Your solicitor will go through the disclosure paperwork with you to check what evidence exists.",
+      "replacementSuggestion": "when the police and prosecution share the evidence they have about the case with you and",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
       "term": "debugging",
       "aliases": [
         "debugging",
@@ -160,6 +3461,64 @@ export const glossaryData = {
       ],
       "contexts": [
         "software-development"
+      ]
+    },
+    {
+      "term": "Section 2",
+      "aliases": [
+        "Section 2",
+        "section 2 of the mental health act",
+        "S.2",
+        "s.2 MHA"
+      ],
+      "category": "mental health",
+      "domain": "mental health",
+      "tinyExplanation": "detention in hospital for assessment under the Mental Health Act",
+      "shortExplanation": "Section 2 of the Mental Health Act means being detained in hospital for assessment, usually for up to 28 days. You have the right to appeal to a tribunal. What to check: You have the right to ask for an Independent Mental Health Advocate (IMHA) for free help, and the right to appeal to a tribunal (check current deadline on the leaflet).",
+      "replacementSuggestion": "detention in hospital for assessment",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "mental-health",
+        "nhs",
+        "legal",
+        "detention"
+      ],
+      "contexts": [
+        "mental health",
+        "mental-health",
+        "nhs",
+        "psychiatry",
+        "legal"
+      ]
+    },
+    {
+      "term": "Section 3",
+      "aliases": [
+        "Section 3",
+        "section 3 of the mental health act",
+        "S.3",
+        "s.3 MHA"
+      ],
+      "category": "mental health",
+      "domain": "mental health",
+      "tinyExplanation": "detention in hospital for treatment under the Mental Health Act",
+      "shortExplanation": "Section 3 of the Mental Health Act means being detained in hospital for treatment, usually for up to six months at first. You have the right to appeal to a tribunal. What to check: You have the right to a free Independent Mental Health Advocate (IMHA), to appeal to a tribunal, and to free 'Section 117 aftercare' when you leave.",
+      "replacementSuggestion": "detention in hospital for treatment",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "mental-health",
+        "nhs",
+        "legal",
+        "detention"
+      ],
+      "contexts": [
+        "mental health",
+        "mental-health",
+        "nhs",
+        "psychiatry",
+        "legal"
       ]
     },
     {
@@ -192,14 +3551,15 @@ export const glossaryData = {
       "aliases": [
         "defendant"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the person the case is against",
-      "shortExplanation": "The person or organisation responding to a legal claim or criminal accusation.",
-      "replacementSuggestion": "person the case is against",
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "the person a court case is brought against",
+      "shortExplanation": "A defendant is the person a court case is brought against.",
+      "replacementSuggestion": "the person the case is against",
       "ambiguous": false,
       "priority": 10,
       "tags": [
+        "court",
         "legal",
         "courts"
       ],
@@ -209,50 +3569,208 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "postcode",
+      "term": "disrepair",
       "aliases": [
-        "postcode",
-        "post code"
+        "disrepair",
+        "housing disrepair"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "code used to sort and locate addresses",
-      "shortExplanation": "An alphanumeric code used to identify and sort delivery areas in the UK.",
-      "replacementSuggestion": "address code",
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "damage or faults in a rented home that need fixing",
+      "shortExplanation": "Disrepair means damage or faults in a rented home, such as leaks, damp or broken heating, that need to be fixed. What to check: Report problems in writing and take dated photos. Keep paying your rent while waiting for repairs. Shelter has template letters you can use.",
+      "replacementSuggestion": "damage or faults needing repair",
       "ambiguous": false,
       "priority": 10,
       "tags": [
-        "postal",
-        "uk",
-        "addressing"
+        "housing",
+        "tenancy"
       ],
       "contexts": [
-        "postal",
-        "uk"
+        "housing"
       ]
     },
     {
-      "term": "ZIP Code",
+      "term": "legal aid",
       "aliases": [
-        "ZIP Code",
-        "ZIP",
-        "ZIP+4"
+        "legal aid"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "numeric code used for mail sorting and delivery",
-      "shortExplanation": "A numeric code used in the US to identify delivery areas and improve mail sorting.",
-      "replacementSuggestion": "postal area code",
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "public money that may help pay for legal advice or representation",
+      "shortExplanation": "Legal aid is public money that may help pay for legal advice or a solicitor, depending on your case and finances. What to check: Ask your solicitor to help you apply, or check GOV.UK to see if you qualify.",
+      "replacementSuggestion": "help paying for legal advice",
       "ambiguous": false,
       "priority": 10,
       "tags": [
-        "postal",
-        "us",
-        "addressing"
+        "court",
+        "housing",
+        "legal",
+        "police"
       ],
       "contexts": [
-        "postal",
-        "us"
+        "housing",
+        "legal",
+        "police"
+      ]
+    },
+    {
+      "term": "solicitor",
+      "aliases": [
+        "solicitor",
+        "solicitors"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a qualified lawyer who advises and represents people",
+      "shortExplanation": "A solicitor is a qualified lawyer who gives legal advice and can represent you.",
+      "replacementSuggestion": "qualified lawyer",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "court",
+        "employment",
+        "housing",
+        "legal",
+        "police"
+      ],
+      "contexts": [
+        "employment",
+        "housing",
+        "legal",
+        "police"
+      ]
+    },
+    {
+      "term": "grievance",
+      "aliases": [
+        "grievance"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a formal complaint at work",
+      "shortExplanation": "A grievance is a formal complaint you raise at work about how you have been treated. What to check: Keep a written diary of dates and events. Your employer should follow a fair process and let you appeal if you disagree with the outcome.",
+      "replacementSuggestion": "formal complaint at work",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "dismissal",
+      "aliases": [
+        "dismissal",
+        "dismissed"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "being sacked from your job",
+      "shortExplanation": "Dismissal means your employer ends your job — being sacked.",
+      "replacementSuggestion": "being sacked",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "discharge",
+      "aliases": [
+        "discharge",
+        "discharged",
+        "discharge summary"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "leaving hospital after treatment",
+      "shortExplanation": "Discharge means leaving hospital after treatment. A discharge summary is the letter explaining what happened and what should happen next.",
+      "replacementSuggestion": "leaving hospital",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "medical",
+        "mental-health",
+        "nhs"
+      ],
+      "contexts": [
+        "hospital",
+        "medical",
+        "mental health"
+      ]
+    },
+    {
+      "term": "diagnosis",
+      "aliases": [
+        "diagnosis",
+        "diagnosed"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "the medical name for what is wrong",
+      "shortExplanation": "A diagnosis is the medical name for the condition a doctor thinks you have.",
+      "replacementSuggestion": "medical name for what is wrong",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "medical",
+        "nhs"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "follow-up",
+      "aliases": [
+        "follow-up",
+        "follow up appointment",
+        "follow-up appointment"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "a later check after treatment",
+      "shortExplanation": "A follow-up is a later appointment or check after treatment to see how you are doing.",
+      "replacementSuggestion": "later check after treatment",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "medical",
+        "nhs"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Sanction",
+      "aliases": [
+        "Sanction",
+        "benefit sanction",
+        "sanction",
+        "sanctioned"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "a cut to your benefit money because the DWP thinks you missed an appointment or did not",
+      "shortExplanation": "A cut to your benefit money because the DWP thinks you missed an appointment or did not do something you agreed to do. What to check: Check the letter for the reason and how long the cut lasts. If you had a good reason (like being ill), tell them right away and ask for a mandatory reconsideration. Ask about a 'hardship payment' if you cannot afford food or heating.",
+      "replacementSuggestion": "a cut to your benefit money because the DWP thinks you missed an appointment or did not",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp",
+        "universal-credit"
+      ],
+      "contexts": [
+        "benefits",
+        "dwp",
+        "claimant commitment"
       ]
     },
     {
@@ -283,21 +3801,26 @@ export const glossaryData = {
     {
       "term": "claimant",
       "aliases": [
-        "claimant"
+        "claimant",
+        "claimants"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the person bringing the legal claim",
-      "shortExplanation": "The person or organisation starting a legal case or making a legal claim.",
-      "replacementSuggestion": "person making the claim",
-      "ambiguous": false,
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "the person bringing a claim, or claiming a benefit",
+      "shortExplanation": "A claimant is the person bringing a court claim, or in benefit letters, the person claiming the benefit.",
+      "replacementSuggestion": "the person making the claim",
+      "ambiguous": true,
       "priority": 10,
       "tags": [
+        "benefits",
+        "court",
         "legal",
         "courts"
       ],
       "contexts": [
+        "benefits",
         "legal",
+        "universal credit",
         "courts"
       ]
     },
@@ -323,6 +3846,227 @@ export const glossaryData = {
       "contexts": [
         "legal",
         "housing"
+      ]
+    },
+    {
+      "term": "fit note",
+      "aliases": [
+        "fit note",
+        "fit notes",
+        "statement of fitness for work",
+        "sick note"
+      ],
+      "category": "benefits",
+      "domain": "benefits",
+      "tinyExplanation": "note from a doctor saying you are not fit for work, or may be with changes",
+      "shortExplanation": "A fit note is a statement from a doctor or other health professional about whether you are fit for work, or may be fit with changes. What to check: Make sure there are no gaps between the dates on your fit notes. Ask your GP surgery for a new one before the old one ends.",
+      "replacementSuggestion": "doctor's note about fitness for work",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "dwp",
+        "employment",
+        "medical"
+      ],
+      "contexts": [
+        "benefits",
+        "employment",
+        "medical",
+        "sick"
+      ]
+    },
+    {
+      "term": "tribunal",
+      "aliases": [
+        "tribunal",
+        "independent tribunal",
+        "benefit tribunal",
+        "social security tribunal",
+        "mental health tribunal"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "an independent panel that decides appeals",
+      "shortExplanation": "A tribunal is an independent panel, separate from DWP, the council or your employer, that hears appeals and makes a decision. What to check: You can attend in person, by phone, or by video. You can bring a friend, family member, or adviser. Citizens Advice can help you prepare.",
+      "replacementSuggestion": "independent appeal panel",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "court",
+        "employment",
+        "legal",
+        "mental-health"
+      ],
+      "contexts": [
+        "appeal",
+        "benefits",
+        "employment",
+        "legal",
+        "mental health"
+      ]
+    },
+    {
+      "term": "recovery",
+      "aliases": [
+        "recovery",
+        "recover the overpayment"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "collecting money they say you owe",
+      "shortExplanation": "Recovery means collecting money the sender says you owe, for example by reducing your benefit payments or asking you to pay it back.",
+      "replacementSuggestion": "collecting money they say you owe",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "council",
+        "debt"
+      ],
+      "contexts": [
+        "benefits",
+        "council",
+        "debt",
+        "overpayment"
+      ]
+    },
+    {
+      "term": "Ground 8",
+      "aliases": [
+        "Ground 8"
+      ],
+      "category": "housing",
+      "domain": "housing",
+      "tinyExplanation": "a legal ground based on serious rent arrears",
+      "shortExplanation": "Ground 8 is a legal ground a landlord can use to ask the court to end a tenancy when rent arrears reach a set level. What to check: If you can reduce the arrears below the threshold before the hearing, the court may not have to evict you. Speak to Shelter or StepChange urgently.",
+      "replacementSuggestion": "the serious rent arrears ground",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "housing",
+        "tenancy"
+      ],
+      "contexts": [
+        "housing"
+      ]
+    },
+    {
+      "term": "creditor",
+      "aliases": [
+        "creditor",
+        "creditors"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a person or company you owe money to",
+      "shortExplanation": "A creditor is a person or company you owe money to.",
+      "replacementSuggestion": "company you owe money to",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council",
+        "debt"
+      ],
+      "contexts": [
+        "council",
+        "debt"
+      ]
+    },
+    {
+      "term": "arrested",
+      "aliases": [
+        "arrested",
+        "arrest"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "taken into police custody on suspicion of an offence",
+      "shortExplanation": "Being arrested means the police take you into custody on suspicion of an offence so they can investigate. What to check: You have the right to free legal advice from a solicitor at the police station, and the right to let someone know where you are.",
+      "replacementSuggestion": "taken into police custody",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "police"
+      ],
+      "contexts": [
+        "police"
+      ]
+    },
+    {
+      "term": "referral",
+      "aliases": [
+        "referral",
+        "referrals",
+        "referred"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "being sent to another service or specialist",
+      "shortExplanation": "A referral means being sent to another service or specialist for assessment or treatment. What to check: Keep the booking reference number on the letter so you can call the hospital if you need to change your appointment.",
+      "replacementSuggestion": "being sent to a specialist or service",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "housing",
+        "medical",
+        "nhs"
+      ],
+      "contexts": [
+        "benefits",
+        "housing",
+        "medical"
+      ]
+    },
+    {
+      "term": "detained",
+      "aliases": [
+        "detained",
+        "detention under the Mental Health Act"
+      ],
+      "category": "mental health",
+      "domain": "mental health",
+      "tinyExplanation": "kept in hospital under the Mental Health Act",
+      "shortExplanation": "Detained means kept in hospital under the Mental Health Act, usually for assessment or treatment, even if you want to leave. You have rights to appeal and to an advocate.",
+      "replacementSuggestion": "kept in hospital under the Mental Health Act",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "mental-health",
+        "nhs",
+        "police"
+      ],
+      "contexts": [
+        "mental health",
+        "police"
+      ]
+    },
+    {
+      "term": "advocate",
+      "aliases": [
+        "advocate",
+        "independent advocate",
+        "advocacy"
+      ],
+      "category": "mental health",
+      "domain": "mental health",
+      "tinyExplanation": "someone who helps you understand your rights and speak up",
+      "shortExplanation": "An advocate is someone independent who helps you understand your rights, express your views and speak up.",
+      "replacementSuggestion": "independent person who helps you speak up",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "medical",
+        "mental-health",
+        "nhs"
+      ],
+      "contexts": [
+        "legal",
+        "medical",
+        "mental health"
       ]
     },
     {
@@ -353,8 +4097,7 @@ export const glossaryData = {
     {
       "term": "tenancy",
       "aliases": [
-        "tenancy",
-        "tenancy agreement"
+        "tenancy"
       ],
       "category": "general",
       "domain": "general",
@@ -371,6 +4114,177 @@ export const glossaryData = {
       "contexts": [
         "legal",
         "housing"
+      ]
+    },
+    {
+      "term": "default",
+      "aliases": [
+        "default",
+        "defaults",
+        "defaulted"
+      ],
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "falling behind on a credit agreement so it is recorded as broken",
+      "shortExplanation": "A default means a credit agreement has fallen badly behind and is recorded as broken. It can stay on your credit record for years.",
+      "replacementSuggestion": "seriously behind on a credit agreement",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "council",
+        "debt"
+      ],
+      "contexts": [
+        "council",
+        "debt"
+      ]
+    },
+    {
+      "term": "summons",
+      "aliases": [
+        "summons",
+        "summoned",
+        "council tax summons",
+        "court summons"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "official order to attend court",
+      "shortExplanation": "A summons is an official document ordering you to attend court on a set date. Ignoring it can lead to a warrant or a decision in your absence. What to check: Do not ignore a court summons — if you miss it, the court may make a decision without you or issue a warrant. Speak to a solicitor or Citizens Advice beforehand.",
+      "replacementSuggestion": "official order to attend court",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "council",
+        "court",
+        "legal"
+      ],
+      "contexts": [
+        "council",
+        "council tax",
+        "legal"
+      ]
+    },
+    {
+      "term": "defence",
+      "aliases": [
+        "defence",
+        "defend the claim"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "your formal response explaining why a claim should not succeed",
+      "shortExplanation": "A defence is your formal written response to a court claim, explaining why you say the claim should not succeed.",
+      "replacementSuggestion": "your formal response to the claim",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "court",
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "hearing",
+      "aliases": [
+        "hearing",
+        "court hearing"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "a court session where a case is considered",
+      "shortExplanation": "A hearing is a court or tribunal session where a case is considered and decisions may be made. What to check: Bring all your paperwork and arrive at least 30 minutes early to get through security.",
+      "replacementSuggestion": "court session",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "benefits",
+        "court",
+        "employment",
+        "housing",
+        "legal"
+      ],
+      "contexts": [
+        "benefits",
+        "employment",
+        "housing",
+        "legal"
+      ]
+    },
+    {
+      "term": "custody",
+      "aliases": [
+        "custody",
+        "in custody",
+        "taken into custody",
+        "police custody"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "being held by the police",
+      "shortExplanation": "Custody means being held by the police, usually at a police station, while they investigate or decide what happens next. What to check: While in custody you have rights to food, water, rest, medical care, and free legal advice.",
+      "replacementSuggestion": "held by the police",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "police"
+      ],
+      "contexts": [
+        "court",
+        "legal",
+        "police"
+      ]
+    },
+    {
+      "term": "caution",
+      "aliases": [
+        "caution",
+        "cautioned",
+        "police caution",
+        "formal caution"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "formal police warning, or the warning given before questioning",
+      "shortExplanation": "A caution can mean a formal police warning given instead of going to court, or the warning read to you before questioning about your right to silence and legal advice. The letter should make clear which. What to check: Make sure you understand whether it will show up on a DBS check for work.",
+      "replacementSuggestion": "formal police warning",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "police"
+      ],
+      "contexts": [
+        "court",
+        "legal",
+        "police"
+      ]
+    },
+    {
+      "term": "charged",
+      "aliases": [
+        "charged",
+        "charge",
+        "charges"
+      ],
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "formally accused of an offence, usually leading to court",
+      "shortExplanation": "Being charged means the police or CPS formally accuse you of an offence, usually leading to a court case. What to check: Read the court date and bail conditions carefully, and speak to a solicitor straight away.",
+      "replacementSuggestion": "formally accused of an offence",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "police"
+      ],
+      "contexts": [
+        "court",
+        "legal",
+        "police"
       ]
     },
     {
@@ -432,30 +4346,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "Brexit",
-      "aliases": [
-        "Brexit"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the United Kingdom's exit from the European Union",
-      "shortExplanation": "The UK's withdrawal from the European Union, often used as a major case in disintegration, sovereignty, and comparative studies.",
-      "replacementSuggestion": "UK withdrawal from the EU",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-studies",
-        "case-studies"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
       "term": "breach",
       "aliases": [
         "breach",
@@ -504,84 +4394,145 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "6-MAM",
+      "term": "appeal",
       "aliases": [
-        "6-MAM",
-        "6-Monoacetylmorphine"
+        "appeal",
+        "appeals",
+        "appeal to a tribunal",
+        "benefit appeal"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "heroin-specific metabolite",
-      "shortExplanation": "A metabolite strongly associated with heroin use and often used in forensic toxicology to confirm recent heroin exposure.",
-      "replacementSuggestion": "heroin-linked breakdown product",
-      "ambiguous": false,
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "ask an independent tribunal or court to change a decision",
+      "shortExplanation": "An appeal is asking an independent tribunal or court to change a decision you think is wrong. There is usually a deadline. What to check: Check the deadline on your mandatory reconsideration notice (usually one month — check current figure). You do not have to pay to appeal. Citizens Advice can help you fill in the form.",
+      "replacementSuggestion": "ask an independent tribunal or court to change the decision",
+      "ambiguous": true,
       "priority": 10,
       "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "toxicology",
-        "opioids"
+        "benefits",
+        "council",
+        "court",
+        "employment",
+        "legal",
+        "mental-health"
       ],
       "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
+        "benefits",
+        "council",
+        "employment",
+        "legal",
+        "mental health",
+        "tribunal"
       ]
     },
     {
-      "term": "GC-MS",
+      "term": "guilty",
       "aliases": [
-        "GC-MS",
-        "Gas Chromatography-Mass Spectrometry",
-        "Gas Chromatography Mass Spectrometry"
+        "guilty",
+        "guilty plea"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "analytical method combining separation and mass identification",
-      "shortExplanation": "An analytical technique combining gas chromatography and mass spectrometry to identify compounds in a sample.",
-      "replacementSuggestion": "gas chromatography mass spectrometry",
-      "ambiguous": false,
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "admitting, or being found to have committed, an offence",
+      "shortExplanation": "Guilty means admitting an offence, or a court deciding you committed it. What to check: If you plead guilty early, the court may give you a smaller sentence (check with a solicitor).",
+      "replacementSuggestion": "admitting or found to have committed the offence",
+      "ambiguous": true,
       "priority": 10,
       "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "instrumentation"
+        "court",
+        "legal",
+        "police"
       ],
       "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
+        "legal",
+        "police"
       ]
     },
     {
-      "term": "LC-MS",
+      "term": "victim",
       "aliases": [
-        "LC-MS",
-        "Liquid Chromatography-Mass Spectrometry",
-        "Liquid Chromatography Mass Spectrometry"
+        "victim",
+        "victims"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "analytical method for separating and identifying compounds in liquid phase",
-      "shortExplanation": "An analytical technique combining liquid chromatography with mass spectrometry for detecting and identifying compounds, including polar analytes.",
-      "replacementSuggestion": "liquid chromatography mass spectrometry",
+      "category": "police",
+      "domain": "police",
+      "tinyExplanation": "the person harmed by a crime",
+      "shortExplanation": "A victim is the person harmed by a crime. Victims have rights to updates and support.",
+      "replacementSuggestion": "person harmed by the crime",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "police"
+      ],
+      "contexts": [
+        "court",
+        "legal",
+        "police"
+      ]
+    },
+    {
+      "term": "triage",
+      "aliases": [
+        "triage",
+        "triaged",
+        "triaging"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "sorting patients by how urgent their need is",
+      "shortExplanation": "Triage means assessing how urgent your need is so the most urgent cases are seen first. What to check: If your symptoms get worse while you wait, call your GP, NHS 111, or 999 in an emergency.",
+      "replacementSuggestion": "sorting by urgency",
       "ambiguous": false,
       "priority": 10,
       "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "instrumentation"
+        "medical",
+        "nhs"
       ],
       "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
+        "medical"
+      ]
+    },
+    {
+      "term": "dosage",
+      "aliases": [
+        "dosage",
+        "dose"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "how much medicine to take and how often",
+      "shortExplanation": "Dosage means how much medicine to take and how often. Check the label and ask a pharmacist if unsure.",
+      "replacementSuggestion": "how much medicine to take",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "medical",
+        "nhs"
+      ],
+      "contexts": [
+        "medical"
+      ]
+    },
+    {
+      "term": "Remand",
+      "aliases": [
+        "Remand",
+        "remanded in custody"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "when a court decides someone must stay in prison while waiting for their trial or",
+      "shortExplanation": "When a court decides someone must stay in prison while waiting for their trial or sentencing. What to check: Family or friends should contact the prison's booking line or the person's solicitor for updates.",
+      "replacementSuggestion": "when a court decides someone must stay in prison while waiting for their trial or",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal"
       ]
     },
     {
@@ -678,31 +4629,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "CERN",
-      "aliases": [
-        "CERN",
-        "European Organization for Nuclear Research"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major European particle physics laboratory",
-      "shortExplanation": "An international research laboratory in Europe best known for particle physics and the Large Hadron Collider.",
-      "replacementSuggestion": "major European particle physics lab",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "facility"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
       "term": "SACT",
       "aliases": [
         "SACT",
@@ -752,12 +4678,93 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "plea",
+      "aliases": [
+        "plea",
+        "enter a plea"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "your formal answer in court: guilty or not guilty",
+      "shortExplanation": "A plea is your formal answer in a criminal court case — guilty or not guilty. What to check: Always speak to a solicitor or the duty solicitor before entering a plea so you understand what it means.",
+      "replacementSuggestion": "your answer in court: guilty or not guilty",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "court",
+        "legal"
+      ],
+      "contexts": [
+        "legal"
+      ]
+    },
+    {
+      "term": "Acas",
+      "aliases": [
+        "Acas"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "the independent service for workplace advice and conciliation",
+      "shortExplanation": "Acas is the independent public body that gives free workplace advice and runs conciliation to try to settle employment disputes before a tribunal. What to check: Acas is usually the first step before you can go to an employment tribunal.",
+      "replacementSuggestion": "the workplace advice and conciliation service",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
+      "term": "Bail",
+      "aliases": [
+        "Bail",
+        "court bail"
+      ],
+      "category": "legal",
+      "domain": "legal",
+      "tinyExplanation": "being allowed to stay out of prison while waiting for your court case",
+      "shortExplanation": "Being allowed to stay out of prison while waiting for your court case, usually with rules you must follow (like living at a certain address). What to check: Follow every bail condition strictly. Breaking a condition can lead to being arrested.",
+      "replacementSuggestion": "being allowed to stay out of prison while waiting for your court case",
+      "ambiguous": true,
+      "priority": 10,
+      "tags": [
+        "legal",
+        "court"
+      ],
+      "contexts": [
+        "legal",
+        "police"
+      ]
+    },
+    {
+      "term": "TUPE",
+      "aliases": [
+        "TUPE",
+        "transfer of undertakings"
+      ],
+      "category": "employment",
+      "domain": "employment",
+      "tinyExplanation": "a law that protects your job, pay, and contract rights",
+      "shortExplanation": "A law that protects your job, pay, and contract rights if the business you work for is sold or taken over by a new company. What to check: Your new employer cannot usually cut your pay or lose your years of service just because of the takeover. Check Acas for full rights.",
+      "replacementSuggestion": "a law that protects your job, pay, and contract rights",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "employment"
+      ],
+      "contexts": [
+        "employment"
+      ]
+    },
+    {
       "term": "API",
       "aliases": [
         "API",
         "Application Programming Interface",
-        "application programming interface",
-        "Atmospheric Pressure Ionization"
+        "application programming interface"
       ],
       "category": "general",
       "domain": "general",
@@ -769,22 +4776,11 @@ export const glossaryData = {
       "tags": [
         "coding",
         "software",
-        "integration",
-        "logistics",
-        "chemistry",
-        "academia",
-        "mass-spectrometry",
-        "instrumentation"
+        "integration"
       ],
       "contexts": [
         "software-development",
-        "programming",
-        "logistics",
-        "technology",
-        "chemistry",
-        "academia",
-        "forensics",
-        "analytical-chemistry"
+        "programming"
       ]
     },
     {
@@ -809,124 +4805,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "3PL",
-      "aliases": [
-        "3PL",
-        "Third-Party Logistics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "outside company handling logistics work",
-      "shortExplanation": "An outsourced provider that handles logistics activities such as transport, warehousing, fulfilment, and distribution.",
-      "replacementSuggestion": "outsourced logistics provider",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "logistics",
-        "supply-chain",
-        "outsourcing"
-      ],
-      "contexts": [
-        "logistics",
-        "supply-chain"
-      ]
-    },
-    {
-      "term": "BOL",
-      "aliases": [
-        "BOL",
-        "B/L",
-        "Bill of Lading"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "main shipment document and receipt",
-      "shortExplanation": "A legal shipping document listing the goods, origin, destination, and shipment terms. It acts as a receipt and transport contract.",
-      "replacementSuggestion": "shipment contract document",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "logistics",
-        "shipping",
-        "documents"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation",
-        "international-trade"
-      ]
-    },
-    {
-      "term": "ETA",
-      "aliases": [
-        "ETA",
-        "Estimated Time of Arrival"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "expected arrival time",
-      "shortExplanation": "The projected time a shipment, vehicle, or person is expected to arrive.",
-      "replacementSuggestion": "expected arrival time",
-      "ambiguous": true,
-      "priority": 10,
-      "tags": [
-        "logistics",
-        "timing",
-        "tracking"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation"
-      ]
-    },
-    {
-      "term": "SCM",
-      "aliases": [
-        "SCM",
-        "Supply Chain Management"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "managing the flow of goods from source to customer",
-      "shortExplanation": "The planning and control of sourcing, production, storage, transport, and delivery across the supply chain.",
-      "replacementSuggestion": "supply chain oversight",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "logistics",
-        "supply-chain",
-        "management"
-      ],
-      "contexts": [
-        "logistics",
-        "operations"
-      ]
-    },
-    {
-      "term": "SKU",
-      "aliases": [
-        "SKU",
-        "Stock Keeping Unit"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "unique code for a product variant",
-      "shortExplanation": "A unique identifier used to track a specific product and its variant in inventory.",
-      "replacementSuggestion": "product stock code",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "logistics",
-        "inventory",
-        "retail"
-      ],
-      "contexts": [
-        "logistics",
-        "inventory",
-        "warehousing"
-      ]
-    },
-    {
       "term": "CXR",
       "aliases": [
         "CXR",
@@ -946,16 +4824,13 @@ export const glossaryData = {
         "x-ray",
         "chest",
         "healthcare",
-        "imaging",
-        "us"
+        "imaging"
       ],
       "contexts": [
         "radiology",
         "nhs",
         "imaging",
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
+        "medicine"
       ]
     },
     {
@@ -975,15 +4850,12 @@ export const glossaryData = {
         "healthcare",
         "nhs",
         "cardiology",
-        "tests",
-        "us"
+        "tests"
       ],
       "contexts": [
         "medicine",
         "nhs",
-        "cardiology",
-        "us-hospital",
-        "clinical-notes"
+        "cardiology"
       ]
     },
     {
@@ -1008,6 +4880,34 @@ export const glossaryData = {
         "medicine",
         "nhs",
         "emergency-care"
+      ]
+    },
+    {
+      "term": "CHC",
+      "aliases": [
+        "CHC",
+        "nhs continuing healthcare",
+        "continuing healthcare",
+        "Continuing Healthcare"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "care for adults with serious, ongoing health needs",
+      "shortExplanation": "Care for adults with serious, ongoing health needs that is arranged and paid for in full by the NHS (not social services). What to check: You can ask a family member or advocate to sit in on the assessment. If turned down, you have the right to ask for a review.",
+      "replacementSuggestion": "care for adults with serious, ongoing health needs",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "nhs",
+        "medical",
+        "healthcare",
+        "care-funding"
+      ],
+      "contexts": [
+        "medical",
+        "medicine",
+        "nhs",
+        "community-care"
       ]
     },
     {
@@ -1076,8 +4976,7 @@ export const glossaryData = {
       "aliases": [
         "NAD",
         "Nothing Abnormal Detected",
-        "Nothing Abnormal Discovered",
-        "No Acute Distress"
+        "Nothing Abnormal Discovered"
       ],
       "category": "general",
       "domain": "general",
@@ -1089,18 +4988,12 @@ export const glossaryData = {
       "tags": [
         "radiology",
         "nhs",
-        "reporting",
-        "healthcare",
-        "us",
-        "reassuring"
+        "reporting"
       ],
       "contexts": [
         "radiology",
         "nhs",
-        "report",
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
+        "report"
       ]
     },
     {
@@ -1153,136 +5046,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "DNR",
-      "aliases": [
-        "DNR",
-        "Do Not Resuscitate"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "no CPR if the heart stops",
-      "shortExplanation": "A medical order indicating that resuscitation should not be attempted if the heart or breathing stops.",
-      "replacementSuggestion": "do not resuscitate order",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "legal",
-        "healthcare",
-        "resuscitation",
-        "nhs"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "clinical-notes",
-        "medicine",
-        "us-hospital"
-      ]
-    },
-    {
-      "term": "SOB",
-      "aliases": [
-        "SOB",
-        "Shortness of Breath"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "trouble breathing",
-      "shortExplanation": "A shorthand note meaning shortness of breath.",
-      "replacementSuggestion": "shortness of breath",
-      "ambiguous": true,
-      "priority": 10,
-      "tags": [
-        "healthcare",
-        "us",
-        "respiratory",
-        "symptoms"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "QCD",
-      "aliases": [
-        "QCD",
-        "Quantum Chromodynamics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the theory of the strong nuclear force",
-      "shortExplanation": "The quantum field theory describing the strong force that binds quarks together through gluons.",
-      "replacementSuggestion": "strong force theory",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "QED",
-      "aliases": [
-        "QED",
-        "Quantum Electrodynamics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the quantum theory of electromagnetism",
-      "shortExplanation": "The quantum field theory describing how light and charged particles interact.",
-      "replacementSuggestion": "quantum electromagnetism theory",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "LHC",
-      "aliases": [
-        "LHC",
-        "Large Hadron Collider"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "CERN's giant particle collider",
-      "shortExplanation": "The world's largest and most powerful particle accelerator, located at CERN.",
-      "replacementSuggestion": "large particle collider at CERN",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "facility"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
       "term": "ACP",
       "aliases": [
         "ACP",
@@ -1300,9 +5063,7 @@ export const glossaryData = {
         "palliative-care",
         "nhs",
         "planning",
-        "oncology",
-        "hospice",
-        "us"
+        "oncology"
       ],
       "contexts": [
         "palliative-care",
@@ -1339,24 +5100,46 @@ export const glossaryData = {
       "aliases": [
         "CCJ",
         "county court judgment",
+        "county court judgement",
         "County Court Judgment"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "a county court order saying someone owes money",
-      "shortExplanation": "A County Court judgment, often in a debt case, saying money is legally owed.",
-      "replacementSuggestion": "county court debt judgment",
+      "category": "debt",
+      "domain": "debt",
+      "tinyExplanation": "a court order in England, Wales, or Northern Ireland confirming",
+      "shortExplanation": "A court order in England, Wales, or Northern Ireland confirming that you legally owe a debt and setting out how you must pay it back. What to check: If you pay the full amount within a month it can be removed from your credit file (check current rule). If you cannot afford it, ask the court to set affordable payments. StepChange can help.",
+      "replacementSuggestion": "a court order in England, Wales, or Northern Ireland confirming",
       "ambiguous": false,
       "priority": 10,
       "tags": [
+        "debt",
         "legal",
-        "courts",
-        "debt"
+        "courts"
       ],
       "contexts": [
+        "debt",
         "legal",
-        "courts",
-        "debt"
+        "courts"
+      ]
+    },
+    {
+      "term": "NHS",
+      "aliases": [
+        "NHS",
+        "National Health Service"
+      ],
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "the National Health Service",
+      "shortExplanation": "The NHS is the National Health Service, the publicly funded health service.",
+      "replacementSuggestion": "the National Health Service",
+      "ambiguous": false,
+      "priority": 10,
+      "tags": [
+        "medical",
+        "nhs"
+      ],
+      "contexts": [
+        "medical"
       ]
     },
     {
@@ -1368,21 +5151,17 @@ export const glossaryData = {
       "category": "general",
       "domain": "general",
       "tinyExplanation": "pressure of blood in the arteries",
-      "shortExplanation": "A measurement of how strongly blood pushes against the walls of the arteries.",
+      "shortExplanation": "A measurement of how strongly blood is pushing against the walls of the arteries.",
       "replacementSuggestion": "blood pressure",
       "ambiguous": true,
       "priority": 10,
       "tags": [
         "healthcare",
-        "us",
-        "vitals",
         "nhs",
         "observations"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes",
         "nhs",
         "ward"
       ]
@@ -1391,21 +5170,24 @@ export const glossaryData = {
       "term": "GP",
       "aliases": [
         "GP",
+        "general practitioner",
         "General Practitioner"
       ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "family doctor",
-      "shortExplanation": "A doctor working in primary care who deals with general health concerns and referrals.",
-      "replacementSuggestion": "family doctor",
-      "ambiguous": true,
+      "category": "medical",
+      "domain": "medical",
+      "tinyExplanation": "your local doctor",
+      "shortExplanation": "A GP is your local doctor (general practitioner).",
+      "replacementSuggestion": "your local doctor",
+      "ambiguous": false,
       "priority": 10,
       "tags": [
-        "healthcare",
+        "medical",
         "nhs",
+        "healthcare",
         "primary-care"
       ],
       "contexts": [
+        "medical",
         "medicine",
         "nhs",
         "gp"
@@ -1437,171 +5219,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "Pt",
-      "aliases": [
-        "Pt",
-        "patient",
-        "PT",
-        "Physical Therapy",
-        "Prothrombin Time",
-        "Political Theory",
-        "Political Science shorthand"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "patient",
-      "shortExplanation": "A very common shorthand for patient in US clinical notes.",
-      "replacementSuggestion": "patient",
-      "ambiguous": true,
-      "priority": 10,
-      "tags": [
-        "healthcare",
-        "us",
-        "clinical-notes",
-        "therapy",
-        "labs",
-        "political-science",
-        "academia",
-        "subfields",
-        "theory"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes",
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "IV",
-      "aliases": [
-        "IV",
-        "Intravenous"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "into a vein",
-      "shortExplanation": "Given into a vein, often referring to fluids, medicines, or a line placed in a vein.",
-      "replacementSuggestion": "into a vein",
-      "ambiguous": true,
-      "priority": 10,
-      "tags": [
-        "healthcare",
-        "us",
-        "treatment"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "SM",
-      "aliases": [
-        "SM",
-        "Standard Model"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the main theory of known particles and forces except gravity",
-      "shortExplanation": "The current best theory describing known elementary particles and three of the four fundamental forces, excluding gravity.",
-      "replacementSuggestion": "current main particle physics theory",
-      "ambiguous": true,
-      "priority": 10,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "IR",
-      "aliases": [
-        "IR",
-        "International Relations"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "subfield studying global politics and relations between states",
-      "shortExplanation": "A core political science subfield focused on global politics, war, diplomacy, institutions, and international cooperation or conflict.",
-      "replacementSuggestion": "international relations",
-      "ambiguous": true,
-      "priority": 10,
-      "tags": [
-        "political-science",
-        "academia",
-        "subfields",
-        "international-relations"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "UN",
-      "aliases": [
-        "UN",
-        "United Nations"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major international organization of member states",
-      "shortExplanation": "A major international organization central to diplomacy, security, development, and global governance.",
-      "replacementSuggestion": "United Nations",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "institutions"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "EU",
-      "aliases": [
-        "EU",
-        "European Union"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the European Union",
-      "shortExplanation": "The political and economic union of European states that sits at the centre of much European political science research.",
-      "replacementSuggestion": "European Union",
-      "ambiguous": false,
-      "priority": 10,
-      "tags": [
-        "political-science",
-        "academia",
-        "european-studies",
-        "eu-studies",
-        "comparative-politics",
-        "international-relations"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics",
-        "research"
-      ]
-    },
-    {
       "term": "no evidence of acute intracranial haemorrhage or infarct",
       "aliases": [
         "no evidence of acute intracranial haemorrhage or infarct"
@@ -1624,32 +5241,6 @@ export const glossaryData = {
         "nhs",
         "report",
         "neuroimaging"
-      ]
-    },
-    {
-      "term": "mandatory reconsideration",
-      "aliases": [
-        "mandatory reconsideration",
-        "MR",
-        "request a reconsideration"
-      ],
-      "category": "benefits",
-      "domain": "benefits",
-      "tinyExplanation": "ask DWP to look again at a benefit decision",
-      "shortExplanation": "A mandatory reconsideration is a request for DWP to review a benefits decision before an appeal.",
-      "replacementSuggestion": "ask DWP to look at the decision again",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "benefits",
-        "dwp",
-        "appeal"
-      ],
-      "contexts": [
-        "benefits",
-        "universal credit",
-        "pip",
-        "dwp"
       ]
     },
     {
@@ -1757,31 +5348,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "Europeanization",
-      "aliases": [
-        "Europeanization",
-        "Europeanisation"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "domestic adaptation to EU rules, norms, or pressures",
-      "shortExplanation": "A concept describing how EU rules, norms, institutions, or pressures reshape domestic politics and policy.",
-      "replacementSuggestion": "domestic adaptation to the EU",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-studies",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
       "term": "no acute risk",
       "aliases": [
         "no acute risk",
@@ -1810,8 +5376,7 @@ export const glossaryData = {
     {
       "term": "goals of care",
       "aliases": [
-        "goals of care",
-        "GOC"
+        "goals of care"
       ],
       "category": "general",
       "domain": "general",
@@ -1824,86 +5389,10 @@ export const glossaryData = {
         "oncology",
         "palliative-care",
         "nhs",
-        "care-planning",
-        "hospice",
-        "us"
+        "care-planning"
       ],
       "contexts": [
         "oncology",
-        "palliative-care",
-        "clinical-notes",
-        "hospice"
-      ]
-    },
-    {
-      "term": "notice period",
-      "aliases": [
-        "notice period",
-        "period of notice"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the warning time required before something ends",
-      "shortExplanation": "The minimum time that must be given before ending a contract, tenancy, or job.",
-      "replacementSuggestion": "required warning time",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "legal",
-        "employment",
-        "housing"
-      ],
-      "contexts": [
-        "legal",
-        "employment",
-        "housing"
-      ]
-    },
-    {
-      "term": "rent arrears",
-      "aliases": [
-        "rent arrears",
-        "arrears",
-        "rent debt"
-      ],
-      "category": "housing",
-      "domain": "housing",
-      "tinyExplanation": "rent that is overdue",
-      "shortExplanation": "Rent arrears means rent that has not been paid by the date it was due.",
-      "replacementSuggestion": "overdue rent payments",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "housing",
-        "rent",
-        "debt"
-      ],
-      "contexts": [
-        "housing",
-        "tenancy",
-        "rent"
-      ]
-    },
-    {
-      "term": "comfort care",
-      "aliases": [
-        "comfort care"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "care focused on symptom relief rather than cure",
-      "shortExplanation": "Care aimed at easing symptoms and improving comfort rather than pursuing disease-directed treatment.",
-      "replacementSuggestion": "comfort-focused care",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "care-goals"
-      ],
-      "contexts": [
-        "hospice",
         "palliative-care",
         "clinical-notes"
       ]
@@ -1954,32 +5443,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "metabolite",
-      "aliases": [
-        "metabolite",
-        "metabolites"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "breakdown product formed in the body",
-      "shortExplanation": "A chemical product formed when the body processes a drug or other substance.",
-      "replacementSuggestion": "breakdown product",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "chemistry",
-        "academia",
-        "toxicology",
-        "pharmacology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
       "term": "injunction",
       "aliases": [
         "injunction"
@@ -1998,109 +5461,6 @@ export const glossaryData = {
       "contexts": [
         "legal",
         "courts"
-      ]
-    },
-    {
-      "term": "INCOTERMS",
-      "aliases": [
-        "INCOTERMS",
-        "International Commercial Terms",
-        "Incoterms"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "trade rules defining who handles costs and risks",
-      "shortExplanation": "Standard international trade rules defining buyer and seller responsibilities for shipping, costs, risk, and customs.",
-      "replacementSuggestion": "international trade responsibility rules",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "logistics",
-        "trade",
-        "contracts"
-      ],
-      "contexts": [
-        "logistics",
-        "international-trade"
-      ]
-    },
-    {
-      "term": "last mile",
-      "aliases": [
-        "last mile",
-        "last-mile",
-        "last mile delivery"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "final delivery step to the customer",
-      "shortExplanation": "The final stage of delivery from a local hub or depot to the end customer.",
-      "replacementSuggestion": "final delivery leg",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "logistics",
-        "delivery",
-        "ecommerce"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation",
-        "retail"
-      ]
-    },
-    {
-      "term": "Section 2",
-      "aliases": [
-        "Section 2",
-        "S.2",
-        "s.2 MHA"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "detention for assessment under the Mental Health Act",
-      "shortExplanation": "A section of the Mental Health Act allowing detention in hospital for assessment, usually for up to 28 days.",
-      "replacementSuggestion": "Mental Health Act assessment detention",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "mental-health",
-        "nhs",
-        "legal",
-        "detention"
-      ],
-      "contexts": [
-        "mental-health",
-        "nhs",
-        "psychiatry",
-        "legal"
-      ]
-    },
-    {
-      "term": "Section 3",
-      "aliases": [
-        "Section 3",
-        "S.3",
-        "s.3 MHA"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "detention for treatment under the Mental Health Act",
-      "shortExplanation": "A section of the Mental Health Act allowing detention in hospital for treatment when certain legal criteria are met.",
-      "replacementSuggestion": "Mental Health Act treatment detention",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "mental-health",
-        "nhs",
-        "legal",
-        "detention"
-      ],
-      "contexts": [
-        "mental-health",
-        "nhs",
-        "psychiatry",
-        "legal"
       ]
     },
     {
@@ -2176,54 +5536,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "Brussels",
-      "aliases": [
-        "Brussels"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "shorthand for EU institutions and policymaking",
-      "shortExplanation": "A metonym used to refer collectively to EU institutions, officials, and policymaking processes.",
-      "replacementSuggestion": "EU institutions",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-studies",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "anarchy",
-      "aliases": [
-        "anarchy"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "absence of a central authority in the international system",
-      "shortExplanation": "In international relations theory, anarchy means there is no overarching global authority above states, not necessarily chaos.",
-      "replacementSuggestion": "no central world authority",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
       "term": "damages",
       "aliases": [
         "damages"
@@ -2244,108 +5556,6 @@ export const glossaryData = {
         "legal",
         "claims",
         "courts"
-      ]
-    },
-    {
-      "term": "PO Box",
-      "aliases": [
-        "PO Box",
-        "Post Office Box",
-        "P.O. Box"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "locked box at a post office for receiving mail",
-      "shortExplanation": "A secure locked box at a post office where mail can be delivered for collection.",
-      "replacementSuggestion": "post office mailbox",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "postal",
-        "us",
-        "delivery"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "opioid",
-      "aliases": [
-        "opioid",
-        "opioids"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "broad class of drugs acting on opioid receptors",
-      "shortExplanation": "A broad class including natural, semi-synthetic, and synthetic substances that act on opioid receptors.",
-      "replacementSuggestion": "opioid-class substance",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "chemistry",
-        "academia",
-        "pharmacology",
-        "classification"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "pharmacology"
-      ]
-    },
-    {
-      "term": "regime",
-      "aliases": [
-        "regime",
-        "regime type",
-        "political regime"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "type or structure of political system",
-      "shortExplanation": "In political science, a regime usually means the type or structure of a political system rather than just a government.",
-      "replacementSuggestion": "political system type",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "comparative-politics",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "FOLFOX",
-      "aliases": [
-        "FOLFOX",
-        "Folinic acid Fluorouracil Oxaliplatin"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "common colorectal cancer chemotherapy regimen",
-      "shortExplanation": "A combination chemotherapy regimen often used in colorectal cancer.",
-      "replacementSuggestion": "FOLFOX chemotherapy regimen",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "oncology",
-        "us",
-        "chemotherapy",
-        "regimens",
-        "gastrointestinal-cancer"
-      ],
-      "contexts": [
-        "oncology",
-        "treatment",
-        "clinical-notes"
       ]
     },
     {
@@ -2423,57 +5633,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "ATLAS",
-      "aliases": [
-        "ATLAS",
-        "A Toroidal LHC Apparatus"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major particle detector at the LHC",
-      "shortExplanation": "One of the largest particle detectors at the Large Hadron Collider, used to study collisions and search for new physics.",
-      "replacementSuggestion": "major LHC detector",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "facility"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "Higgs",
-      "aliases": [
-        "Higgs",
-        "Higgs boson",
-        "Higgs field",
-        "Higgs mechanism"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the particle, field, or mechanism linked to mass generation",
-      "shortExplanation": "A shorthand term that may refer to the Higgs boson, the Higgs field, or the Higgs mechanism that helps explain particle masses.",
-      "replacementSuggestion": "Higgs particle or field",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
       "term": "NSCLC",
       "aliases": [
         "NSCLC",
@@ -2489,36 +5648,11 @@ export const glossaryData = {
       "tags": [
         "oncology",
         "nhs",
-        "lung-cancer",
-        "us"
+        "lung-cancer"
       ],
       "contexts": [
         "oncology",
         "clinical-notes"
-      ]
-    },
-    {
-      "term": "chemo",
-      "aliases": [
-        "chemo",
-        "Chemotherapy"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "drug treatment for cancer",
-      "shortExplanation": "A common shorthand term for anti-cancer drug treatment.",
-      "replacementSuggestion": "chemotherapy",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "oncology",
-        "us",
-        "treatment"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "treatment"
       ]
     },
     {
@@ -2553,20 +5687,17 @@ export const glossaryData = {
       "category": "general",
       "domain": "general",
       "tinyExplanation": "long-term lung disease causing breathing problems",
-      "shortExplanation": "A long-term lung condition that makes breathing harder, including chronic bronchitis and emphysema.",
+      "shortExplanation": "A long-term lung condition that makes it harder to breathe, commonly including chronic bronchitis and emphysema.",
       "replacementSuggestion": "chronic lung disease",
       "ambiguous": false,
       "priority": 9,
       "tags": [
         "healthcare",
-        "us",
-        "respiratory",
-        "nhs"
+        "nhs",
+        "respiratory"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes",
         "nhs",
         "respiratory"
       ]
@@ -2645,220 +5776,14 @@ export const glossaryData = {
       "priority": 9,
       "tags": [
         "healthcare",
-        "us",
-        "respiratory",
-        "vitals",
         "nhs",
-        "observations"
+        "observations",
+        "respiratory"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes",
         "nhs",
         "ward"
-      ]
-    },
-    {
-      "term": "SUSY",
-      "aliases": [
-        "SUSY",
-        "Supersymmetry"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hypothetical symmetry linking matter particles and force particles",
-      "shortExplanation": "A proposed extension of particle physics in which each particle has a partner with different spin properties.",
-      "replacementSuggestion": "supersymmetry theory",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "LIGO",
-      "aliases": [
-        "LIGO",
-        "Laser Interferometer Gravitational-Wave Observatory"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "observatory detecting gravitational waves",
-      "shortExplanation": "A large observatory designed to detect gravitational waves using laser interferometry.",
-      "replacementSuggestion": "gravitational-wave observatory",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "physics",
-        "academia",
-        "astrophysics",
-        "facility"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "NATO",
-      "aliases": [
-        "NATO",
-        "North Atlantic Treaty Organization",
-        "North Atlantic Treaty Organisation"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "military alliance of member states",
-      "shortExplanation": "A military alliance often studied in security studies, alliance politics, and international relations.",
-      "replacementSuggestion": "NATO alliance",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "security-studies",
-        "international-relations"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "CJEU",
-      "aliases": [
-        "CJEU",
-        "Court of Justice of the European Union"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the main court of the European Union",
-      "shortExplanation": "The main judicial body of the European Union, central to studies of EU law and integration.",
-      "replacementSuggestion": "Court of Justice of the European Union",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-institutions",
-        "law"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "CFSP",
-      "aliases": [
-        "CFSP",
-        "Common Foreign and Security Policy"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the EU's foreign and security policy framework",
-      "shortExplanation": "The European Union framework for coordinating foreign policy and security matters among member states.",
-      "replacementSuggestion": "EU foreign and security policy",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-policy",
-        "foreign-policy"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics",
-        "international-relations"
-      ]
-    },
-    {
-      "term": "ECOG",
-      "aliases": [
-        "ECOG",
-        "Eastern Cooperative Oncology Group"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "performance status scale for how well a patient is functioning",
-      "shortExplanation": "A commonly used scale describing how well a patient is functioning in daily life, often from 0 to 4.",
-      "replacementSuggestion": "oncology performance status scale",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "oncology",
-        "us",
-        "assessment"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "treatment"
-      ]
-    },
-    {
-      "term": "BRCA",
-      "aliases": [
-        "BRCA",
-        "BRCA1",
-        "BRCA2",
-        "Breast Cancer gene"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "genes linked to inherited cancer risk",
-      "shortExplanation": "Genes where certain inherited changes are linked to increased risk of breast, ovarian, and some other cancers.",
-      "replacementSuggestion": "BRCA cancer-risk gene",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "oncology",
-        "us",
-        "genetics"
-      ],
-      "contexts": [
-        "oncology",
-        "genetics",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "mets",
-      "aliases": [
-        "mets",
-        "metastases",
-        "metastatic disease"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "cancer spread to other parts of the body",
-      "shortExplanation": "A common shorthand meaning metastatic cancer or sites where the cancer has spread.",
-      "replacementSuggestion": "metastases",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "oncology",
-        "us",
-        "staging"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "tumor-board"
       ]
     },
     {
@@ -2998,148 +5923,6 @@ export const glossaryData = {
       "contexts": [
         "software-development",
         "networking"
-      ]
-    },
-    {
-      "term": "LTL",
-      "aliases": [
-        "LTL",
-        "Less-Than-Truckload"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "shipment sharing truck space with others",
-      "shortExplanation": "A shipment that does not fill a full truck, so it is combined with other shipments.",
-      "replacementSuggestion": "shared truck shipment",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "logistics",
-        "trucking",
-        "shipping"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation"
-      ]
-    },
-    {
-      "term": "FTL",
-      "aliases": [
-        "FTL",
-        "Full Truckload"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "shipment using a whole truck",
-      "shortExplanation": "A shipment large enough to occupy an entire truck or trailer.",
-      "replacementSuggestion": "full truck shipment",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "logistics",
-        "trucking",
-        "shipping"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation"
-      ]
-    },
-    {
-      "term": "POD",
-      "aliases": [
-        "POD",
-        "Proof of Delivery"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "confirmation that the goods were received",
-      "shortExplanation": "A document or digital record confirming that a shipment was delivered, often with a signature.",
-      "replacementSuggestion": "delivery confirmation",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "logistics",
-        "delivery",
-        "documents"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation"
-      ]
-    },
-    {
-      "term": "WMS",
-      "aliases": [
-        "WMS",
-        "Warehouse Management System"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "software for running warehouse operations",
-      "shortExplanation": "Software used to control inventory, storage, picking, packing, and shipping inside a warehouse.",
-      "replacementSuggestion": "warehouse software",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "logistics",
-        "warehousing",
-        "software"
-      ],
-      "contexts": [
-        "logistics",
-        "warehousing",
-        "technology"
-      ]
-    },
-    {
-      "term": "TMS",
-      "aliases": [
-        "TMS",
-        "Transportation Management System"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "software for planning and tracking shipments",
-      "shortExplanation": "Software used to plan, execute, and optimise transportation and freight movements.",
-      "replacementSuggestion": "transport planning software",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "logistics",
-        "transportation",
-        "software"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation",
-        "technology"
-      ]
-    },
-    {
-      "term": "EDI",
-      "aliases": [
-        "EDI",
-        "Electronic Data Interchange"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "standard way businesses exchange documents electronically",
-      "shortExplanation": "A standard method for exchanging business documents such as orders, invoices, and shipping notices between systems.",
-      "replacementSuggestion": "business document data exchange",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "logistics",
-        "software",
-        "documents",
-        "integration"
-      ],
-      "contexts": [
-        "logistics",
-        "supply-chain",
-        "technology"
       ]
     },
     {
@@ -3347,565 +6130,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "CBC",
-      "aliases": [
-        "CBC",
-        "Complete Blood Count"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "routine blood test checking blood cells",
-      "shortExplanation": "A common blood test measuring red cells, white cells, haemoglobin, and platelets.",
-      "replacementSuggestion": "full blood count test",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "healthcare",
-        "us",
-        "labs"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "EKG",
-      "aliases": [
-        "EKG",
-        "Electrocardiogram"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "heart tracing test",
-      "shortExplanation": "The more common US abbreviation for an electrocardiogram, a test that records the heart's electrical activity.",
-      "replacementSuggestion": "heart tracing",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "healthcare",
-        "us",
-        "cardiology",
-        "tests"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "ICU",
-      "aliases": [
-        "ICU",
-        "Intensive Care Unit"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hospital unit for the sickest patients",
-      "shortExplanation": "A hospital unit providing very close monitoring and treatment for critically ill patients.",
-      "replacementSuggestion": "intensive care unit",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "healthcare",
-        "us",
-        "critical-care"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "NPO",
-      "aliases": [
-        "NPO",
-        "Nil Per Os"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "nothing by mouth",
-      "shortExplanation": "An instruction that the patient must not eat or drink anything by mouth.",
-      "replacementSuggestion": "nothing by mouth",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "healthcare",
-        "us",
-        "pre-op",
-        "ward"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "UTI",
-      "aliases": [
-        "UTI",
-        "Urinary Tract Infection"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "urine infection",
-      "shortExplanation": "An infection affecting part of the urinary tract.",
-      "replacementSuggestion": "urinary tract infection",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "healthcare",
-        "us",
-        "urology",
-        "infection"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "c/o",
-      "aliases": [
-        "c/o",
-        "complains of"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "reports or complains of",
-      "shortExplanation": "A note shorthand meaning the patient reports a symptom or problem.",
-      "replacementSuggestion": "reports",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "healthcare",
-        "us",
-        "clinical-notes"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "HTN",
-      "aliases": [
-        "HTN",
-        "Hypertension"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "high blood pressure",
-      "shortExplanation": "A medical shorthand for hypertension.",
-      "replacementSuggestion": "high blood pressure",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "healthcare",
-        "us",
-        "cardiology"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "HEP",
-      "aliases": [
-        "HEP",
-        "High-Energy Physics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "physics of fundamental particles at very high energies",
-      "shortExplanation": "The branch of physics studying fundamental particles and forces, often using particle accelerators.",
-      "replacementSuggestion": "high-energy particle physics",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "CMB",
-      "aliases": [
-        "CMB",
-        "Cosmic Microwave Background"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "ancient radiation left over from the early universe",
-      "shortExplanation": "The faint microwave radiation filling the universe, considered a relic from the Big Bang.",
-      "replacementSuggestion": "ancient Big Bang radiation",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "physics",
-        "academia",
-        "cosmology",
-        "astrophysics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "CMS",
-      "aliases": [
-        "CMS",
-        "Compact Muon Solenoid"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major particle detector at the LHC",
-      "shortExplanation": "A major particle detector at the Large Hadron Collider designed to study a wide range of particle interactions.",
-      "replacementSuggestion": "major LHC detector",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "facility"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "QFT",
-      "aliases": [
-        "QFT",
-        "Quantum Field Theory"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "main framework for describing particles as fields",
-      "shortExplanation": "The theoretical framework combining quantum mechanics and fields to describe particles and their interactions.",
-      "replacementSuggestion": "quantum field framework",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "physics",
-        "academia",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "DEA",
-      "aliases": [
-        "DEA",
-        "Drug Enforcement Administration"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "US drug enforcement agency",
-      "shortExplanation": "The US federal agency involved in controlled-substance enforcement and scheduling.",
-      "replacementSuggestion": "US drug enforcement agency",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "chemistry",
-        "academia",
-        "regulation",
-        "law"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "regulation"
-      ]
-    },
-    {
-      "term": "IMF",
-      "aliases": [
-        "IMF",
-        "International Monetary Fund"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major global financial institution",
-      "shortExplanation": "An international financial institution central to studies of global governance, development, and international political economy.",
-      "replacementSuggestion": "International Monetary Fund",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-political-economy",
-        "institutions"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "WTO",
-      "aliases": [
-        "WTO",
-        "World Trade Organization",
-        "World Trade Organisation"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major global trade institution",
-      "shortExplanation": "The international institution governing many aspects of global trade rules and disputes.",
-      "replacementSuggestion": "World Trade Organization",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-political-economy",
-        "institutions"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "NGO",
-      "aliases": [
-        "NGO",
-        "Non-Governmental Organization",
-        "Non-Governmental Organisation"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "organization outside government, often in advocacy or service work",
-      "shortExplanation": "A non-state organization often active in advocacy, aid, development, or civil society.",
-      "replacementSuggestion": "non-governmental organization",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "civil-society",
-        "international-relations"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "IPE",
-      "aliases": [
-        "IPE",
-        "International Political Economy"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "subfield linking politics and economics globally",
-      "shortExplanation": "A subfield studying how politics and economics interact at the international level.",
-      "replacementSuggestion": "international political economy",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "subfields",
-        "international-political-economy"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "EMU",
-      "aliases": [
-        "EMU",
-        "Economic and Monetary Union"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "EU integration around shared monetary rules and the euro",
-      "shortExplanation": "The framework of European integration around monetary coordination, including the euro and related institutions.",
-      "replacementSuggestion": "Economic and Monetary Union",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-integration",
-        "political-economy"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics",
-        "political-economy"
-      ]
-    },
-    {
-      "term": "CAP",
-      "aliases": [
-        "CAP",
-        "Common Agricultural Policy",
-        "Hospice CAP",
-        "annual per-patient reimbursement cap"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major long-standing EU agricultural policy",
-      "shortExplanation": "One of the central and most studied common policies of the European Union, focused on agriculture and rural support.",
-      "replacementSuggestion": "Common Agricultural Policy",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-policy",
-        "political-economy",
-        "hospice",
-        "us",
-        "billing"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics",
-        "hospice",
-        "administration",
-        "billing"
-      ]
-    },
-    {
-      "term": "QMV",
-      "aliases": [
-        "QMV",
-        "Qualified Majority Voting"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "EU Council voting rule based on weighted or qualified majority",
-      "shortExplanation": "A decision-making rule used in the EU Council where not all decisions require unanimity.",
-      "replacementSuggestion": "qualified majority voting",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-institutions",
-        "decision-making"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "MLG",
-      "aliases": [
-        "MLG",
-        "Multi-Level Governance",
-        "Multilevel Governance"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "idea that power is spread across several political levels",
-      "shortExplanation": "A framework describing governance as distributed across local, regional, national, and supranational levels.",
-      "replacementSuggestion": "multi-level governance",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-theory",
-        "governance"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "TNM",
-      "aliases": [
-        "TNM",
-        "Tumour-Node-Metastasis",
-        "Tumor-Node-Metastasis"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "standard cancer staging system",
-      "shortExplanation": "A staging system describing the size or extent of the main tumour, lymph node involvement, and distant spread.",
-      "replacementSuggestion": "tumour-node-metastasis staging",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "oncology",
-        "nhs",
-        "staging",
-        "us"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "mdt",
-        "tumor-board"
-      ]
-    },
-    {
-      "term": "DNI",
-      "aliases": [
-        "DNI",
-        "Do Not Intubate"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "do not place a breathing tube",
-      "shortExplanation": "A medical order indicating that intubation should not be performed.",
-      "replacementSuggestion": "do not intubate order",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "legal"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "clinical-notes"
-      ]
-    },
-    {
       "term": "CNS",
       "aliases": [
         "CNS",
@@ -3927,6 +6151,31 @@ export const glossaryData = {
         "oncology",
         "palliative-care",
         "clinical-notes"
+      ]
+    },
+    {
+      "term": "TNM",
+      "aliases": [
+        "TNM",
+        "Tumour-Node-Metastasis",
+        "Tumor-Node-Metastasis"
+      ],
+      "category": "general",
+      "domain": "general",
+      "tinyExplanation": "standard cancer staging system",
+      "shortExplanation": "A staging system describing the size or extent of the main tumour, lymph node involvement, and distant spread.",
+      "replacementSuggestion": "tumour-node-metastasis staging",
+      "ambiguous": false,
+      "priority": 9,
+      "tags": [
+        "oncology",
+        "nhs",
+        "staging"
+      ],
+      "contexts": [
+        "oncology",
+        "clinical-notes",
+        "mdt"
       ]
     },
     {
@@ -3977,29 +6226,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "DC",
-      "aliases": [
-        "DC",
-        "Distribution Center"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "warehouse for receiving and sending goods onward",
-      "shortExplanation": "A facility used to receive, store, sort, and redistribute products.",
-      "replacementSuggestion": "distribution warehouse",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "logistics",
-        "warehousing",
-        "distribution"
-      ],
-      "contexts": [
-        "logistics",
-        "warehousing"
-      ]
-    },
-    {
       "term": "HR",
       "aliases": [
         "HR",
@@ -4014,15 +6240,11 @@ export const glossaryData = {
       "priority": 9,
       "tags": [
         "healthcare",
-        "us",
-        "vitals",
         "nhs",
         "observations"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes",
         "nhs",
         "ward"
       ]
@@ -4042,15 +6264,12 @@ export const glossaryData = {
       "priority": 9,
       "tags": [
         "healthcare",
-        "us",
+        "nhs",
         "cardiology",
-        "emergency",
-        "nhs"
+        "emergency"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes",
         "nhs",
         "cardiology"
       ]
@@ -4070,138 +6289,13 @@ export const glossaryData = {
       "priority": 9,
       "tags": [
         "healthcare",
-        "us",
-        "hospital",
-        "nhs"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes",
         "nhs",
-        "emergency-care"
-      ]
-    },
-    {
-      "term": "ER",
-      "aliases": [
-        "ER",
-        "Emergency Room"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hospital emergency department",
-      "shortExplanation": "A common US term for the emergency department.",
-      "replacementSuggestion": "emergency department",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "healthcare",
-        "us",
         "hospital"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "GR",
-      "aliases": [
-        "GR",
-        "General Relativity"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "Einstein's theory of gravity",
-      "shortExplanation": "Einstein's theory describing gravity as the curvature of spacetime caused by mass and energy.",
-      "replacementSuggestion": "Einstein's gravity theory",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "physics",
-        "academia",
-        "relativity",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "eV",
-      "aliases": [
-        "eV",
-        "electronvolt",
-        "electron volt"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "small unit of energy used in physics",
-      "shortExplanation": "A unit of energy commonly used in atomic, particle, and condensed matter physics.",
-      "replacementSuggestion": "electronvolt energy unit",
-      "ambiguous": false,
-      "priority": 9,
-      "tags": [
-        "physics",
-        "academia",
-        "units"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "US",
-      "aliases": [
-        "US",
-        "United States"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the United States",
-      "shortExplanation": "A standard shorthand for the United States in political science writing.",
-      "replacementSuggestion": "United States",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "country-terms"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "EP",
-      "aliases": [
-        "EP",
-        "European Parliament"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the European Parliament",
-      "shortExplanation": "The directly elected parliamentary institution of the European Union.",
-      "replacementSuggestion": "European Parliament",
-      "ambiguous": true,
-      "priority": 9,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-institutions"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
+        "nhs",
+        "emergency-care"
       ]
     },
     {
@@ -4227,57 +6321,6 @@ export const glossaryData = {
         "nhs",
         "report",
         "neuroimaging"
-      ]
-    },
-    {
-      "term": "released under investigation",
-      "aliases": [
-        "released under investigation",
-        "RUI",
-        "under investigation"
-      ],
-      "category": "police",
-      "domain": "police",
-      "tinyExplanation": "allowed to leave while police continue enquiries",
-      "shortExplanation": "Released under investigation usually means someone has left custody while police continue enquiries and no final decision has been made.",
-      "replacementSuggestion": "allowed to leave while police continue enquiries",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "police",
-        "custody",
-        "investigation"
-      ],
-      "contexts": [
-        "police",
-        "arrest",
-        "custody"
-      ]
-    },
-    {
-      "term": "differentiated integration",
-      "aliases": [
-        "differentiated integration",
-        "multi-speed Europe",
-        "variable geometry"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "EU members integrating at different speeds or depths",
-      "shortExplanation": "A term for arrangements where not all EU members participate equally or simultaneously in the same integration projects.",
-      "replacementSuggestion": "uneven integration among EU members",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-integration",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
       ]
     },
     {
@@ -4350,31 +6393,6 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "psychiatry"
-      ]
-    },
-    {
-      "term": "disciplinary hearing",
-      "aliases": [
-        "disciplinary hearing",
-        "disciplinary meeting",
-        "disciplinary process"
-      ],
-      "category": "employment",
-      "domain": "employment",
-      "tinyExplanation": "formal work meeting about alleged conduct or performance issues",
-      "shortExplanation": "A disciplinary hearing is a formal workplace meeting about concerns such as conduct, attendance, or performance.",
-      "replacementSuggestion": "formal work meeting about concerns",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "employment",
-        "workplace",
-        "disciplinary"
-      ],
-      "contexts": [
-        "employment",
-        "employer",
-        "workplace"
       ]
     },
     {
@@ -4457,56 +6475,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "acquis communautaire",
-      "aliases": [
-        "acquis communautaire",
-        "acquis"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the body of EU law and obligations",
-      "shortExplanation": "The accumulated body of EU law, rules, and obligations that candidate countries are expected to adopt.",
-      "replacementSuggestion": "body of EU law",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-law",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "claimant commitment",
-      "aliases": [
-        "claimant commitment",
-        "UC commitment",
-        "work search requirements"
-      ],
-      "category": "benefits",
-      "domain": "benefits",
-      "tinyExplanation": "benefit agreement about what you are expected to do",
-      "shortExplanation": "A claimant commitment sets out actions DWP expects you to take while claiming certain benefits.",
-      "replacementSuggestion": "benefit agreement about what you are expected to do",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "benefits",
-        "dwp",
-        "universal-credit"
-      ],
-      "contexts": [
-        "benefits",
-        "universal credit",
-        "work coach"
-      ]
-    },
-    {
       "term": "conditional caution",
       "aliases": [
         "conditional caution",
@@ -4528,28 +6496,6 @@ export const glossaryData = {
         "police",
         "crime",
         "court"
-      ]
-    },
-    {
-      "term": "pre-action protocol",
-      "aliases": [
-        "pre-action protocol",
-        "pre action protocol"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the steps parties are expected to take before starting court proceedings",
-      "shortExplanation": "Rules and expected steps that parties should follow before taking a dispute to court.",
-      "replacementSuggestion": "pre-court procedure rules",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "legal",
-        "courts"
-      ],
-      "contexts": [
-        "legal",
-        "courts"
       ]
     },
     {
@@ -4599,106 +6545,6 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "psychiatry"
-      ]
-    },
-    {
-      "term": "Section 21 notice",
-      "aliases": [
-        "Section 21 notice",
-        "section 21",
-        "s21 notice",
-        "no fault notice"
-      ],
-      "category": "housing",
-      "domain": "housing",
-      "tinyExplanation": "notice that a landlord may use to start ending a tenancy",
-      "shortExplanation": "A Section 21 notice is a landlord notice that may be used to start the process of ending some assured shorthold tenancies.",
-      "replacementSuggestion": "notice that may start the process of ending your tenancy",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "housing",
-        "tenancy",
-        "eviction"
-      ],
-      "contexts": [
-        "housing",
-        "landlord",
-        "rent",
-        "tenant"
-      ]
-    },
-    {
-      "term": "enforcement agent",
-      "aliases": [
-        "enforcement agent",
-        "bailiff",
-        "certificated enforcement agent"
-      ],
-      "category": "debt",
-      "domain": "debt",
-      "tinyExplanation": "person authorised to collect certain debts",
-      "shortExplanation": "An enforcement agent is someone authorised to collect some types of debt, often after formal notices or court steps.",
-      "replacementSuggestion": "authorised debt collector",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "debt",
-        "enforcement",
-        "council"
-      ],
-      "contexts": [
-        "debt",
-        "council tax",
-        "court"
-      ]
-    },
-    {
-      "term": "freight forwarder",
-      "aliases": [
-        "freight forwarder",
-        "forwarder"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "company arranging shipments on behalf of others",
-      "shortExplanation": "An intermediary that organises transport and shipping services for a customer, often across multiple carriers or modes.",
-      "replacementSuggestion": "shipment arranger",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "shipping",
-        "services"
-      ],
-      "contexts": [
-        "logistics",
-        "international-trade",
-        "transportation"
-      ]
-    },
-    {
-      "term": "intergovernmental",
-      "aliases": [
-        "intergovernmental"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "driven mainly by member states rather than supranational institutions",
-      "shortExplanation": "A term for processes or institutions dominated by governments bargaining with one another rather than by independent supranational authority.",
-      "replacementSuggestion": "state-dominated",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-theory",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
       ]
     },
     {
@@ -4770,81 +6616,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "fentanyl analogs",
-      "aliases": [
-        "fentanyl analogs",
-        "fentalogs",
-        "fentanyl analogues",
-        "analogs"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "chemically related fentanyl-type compounds",
-      "shortExplanation": "A group term for fentanyl-related compounds that share structural similarity but may differ in potency or legal status.",
-      "replacementSuggestion": "fentanyl-related compounds",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "classification"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "default judgment",
-      "aliases": [
-        "default judgment"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "a court decision because the other side did not reply in time",
-      "shortExplanation": "A court judgment given because one side did not respond to the claim properly or on time.",
-      "replacementSuggestion": "automatic court decision after no reply",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "legal",
-        "courts",
-        "debt"
-      ],
-      "contexts": [
-        "legal",
-        "courts",
-        "debt"
-      ]
-    },
-    {
-      "term": "liability order",
-      "aliases": [
-        "liability order",
-        "council tax liability order"
-      ],
-      "category": "council",
-      "domain": "council",
-      "tinyExplanation": "court confirmation that council tax is owed",
-      "shortExplanation": "A liability order is a court confirmation that money such as council tax is legally owed and can be collected.",
-      "replacementSuggestion": "court confirmation that the council says money is owed",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "council",
-        "council-tax",
-        "debt"
-      ],
-      "contexts": [
-        "council",
-        "local authority",
-        "council tax"
-      ]
-    },
-    {
       "term": "consumer rights",
       "aliases": [
         "consumer rights"
@@ -4863,31 +6634,6 @@ export const glossaryData = {
       "contexts": [
         "legal",
         "consumer"
-      ]
-    },
-    {
-      "term": "default notice",
-      "aliases": [
-        "default notice",
-        "notice of default"
-      ],
-      "category": "debt",
-      "domain": "debt",
-      "tinyExplanation": "formal warning that a credit agreement is behind",
-      "shortExplanation": "A default notice is a formal warning that payments are behind and the creditor may take further action if it is not resolved.",
-      "replacementSuggestion": "formal warning that payments are behind",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "debt",
-        "credit",
-        "arrears"
-      ],
-      "contexts": [
-        "debt",
-        "creditor",
-        "loan",
-        "credit card"
       ]
     },
     {
@@ -4932,31 +6678,6 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "psychiatry"
-      ]
-    },
-    {
-      "term": "politicisation",
-      "aliases": [
-        "politicisation",
-        "politicization"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "growing public contestation and debate over an issue",
-      "shortExplanation": "A process where an issue becomes more publicly contested, debated, and politically salient.",
-      "replacementSuggestion": "growing political contestation",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-studies",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
       ]
     },
     {
@@ -5007,31 +6728,6 @@ export const glossaryData = {
         "palliative-care",
         "hospice",
         "clinical-notes"
-      ]
-    },
-    {
-      "term": "cross-docking",
-      "aliases": [
-        "cross-docking",
-        "cross docking",
-        "crossdock"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "moving goods straight from inbound to outbound transport",
-      "shortExplanation": "A process where goods are transferred directly from incoming transport to outgoing transport with little or no storage in between.",
-      "replacementSuggestion": "direct transfer handling",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "warehousing",
-        "transportation"
-      ],
-      "contexts": [
-        "logistics",
-        "warehousing",
-        "distribution"
       ]
     },
     {
@@ -5137,30 +6833,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "supranational",
-      "aliases": [
-        "supranational"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "above the nation-state level",
-      "shortExplanation": "A term used for authority or institutions operating above the national level, such as parts of the EU system.",
-      "replacementSuggestion": "above-national level",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-theory",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
       "term": "two-week wait",
       "aliases": [
         "two-week wait",
@@ -5231,56 +6903,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "confirmation",
-      "aliases": [
-        "confirmation",
-        "confirmatory testing",
-        "confirmation test"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "follow-up analytical test identifying the exact compound",
-      "shortExplanation": "A more specific analytical test used after screening to identify a compound with higher confidence.",
-      "replacementSuggestion": "confirmatory analysis",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "toxicology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "active dying",
-      "aliases": [
-        "active dying"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "final phase just before death",
-      "shortExplanation": "A phrase used for the final stage of life, often hours to days before death.",
-      "replacementSuggestion": "final dying phase",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "clinical-notes"
-      ]
-    },
-    {
       "term": "paracetamol",
       "aliases": [
         "paracetamol",
@@ -5329,55 +6951,6 @@ export const glossaryData = {
         "nhs",
         "psychiatry",
         "psychology"
-      ]
-    },
-    {
-      "term": "Monte Carlo",
-      "aliases": [
-        "Monte Carlo",
-        "MC"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "computer simulation using repeated random sampling",
-      "shortExplanation": "A simulation method that uses repeated random sampling to model complex systems or detector responses.",
-      "replacementSuggestion": "random-sampling simulation",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "simulation",
-        "data-analysis"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "game theory",
-      "aliases": [
-        "game theory"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "formal study of strategic decision-making",
-      "shortExplanation": "A formal analytical approach for studying how actors make decisions when outcomes depend on others' choices.",
-      "replacementSuggestion": "strategic interaction modeling",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "methods",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
       ]
     },
     {
@@ -5453,77 +7026,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "consultant",
-      "aliases": [
-        "consultant"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "senior specialist doctor",
-      "shortExplanation": "In the NHS, a fully trained senior specialist doctor responsible for a patient's care within their specialty.",
-      "replacementSuggestion": "senior specialist doctor",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "nhs",
-        "staff-roles"
-      ],
-      "contexts": [
-        "medicine",
-        "nhs",
-        "hospital"
-      ]
-    },
-    {
-      "term": "soft power",
-      "aliases": [
-        "soft power"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "influence through attraction, values, and legitimacy",
-      "shortExplanation": "A concept describing the ability to shape others' preferences through attraction, persuasion, culture, or values rather than coercion.",
-      "replacementSuggestion": "influence through attraction",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "hard power",
-      "aliases": [
-        "hard power"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "influence through military or economic coercion",
-      "shortExplanation": "A concept describing the use of coercive tools such as military force or economic pressure to influence others.",
-      "replacementSuggestion": "coercive power",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
       "term": "settlement",
       "aliases": [
         "settlement",
@@ -5571,31 +7073,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "backorder",
-      "aliases": [
-        "backorder",
-        "back order",
-        "backordered"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "accepted order waiting for stock to become available",
-      "shortExplanation": "An order that has been taken but cannot yet be fulfilled because the item is out of stock.",
-      "replacementSuggestion": "delayed out-of-stock order",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "inventory",
-        "orders"
-      ],
-      "contexts": [
-        "logistics",
-        "inventory",
-        "retail"
-      ]
-    },
-    {
       "term": "sectioned",
       "aliases": [
         "sectioned",
@@ -5620,57 +7097,6 @@ export const glossaryData = {
         "nhs",
         "psychiatry",
         "legal"
-      ]
-    },
-    {
-      "term": "precursor",
-      "aliases": [
-        "precursor",
-        "precursor chemical",
-        "precursors"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "chemical starting material used before another compound is formed",
-      "shortExplanation": "A chemical used earlier in a sequence or pathway before another target compound is produced or identified.",
-      "replacementSuggestion": "starting material",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "general-chemistry"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "analytical-chemistry"
-      ]
-    },
-    {
-      "term": "spillover",
-      "aliases": [
-        "spillover"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "integration in one area creating pressure for integration in another",
-      "shortExplanation": "In EU integration theory, a process where integration in one policy area leads to further integration in related areas.",
-      "replacementSuggestion": "integration spillover",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-theory",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
       ]
     },
     {
@@ -5719,31 +7145,6 @@ export const glossaryData = {
         "legal",
         "courts",
         "negotiation"
-      ]
-    },
-    {
-      "term": "sanction",
-      "aliases": [
-        "sanction",
-        "benefit sanction",
-        "sanctioned"
-      ],
-      "category": "benefits",
-      "domain": "benefits",
-      "tinyExplanation": "benefit payment reduced or stopped for a period",
-      "shortExplanation": "In benefits letters, a sanction usually means your payment may be reduced or stopped for a period because DWP says a rule was not followed.",
-      "replacementSuggestion": "benefit payment reduced or stopped for a period",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "benefits",
-        "dwp",
-        "universal-credit"
-      ],
-      "contexts": [
-        "benefits",
-        "dwp",
-        "claimant commitment"
       ]
     },
     {
@@ -5851,56 +7252,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "collider",
-      "aliases": [
-        "collider",
-        "particle collider"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "particle accelerator that smashes beams together",
-      "shortExplanation": "A machine that accelerates particle beams and collides them to study the resulting interactions.",
-      "replacementSuggestion": "particle collision machine",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "instrumentation"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "terminal",
-      "aliases": [
-        "terminal",
-        "terminal cancer",
-        "terminal illness"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "illness with limited life expectancy",
-      "shortExplanation": "A term meaning the illness is expected to lead to death within a limited timeframe.",
-      "replacementSuggestion": "life-limiting",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "hospice",
-        "us"
-      ],
-      "contexts": [
-        "oncology",
-        "hospice",
-        "clinical-notes"
-      ]
-    },
-    {
       "term": "executed",
       "aliases": [
         "executed",
@@ -5926,74 +7277,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "postbox",
-      "aliases": [
-        "postbox",
-        "pillar box"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "street box for outgoing post",
-      "shortExplanation": "A public box used to collect outgoing letters and parcels for posting.",
-      "replacementSuggestion": "street posting box",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "postal",
-        "uk",
-        "delivery"
-      ],
-      "contexts": [
-        "postal",
-        "uk"
-      ]
-    },
-    {
-      "term": "carrier",
-      "aliases": [
-        "carrier",
-        "mail carrier"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "official USPS delivery worker",
-      "shortExplanation": "The official term used by USPS for a route-based mail delivery worker.",
-      "replacementSuggestion": "postal delivery worker",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "postal",
-        "us",
-        "delivery"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "mailbox",
-      "aliases": [
-        "mailbox"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "box for receiving mail",
-      "shortExplanation": "In US usage, a box used to receive mail at a home or business.",
-      "replacementSuggestion": "mail receiving box",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "postal",
-        "us",
-        "delivery"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
       "term": "Care Co",
       "aliases": [
         "Care Co",
@@ -6016,82 +7299,6 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "community-services"
-      ]
-    },
-    {
-      "term": "hegemon",
-      "aliases": [
-        "hegemon",
-        "hegemony"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "dominant power in a system",
-      "shortExplanation": "A state or actor with dominant power or influence in an international or regional system.",
-      "replacementSuggestion": "dominant power",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "COREPER",
-      "aliases": [
-        "COREPER",
-        "Committee of Permanent Representatives"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "committee of member-state representatives preparing Council work",
-      "shortExplanation": "A central Council-related EU body made up of member-state representatives who prepare ministerial meetings and negotiations.",
-      "replacementSuggestion": "Committee of Permanent Representatives",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-institutions",
-        "decision-making"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "FOLFIRI",
-      "aliases": [
-        "FOLFIRI",
-        "Folinic acid Fluorouracil Irinotecan"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "common colorectal cancer chemotherapy regimen",
-      "shortExplanation": "A combination chemotherapy regimen often used in colorectal cancer treatment.",
-      "replacementSuggestion": "FOLFIRI chemotherapy regimen",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "us",
-        "chemotherapy",
-        "regimens",
-        "gastrointestinal-cancer"
-      ],
-      "contexts": [
-        "oncology",
-        "treatment",
-        "clinical-notes"
       ]
     },
     {
@@ -6144,31 +7351,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "postie",
-      "aliases": [
-        "postie",
-        "postman",
-        "postwoman",
-        "postal worker"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "informal word for a postal delivery worker",
-      "shortExplanation": "An informal British term for the person who delivers post.",
-      "replacementSuggestion": "postal delivery worker",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "postal",
-        "uk",
-        "informal"
-      ],
-      "contexts": [
-        "postal",
-        "uk"
-      ]
-    },
-    {
       "term": "CT KUB",
       "aliases": [
         "CT KUB",
@@ -6199,8 +7381,6 @@ export const glossaryData = {
       "term": "DNA x3",
       "aliases": [
         "DNA x3",
-        "DNA",
-        "Did Not Attend",
         "DNA times 3"
       ],
       "category": "general",
@@ -6219,83 +7399,6 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "community-services"
-      ]
-    },
-    {
-      "term": "flavor",
-      "aliases": [
-        "flavor",
-        "flavour"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "type of quark or lepton",
-      "shortExplanation": "A label for different types of fundamental particles, especially quarks and leptons.",
-      "replacementSuggestion": "particle type",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "opiate",
-      "aliases": [
-        "opiate",
-        "opiates"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "narrower term for natural opium-derived compounds",
-      "shortExplanation": "A narrower term usually referring to naturally occurring alkaloids from the opium poppy, such as morphine or codeine.",
-      "replacementSuggestion": "natural opium-derived compound",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "pharmacology",
-        "classification"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "pharmacology"
-      ]
-    },
-    {
-      "term": "screen",
-      "aliases": [
-        "screen",
-        "screening",
-        "drug screen"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "initial test looking for signs of a substance class",
-      "shortExplanation": "An initial test that suggests whether a substance or drug class may be present, often before confirmation testing.",
-      "replacementSuggestion": "initial screening test",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "toxicology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
       ]
     },
     {
@@ -6376,275 +7479,20 @@ export const glossaryData = {
       "category": "general",
       "domain": "general",
       "tinyExplanation": "serious type of heart attack",
-      "shortExplanation": "A heart attack caused by a blocked coronary artery, seen with a specific ECG or EKG pattern and needing urgent treatment.",
+      "shortExplanation": "A heart attack caused by a blocked coronary artery, seen with a specific ECG pattern and needing urgent treatment.",
       "replacementSuggestion": "major heart attack",
       "ambiguous": false,
       "priority": 8,
       "tags": [
         "healthcare",
-        "us",
+        "nhs",
         "cardiology",
-        "emergency",
-        "nhs"
+        "emergency"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes",
         "nhs",
         "cardiology"
-      ]
-    },
-    {
-      "term": "N/V/D",
-      "aliases": [
-        "N/V/D",
-        "nausea vomiting diarrhea"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "nausea, vomiting, and diarrhea",
-      "shortExplanation": "A shorthand note meaning nausea, vomiting, and diarrhea.",
-      "replacementSuggestion": "nausea vomiting and diarrhea",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "symptoms"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "HIPAA",
-      "aliases": [
-        "HIPAA",
-        "Health Insurance Portability and Accountability Act"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "US law about health information privacy",
-      "shortExplanation": "A US law governing privacy and handling of personal health information.",
-      "replacementSuggestion": "health privacy law",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "legal",
-        "privacy"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "admin"
-      ]
-    },
-    {
-      "term": "tachy",
-      "aliases": [
-        "tachy",
-        "tachycardic"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "fast heart rate",
-      "shortExplanation": "A shorthand way of saying the heart rate is faster than normal.",
-      "replacementSuggestion": "fast heart rate",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "vitals",
-        "slang"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "trops",
-      "aliases": [
-        "trops",
-        "troponins",
-        "troponin"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "blood tests used to look for heart muscle injury",
-      "shortExplanation": "A shorthand for troponin blood tests, which help detect heart muscle damage such as from a heart attack.",
-      "replacementSuggestion": "troponin heart blood tests",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "cardiology",
-        "labs"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "ALICE",
-      "aliases": [
-        "ALICE",
-        "A Large Ion Collider Experiment"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "LHC detector focused on heavy-ion collisions",
-      "shortExplanation": "A Large Hadron Collider experiment mainly studying heavy-ion collisions and quark-gluon plasma.",
-      "replacementSuggestion": "heavy-ion LHC detector",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "facility"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "color",
-      "aliases": [
-        "color",
-        "colour",
-        "color charge",
-        "colour charge"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "type of strong-force charge carried by quarks and gluons",
-      "shortExplanation": "A property in quantum chromodynamics describing the charge associated with the strong force, not actual visible color.",
-      "replacementSuggestion": "strong-force charge",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "qcd"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "BRICS",
-      "aliases": [
-        "BRICS",
-        "Brazil Russia India China South Africa"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "grouping of major emerging economies",
-      "shortExplanation": "A grouping of major emerging powers often studied in global governance and international political economy.",
-      "replacementSuggestion": "BRICS countries",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "global-governance"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "ASEAN",
-      "aliases": [
-        "ASEAN",
-        "Association of Southeast Asian Nations"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "regional organization in Southeast Asia",
-      "shortExplanation": "A regional organization often studied in relation to regionalism, diplomacy, and international cooperation in Asia.",
-      "replacementSuggestion": "Association of Southeast Asian Nations",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "regionalism"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "ICPSR",
-      "aliases": [
-        "ICPSR",
-        "Inter-university Consortium for Political and Social Research"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major archive for social science data",
-      "shortExplanation": "A major archive and resource center for quantitative political and social science data.",
-      "replacementSuggestion": "political and social science data archive",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "methods",
-        "data"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "POLST",
-      "aliases": [
-        "POLST",
-        "Physician Orders for Life-Sustaining Treatment"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "medical order form for life-sustaining treatment wishes",
-      "shortExplanation": "A medical order form documenting preferences about life-sustaining treatments, used in many US states.",
-      "replacementSuggestion": "life-sustaining treatment order form",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "legal"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "clinical-notes"
       ]
     },
     {
@@ -6740,54 +7588,6 @@ export const glossaryData = {
       "contexts": [
         "software-development",
         "web-development"
-      ]
-    },
-    {
-      "term": "OTIF",
-      "aliases": [
-        "OTIF",
-        "On-Time In-Full"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "delivery arrived on time and complete",
-      "shortExplanation": "A metric measuring whether deliveries arrive when promised and with the full correct quantity.",
-      "replacementSuggestion": "on-time complete delivery rate",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "metrics",
-        "delivery"
-      ],
-      "contexts": [
-        "logistics",
-        "supply-chain",
-        "operations"
-      ]
-    },
-    {
-      "term": "RFID",
-      "aliases": [
-        "RFID",
-        "Radio-Frequency Identification"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "tracking technology using tagged radio signals",
-      "shortExplanation": "A technology that uses tagged items and radio signals to identify and track goods automatically.",
-      "replacementSuggestion": "radio tag tracking",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "tracking",
-        "technology"
-      ],
-      "contexts": [
-        "logistics",
-        "warehousing",
-        "inventory"
       ]
     },
     {
@@ -6915,337 +7715,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "GERD",
-      "aliases": [
-        "GERD",
-        "Gastroesophageal Reflux Disease"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "acid reflux disease",
-      "shortExplanation": "A condition where stomach acid flows back into the esophagus, causing reflux symptoms.",
-      "replacementSuggestion": "acid reflux disease",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "gastroenterology"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "code",
-      "aliases": [
-        "code",
-        "Code Blue",
-        "coding"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "emergency call for a critically unwell patient",
-      "shortExplanation": "In hospital slang, a code usually means an emergency response for cardiac or respiratory arrest or another critical event.",
-      "replacementSuggestion": "emergency arrest call",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "emergency"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "labs",
-      "aliases": [
-        "labs",
-        "lab work",
-        "lab results"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "blood tests or other test results",
-      "shortExplanation": "A common shorthand for laboratory tests and their results.",
-      "replacementSuggestion": "test results",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "labs",
-        "slang"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "PMHx",
-      "aliases": [
-        "PMHx",
-        "past medical history"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "previous medical conditions",
-      "shortExplanation": "A shorthand heading for a patient's past medical history.",
-      "replacementSuggestion": "past medical history",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "clinical-notes"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "MDMA",
-      "aliases": [
-        "MDMA",
-        "3,4-Methylenedioxymethamphetamine"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "psychoactive amphetamine-type compound",
-      "shortExplanation": "A psychoactive amphetamine-related compound often discussed in forensic chemistry, toxicology, and drug analysis.",
-      "replacementSuggestion": "psychoactive amphetamine-type compound",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "toxicology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "ANPP",
-      "aliases": [
-        "ANPP",
-        "4-Anilino-N-phenethylpiperidine"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "regulated fentanyl-related precursor chemical",
-      "shortExplanation": "A regulated precursor chemical discussed in forensic, regulatory, and controlled-substance contexts related to fentanyl-family compounds.",
-      "replacementSuggestion": "regulated fentanyl-related precursor",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "regulation",
-        "precursors"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "regulation"
-      ]
-    },
-    {
-      "term": "APAP",
-      "aliases": [
-        "APAP",
-        "Acetaminophen",
-        "Paracetamol"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "common painkiller often combined with opioids",
-      "shortExplanation": "A common pain and fever medicine that frequently appears in combination drug products and toxicology reports.",
-      "replacementSuggestion": "acetaminophen",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "pharmacology",
-        "toxicology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "pharmacology",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "APSA",
-      "aliases": [
-        "APSA",
-        "American Political Science Association"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "main professional association for political science in the US",
-      "shortExplanation": "The main professional association for political science scholars in the United States.",
-      "replacementSuggestion": "American Political Science Association",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "organizations",
-        "publishing"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "ECPR",
-      "aliases": [
-        "ECPR",
-        "European Consortium for Political Research"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major European political science research network",
-      "shortExplanation": "A major European political science association and research network that organizes conferences and supports journals.",
-      "replacementSuggestion": "European Consortium for Political Research",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "organizations",
-        "publishing"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "publishing",
-        "research"
-      ]
-    },
-    {
-      "term": "norm",
-      "aliases": [
-        "norm",
-        "norms"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "shared expectation about appropriate behaviour",
-      "shortExplanation": "In international relations and political theory, a norm is a shared expectation about what behaviour is appropriate or legitimate.",
-      "replacementSuggestion": "shared behavioural expectation",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "AFSJ",
-      "aliases": [
-        "AFSJ",
-        "Area of Freedom, Security and Justice"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "EU policy area covering justice, security, and internal cooperation",
-      "shortExplanation": "An EU policy area covering justice, migration, policing, borders, and internal security cooperation.",
-      "replacementSuggestion": "Area of Freedom, Security and Justice",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-policy",
-        "justice-home-affairs"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "CSDP",
-      "aliases": [
-        "CSDP",
-        "Common Security and Defence Policy"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "EU policy framework for defence and security cooperation",
-      "shortExplanation": "The EU framework for defence and security cooperation, especially in external policy and crisis management.",
-      "replacementSuggestion": "EU security and defence policy",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-policy",
-        "security-studies"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics",
-        "international-relations"
-      ]
-    },
-    {
-      "term": "TFEU",
-      "aliases": [
-        "TFEU",
-        "Treaty on the Functioning of the European Union"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "one of the main EU treaties covering how the Union works",
-      "shortExplanation": "A key EU treaty that sets out how the Union functions across many policy areas and institutions.",
-      "replacementSuggestion": "Treaty on the Functioning of the European Union",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-law",
-        "treaties"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
       "term": "SCLC",
       "aliases": [
         "SCLC",
@@ -7261,38 +7730,11 @@ export const glossaryData = {
       "tags": [
         "oncology",
         "nhs",
-        "lung-cancer",
-        "us"
+        "lung-cancer"
       ],
       "contexts": [
         "oncology",
         "clinical-notes"
-      ]
-    },
-    {
-      "term": "CHOP",
-      "aliases": [
-        "CHOP",
-        "Cyclophosphamide Hydroxydaunorubicin Oncovin Prednisone"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "lymphoma chemotherapy regimen",
-      "shortExplanation": "A standard combination chemotherapy regimen often used in lymphoma treatment.",
-      "replacementSuggestion": "CHOP chemotherapy regimen",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "us",
-        "chemotherapy",
-        "hematology",
-        "regimens"
-      ],
-      "contexts": [
-        "oncology",
-        "hematology",
-        "treatment"
       ]
     },
     {
@@ -7360,56 +7802,6 @@ export const glossaryData = {
       "contexts": [
         "software-development",
         "design"
-      ]
-    },
-    {
-      "term": "SLA",
-      "aliases": [
-        "SLA",
-        "Service Level Agreement",
-        "service level agreement"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "contract saying what performance level must be met",
-      "shortExplanation": "A formal agreement defining service expectations such as response times, delivery speed, or accuracy.",
-      "replacementSuggestion": "service performance agreement",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "contracts",
-        "performance"
-      ],
-      "contexts": [
-        "logistics",
-        "workplace",
-        "operations"
-      ]
-    },
-    {
-      "term": "KPI",
-      "aliases": [
-        "KPI",
-        "Key Performance Indicator",
-        "key performance indicator"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "number used to measure performance",
-      "shortExplanation": "A measurable value used to track how well an operation or process is performing.",
-      "replacementSuggestion": "performance metric",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "metrics",
-        "management"
-      ],
-      "contexts": [
-        "logistics",
-        "workplace",
-        "operations"
       ]
     },
     {
@@ -7522,181 +7914,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "4PL",
-      "aliases": [
-        "4PL",
-        "Fourth-Party Logistics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "company managing the whole logistics network",
-      "shortExplanation": "A lead logistics provider that oversees the wider supply chain and often coordinates multiple 3PL providers.",
-      "replacementSuggestion": "lead logistics manager",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "supply-chain",
-        "outsourcing"
-      ],
-      "contexts": [
-        "logistics",
-        "supply-chain"
-      ]
-    },
-    {
-      "term": "FCL",
-      "aliases": [
-        "FCL",
-        "Full Container Load"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "one shipper using a full container",
-      "shortExplanation": "A container shipment where the whole container is dedicated to one shipper.",
-      "replacementSuggestion": "full container shipment",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "ocean-freight",
-        "containers"
-      ],
-      "contexts": [
-        "logistics",
-        "shipping",
-        "international-trade"
-      ]
-    },
-    {
-      "term": "LCL",
-      "aliases": [
-        "LCL",
-        "Less-than-Container Load"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "shared container shipment",
-      "shortExplanation": "A shipment that shares container space with goods from other shippers.",
-      "replacementSuggestion": "shared container shipment",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "ocean-freight",
-        "containers"
-      ],
-      "contexts": [
-        "logistics",
-        "shipping",
-        "international-trade"
-      ]
-    },
-    {
-      "term": "ETD",
-      "aliases": [
-        "ETD",
-        "Estimated Time of Departure"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "expected departure time",
-      "shortExplanation": "The projected time a shipment, vessel, or vehicle is expected to leave its origin.",
-      "replacementSuggestion": "expected departure time",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "timing",
-        "tracking"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation"
-      ]
-    },
-    {
-      "term": "ASN",
-      "aliases": [
-        "ASN",
-        "Advanced Shipping Notice"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "electronic notice sent before a shipment arrives",
-      "shortExplanation": "An electronic notice sent ahead of arrival to describe the shipment contents and details.",
-      "replacementSuggestion": "pre-arrival shipment notice",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "shipping",
-        "documents",
-        "edi"
-      ],
-      "contexts": [
-        "logistics",
-        "warehousing",
-        "supply-chain"
-      ]
-    },
-    {
-      "term": "JIT",
-      "aliases": [
-        "JIT",
-        "Just-In-Time"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "receiving goods only when needed",
-      "shortExplanation": "An inventory strategy that keeps stock low by receiving materials or goods close to the time they are needed.",
-      "replacementSuggestion": "as-needed inventory approach",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "logistics",
-        "inventory",
-        "operations"
-      ],
-      "contexts": [
-        "logistics",
-        "inventory",
-        "manufacturing"
-      ]
-    },
-    {
-      "term": "TEU",
-      "aliases": [
-        "TEU",
-        "Treaty on European Union",
-        "Twenty-foot Equivalent Unit"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "one of the main EU treaties",
-      "shortExplanation": "One of the key treaties forming the legal basis of the European Union, especially associated with Maastricht.",
-      "replacementSuggestion": "Treaty on European Union",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-law",
-        "treaties",
-        "logistics",
-        "containers",
-        "shipping-metrics"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics",
-        "logistics",
-        "shipping",
-        "international-trade"
-      ]
-    },
-    {
       "term": "DVT",
       "aliases": [
         "DVT",
@@ -7711,14 +7928,11 @@ export const glossaryData = {
       "priority": 8,
       "tags": [
         "healthcare",
-        "us",
-        "vascular",
-        "nhs"
+        "nhs",
+        "vascular"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes",
         "nhs"
       ]
     },
@@ -7750,7 +7964,6 @@ export const glossaryData = {
       "term": "TIA",
       "aliases": [
         "TIA",
-        "Transient Ischemic Attack",
         "Transient Ischaemic Attack"
       ],
       "category": "general",
@@ -7762,14 +7975,11 @@ export const glossaryData = {
       "priority": 8,
       "tags": [
         "healthcare",
-        "us",
-        "neurology",
-        "nhs"
+        "nhs",
+        "neurology"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes",
         "nhs",
         "stroke"
       ]
@@ -7789,15 +7999,12 @@ export const glossaryData = {
       "priority": 8,
       "tags": [
         "healthcare",
-        "us",
+        "nhs",
         "respiratory",
-        "critical-care",
-        "nhs"
+        "critical-care"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes",
         "nhs",
         "critical-care"
       ]
@@ -7805,8 +8012,7 @@ export const glossaryData = {
     {
       "term": "DNA",
       "aliases": [
-        "DNA",
-        "Did Not Attend"
+        "DNA"
       ],
       "category": "general",
       "domain": "general",
@@ -7971,820 +8177,10 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "CHF",
-      "aliases": [
-        "CHF",
-        "Congestive Heart Failure"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "heart failure with fluid backup",
-      "shortExplanation": "A term for heart failure, especially when fluid builds up because the heart is not pumping effectively.",
-      "replacementSuggestion": "heart failure",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "cardiology"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "N/V",
-      "aliases": [
-        "N/V",
-        "nausea and vomiting"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "feeling sick and vomiting",
-      "shortExplanation": "A shorthand note meaning nausea and vomiting.",
-      "replacementSuggestion": "nausea and vomiting",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "symptoms"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "BID",
-      "aliases": [
-        "BID",
-        "bis in die"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "twice a day",
-      "shortExplanation": "A prescription abbreviation meaning the medicine should be taken twice daily.",
-      "replacementSuggestion": "twice daily",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "prescribing"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "prescriptions"
-      ]
-    },
-    {
-      "term": "PRN",
-      "aliases": [
-        "PRN",
-        "Pro Re Nata"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "as needed",
-      "shortExplanation": "A prescription instruction meaning the medicine should be taken only when needed.",
-      "replacementSuggestion": "as needed",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "prescribing"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "prescriptions"
-      ]
-    },
-    {
-      "term": "WNL",
-      "aliases": [
-        "WNL",
-        "Within Normal Limits"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "within the expected normal range",
-      "shortExplanation": "A phrase meaning a result or measurement is considered normal.",
-      "replacementSuggestion": "normal",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "reassuring"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "AMA",
-      "aliases": [
-        "AMA",
-        "Against Medical Advice"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "leaving or refusing treatment against medical advice",
-      "shortExplanation": "A phrase used when a patient leaves care or declines recommended treatment despite medical advice.",
-      "replacementSuggestion": "against medical advice",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "discharge",
-        "legal"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "DOB",
-      "aliases": [
-        "DOB",
-        "Date of Birth"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "birth date",
-      "shortExplanation": "A person's date of birth.",
-      "replacementSuggestion": "date of birth",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "admin"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "admin"
-      ]
-    },
-    {
-      "term": "H&P",
-      "aliases": [
-        "H&P",
-        "History and Physical"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "admission note covering history and examination",
-      "shortExplanation": "A standard medical note summarizing the patient's history and physical examination.",
-      "replacementSuggestion": "history and examination note",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "admissions"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "DM2",
-      "aliases": [
-        "DM2",
-        "Type 2 Diabetes",
-        "Diabetes Mellitus Type 2"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "type 2 diabetes",
-      "shortExplanation": "A shorthand for type 2 diabetes mellitus.",
-      "replacementSuggestion": "type 2 diabetes",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "endocrinology"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "IVF",
-      "aliases": [
-        "IVF",
-        "intravenous fluids"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "fluids given into a vein",
-      "shortExplanation": "Fluids given through a vein for hydration or treatment. In hospital notes, IVF usually means intravenous fluids, not fertility treatment.",
-      "replacementSuggestion": "IV fluids",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "treatment"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "abx",
-      "aliases": [
-        "abx",
-        "antibiotics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "antibiotics",
-      "shortExplanation": "A shorthand for antibiotics.",
-      "replacementSuggestion": "antibiotics",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "medication"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "D/C",
-      "aliases": [
-        "D/C",
-        "discharge",
-        "discontinue"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "can mean send home or stop, depending on context",
-      "shortExplanation": "In US notes, D/C may mean discharge or discontinue, so context matters.",
-      "replacementSuggestion": "discharge or stop",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "clinical-notes"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "ACS",
-      "aliases": [
-        "ACS",
-        "Acute Coronary Syndrome",
-        "American Cancer Society"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "serious heart problem caused by reduced blood flow",
-      "shortExplanation": "A term covering urgent heart conditions caused by reduced blood flow to the heart, including heart attack and unstable angina.",
-      "replacementSuggestion": "acute heart blood flow problem",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "cardiology",
-        "emergency",
-        "oncology",
-        "organizations"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes",
-        "oncology",
-        "academic",
-        "policy"
-      ]
-    },
-    {
-      "term": "BEC",
-      "aliases": [
-        "BEC",
-        "Bose-Einstein Condensate"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "ultra-cold quantum state where particles act collectively",
-      "shortExplanation": "A state of matter formed at extremely low temperatures where particles occupy the same quantum state.",
-      "replacementSuggestion": "ultra-cold quantum matter state",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "quantum",
-        "condensed-matter"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "DAQ",
-      "aliases": [
-        "DAQ",
-        "Data Acquisition"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "system for collecting experimental data",
-      "shortExplanation": "The hardware and software system used to collect, process, and store data from an experiment.",
-      "replacementSuggestion": "data collection system",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "instrumentation",
-        "software"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "RMS",
-      "aliases": [
-        "RMS",
-        "Root Mean Square"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "statistical measure of average size or variation",
-      "shortExplanation": "A mathematical measure often used to describe signal size, noise level, or average magnitude.",
-      "replacementSuggestion": "root-mean-square value",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "math",
-        "data-analysis"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "SNR",
-      "aliases": [
-        "SNR",
-        "Signal-to-Noise Ratio",
-        "Signal to Noise Ratio"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "how strong the signal is compared with background noise",
-      "shortExplanation": "A measure comparing the useful signal to the unwanted background noise.",
-      "replacementSuggestion": "signal strength compared with noise",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "data-analysis",
-        "instrumentation"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "DFT",
-      "aliases": [
-        "DFT",
-        "Density Functional Theory"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "computational method for many-particle quantum systems",
-      "shortExplanation": "A widely used computational method for estimating the electronic structure of atoms, molecules, and materials.",
-      "replacementSuggestion": "electronic structure computation method",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "computational-physics",
-        "condensed-matter"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "TeV",
-      "aliases": [
-        "TeV",
-        "teraelectronvolt"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "very large energy unit used in particle physics",
-      "shortExplanation": "A trillion electronvolts, commonly used to describe particle collision energies at machines like the LHC.",
-      "replacementSuggestion": "trillion-electronvolt energy unit",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "units",
-        "particle-physics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "jet",
-      "aliases": [
-        "jet",
-        "jets",
-        "multijet"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "spray of particles produced in a high-energy collision",
-      "shortExplanation": "A narrow spray of particles created when a quark or gluon turns into many hadrons after a collision.",
-      "replacementSuggestion": "particle spray",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "collisions"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "BSM",
-      "aliases": [
-        "BSM",
-        "Beyond the Standard Model"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "physics beyond the current main theory",
-      "shortExplanation": "A broad term for proposed physics not explained by the Standard Model.",
-      "replacementSuggestion": "new physics beyond the Standard Model",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "THC",
-      "aliases": [
-        "THC",
-        "Tetrahydrocannabinol"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "main psychoactive cannabis compound",
-      "shortExplanation": "The main psychoactive compound in cannabis, commonly measured in forensic and toxicology settings.",
-      "replacementSuggestion": "main psychoactive cannabis compound",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "toxicology",
-        "pharmacology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "LSD",
-      "aliases": [
-        "LSD",
-        "Lysergic acid diethylamide"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hallucinogenic compound",
-      "shortExplanation": "A potent hallucinogenic compound often discussed in forensic chemistry and controlled-substance analysis.",
-      "replacementSuggestion": "hallucinogenic compound",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "toxicology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "NPP",
-      "aliases": [
-        "NPP",
-        "N-Phenethyl-4-piperidone"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "regulated fentanyl-related precursor chemical",
-      "shortExplanation": "A regulated precursor chemical referenced in forensic and regulatory discussions involving fentanyl-related substances.",
-      "replacementSuggestion": "regulated fentanyl-related precursor",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "regulation",
-        "precursors"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "regulation"
-      ]
-    },
-    {
-      "term": "GHB",
-      "aliases": [
-        "GHB",
-        "Gamma-Hydroxybutyric acid"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "central nervous system depressant compound",
-      "shortExplanation": "A depressant compound relevant to forensic toxicology, controlled-substance analysis, and impairment investigations.",
-      "replacementSuggestion": "depressant compound",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "toxicology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "CSA",
-      "aliases": [
-        "CSA",
-        "Controlled Substances Act"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "US law governing controlled drugs",
-      "shortExplanation": "The main US federal law classifying and regulating controlled substances.",
-      "replacementSuggestion": "US controlled substances law",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "regulation",
-        "law"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "regulation"
-      ]
-    },
-    {
-      "term": "IGO",
-      "aliases": [
-        "IGO",
-        "Intergovernmental Organization",
-        "Intergovernmental Organisation"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "organization made up of governments or states",
-      "shortExplanation": "An organization formed by states or governments, such as the UN or regional institutions.",
-      "replacementSuggestion": "intergovernmental organization",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "institutions"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "IRB",
-      "aliases": [
-        "IRB",
-        "Institutional Review Board"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "ethics review body for human subjects research",
-      "shortExplanation": "A committee that reviews research involving human participants for ethics and compliance.",
-      "replacementSuggestion": "research ethics review board",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "methods",
-        "ethics"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "R2P",
-      "aliases": [
-        "R2P",
-        "Responsibility to Protect"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "international norm about protecting populations from mass atrocities",
-      "shortExplanation": "An international norm arguing that states and the international community have responsibilities to protect populations from mass atrocity crimes.",
-      "replacementSuggestion": "responsibility to protect",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "norms"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research",
-        "european-politics",
-        "international-relations"
-      ]
-    },
-    {
-      "term": "FTA",
-      "aliases": [
-        "FTA",
-        "Free Trade Agreement"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "trade agreement reducing or removing trade barriers",
-      "shortExplanation": "An agreement between states or blocs to reduce or remove barriers to trade.",
-      "replacementSuggestion": "free trade agreement",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-political-economy",
-        "trade"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "ECJ",
-      "aliases": [
-        "ECJ",
-        "European Court of Justice"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "older shorthand for the EU's court",
-      "shortExplanation": "A widely used older shorthand for the European Court of Justice, now often referred to more precisely as the CJEU.",
-      "replacementSuggestion": "EU court",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-institutions",
-        "law"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "EEC",
-      "aliases": [
-        "EEC",
-        "European Economic Community"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "earlier form of European economic integration",
-      "shortExplanation": "The European Economic Community created by the Treaty of Rome, often discussed in the history of European integration.",
-      "replacementSuggestion": "European Economic Community",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-history",
-        "integration"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
       "term": "ALL",
       "aliases": [
         "ALL",
-        "Acute Lymphoblastic Leukaemia",
-        "Acute Lymphoblastic Leukemia",
-        "Acute Lymphocytic Leukemia"
+        "Acute Lymphoblastic Leukaemia"
       ],
       "category": "general",
       "domain": "general",
@@ -8797,24 +8193,19 @@ export const glossaryData = {
         "oncology",
         "nhs",
         "haematology",
-        "cancer",
-        "us",
-        "hematology"
+        "cancer"
       ],
       "contexts": [
         "oncology",
         "haematology",
-        "clinical-notes",
-        "hematology"
+        "clinical-notes"
       ]
     },
     {
       "term": "AML",
       "aliases": [
         "AML",
-        "Acute Myeloid Leukaemia",
-        "Acute Myeloid Leukemia",
-        "Acute Myelogenous Leukemia"
+        "Acute Myeloid Leukaemia"
       ],
       "category": "general",
       "domain": "general",
@@ -8827,220 +8218,11 @@ export const glossaryData = {
         "oncology",
         "nhs",
         "haematology",
-        "cancer",
-        "us",
-        "hematology"
+        "cancer"
       ],
       "contexts": [
         "oncology",
         "haematology",
-        "clinical-notes",
-        "hematology"
-      ]
-    },
-    {
-      "term": "PSA",
-      "aliases": [
-        "PSA",
-        "Prostate-Specific Antigen"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "blood marker used in prostate cancer evaluation",
-      "shortExplanation": "A blood test marker commonly used in screening, monitoring, and follow-up of prostate disease and prostate cancer.",
-      "replacementSuggestion": "prostate-specific antigen",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "us",
-        "tumor-markers",
-        "urologic-cancer"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "labs"
-      ]
-    },
-    {
-      "term": "PET",
-      "aliases": [
-        "PET",
-        "Positron Emission Tomography",
-        "PET scan"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "imaging scan showing metabolic activity",
-      "shortExplanation": "An imaging method that helps show areas of increased metabolic activity, often used in cancer staging and response assessment.",
-      "replacementSuggestion": "PET scan",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "us",
-        "imaging"
-      ],
-      "contexts": [
-        "oncology",
-        "radiology",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "NED",
-      "aliases": [
-        "NED",
-        "No Evidence of Disease"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "no current sign of cancer found",
-      "shortExplanation": "A phrase meaning current tests or scans do not show evidence of detectable cancer.",
-      "replacementSuggestion": "no evidence of disease",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "us",
-        "response"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "follow-up"
-      ]
-    },
-    {
-      "term": "ADL",
-      "aliases": [
-        "ADL",
-        "Activities of Daily Living"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "basic self-care tasks",
-      "shortExplanation": "Basic daily tasks such as bathing, dressing, eating, and toileting.",
-      "replacementSuggestion": "basic daily activities",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "function",
-        "nhs"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "assessment"
-      ]
-    },
-    {
-      "term": "GIP",
-      "aliases": [
-        "GIP",
-        "General Inpatient Care"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "short-term hospice care in a facility for symptom control",
-      "shortExplanation": "A hospice level of care delivered in an inpatient setting for short-term management of severe symptoms.",
-      "replacementSuggestion": "general inpatient hospice care",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "levels-of-care",
-        "nhs"
-      ],
-      "contexts": [
-        "hospice",
-        "clinical-notes",
-        "billing",
-        "palliative-care"
-      ]
-    },
-    {
-      "term": "CTI",
-      "aliases": [
-        "CTI",
-        "Certification of Terminal Illness"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "required certification for hospice eligibility",
-      "shortExplanation": "The certification stating that a person meets the prognosis requirement for hospice eligibility.",
-      "replacementSuggestion": "terminal illness certification",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "eligibility"
-      ],
-      "contexts": [
-        "hospice",
-        "clinical-notes",
-        "billing"
-      ]
-    },
-    {
-      "term": "KPS",
-      "aliases": [
-        "KPS",
-        "Karnofsky Performance Status",
-        "Karnofsky Performance Scale"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "scale for measuring function and independence",
-      "shortExplanation": "A scale used to rate how well a person can function and carry out ordinary activities.",
-      "replacementSuggestion": "Karnofsky performance score",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "palliative-care",
-        "nhs",
-        "assessment",
-        "hospice",
-        "us"
-      ],
-      "contexts": [
-        "oncology",
-        "palliative-care",
-        "clinical-notes",
-        "hospice"
-      ]
-    },
-    {
-      "term": "EOL",
-      "aliases": [
-        "EOL",
-        "End of Life"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the final phase of life",
-      "shortExplanation": "A shorthand phrase referring to the period approaching death.",
-      "replacementSuggestion": "end of life",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "palliative-care",
-        "nhs",
-        "hospice",
-        "us"
-      ],
-      "contexts": [
-        "palliative-care",
-        "hospice",
         "clinical-notes"
       ]
     },
@@ -9070,6 +8252,30 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "EOL",
+      "aliases": [
+        "EOL",
+        "End of Life"
+      ],
+      "category": "general",
+      "domain": "general",
+      "tinyExplanation": "the final phase of life",
+      "shortExplanation": "A shorthand phrase referring to the period approaching death.",
+      "replacementSuggestion": "end of life",
+      "ambiguous": false,
+      "priority": 8,
+      "tags": [
+        "palliative-care",
+        "nhs",
+        "hospice"
+      ],
+      "contexts": [
+        "palliative-care",
+        "hospice",
+        "clinical-notes"
+      ]
+    },
+    {
       "term": "H@H",
       "aliases": [
         "H@H",
@@ -9096,6 +8302,31 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "KPS",
+      "aliases": [
+        "KPS",
+        "Karnofsky Performance Status"
+      ],
+      "category": "general",
+      "domain": "general",
+      "tinyExplanation": "scale for measuring function and independence",
+      "shortExplanation": "A scale used to rate how well a person can function and carry out ordinary activities.",
+      "replacementSuggestion": "Karnofsky performance score",
+      "ambiguous": false,
+      "priority": 8,
+      "tags": [
+        "oncology",
+        "palliative-care",
+        "nhs",
+        "assessment"
+      ],
+      "contexts": [
+        "oncology",
+        "palliative-care",
+        "clinical-notes"
+      ]
+    },
+    {
       "term": "AF",
       "aliases": [
         "AF",
@@ -9110,15 +8341,13 @@ export const glossaryData = {
       "priority": 8,
       "tags": [
         "healthcare",
-        "us",
-        "cardiology",
-        "nhs"
+        "nhs",
+        "cardiology"
       ],
       "contexts": [
         "medicine",
-        "us-hospital",
-        "clinical-notes",
-        "nhs"
+        "nhs",
+        "clinical-notes"
       ]
     },
     {
@@ -9160,349 +8389,20 @@ export const glossaryData = {
       "priority": 8,
       "tags": [
         "healthcare",
-        "us",
+        "nhs",
         "respiratory",
-        "emergency",
+        "emergency"
+      ],
+      "contexts": [
+        "medicine",
         "nhs"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes",
-        "nhs"
-      ]
-    },
-    {
-      "term": "RR",
-      "aliases": [
-        "RR",
-        "Respiratory Rate"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "number of breaths per minute",
-      "shortExplanation": "A measurement of how many breaths a person takes each minute.",
-      "replacementSuggestion": "breathing rate",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "vitals"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "Dx",
-      "aliases": [
-        "Dx",
-        "Diagnosis"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "diagnosis",
-      "shortExplanation": "A shorthand way of writing diagnosis.",
-      "replacementSuggestion": "diagnosis",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "clinical-notes"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "PO",
-      "aliases": [
-        "PO",
-        "Per Os",
-        "by mouth"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "taken by mouth",
-      "shortExplanation": "A prescription route meaning the medicine is taken by mouth.",
-      "replacementSuggestion": "by mouth",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "healthcare",
-        "us",
-        "prescribing"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "prescriptions"
-      ]
-    },
-    {
-      "term": "SR",
-      "aliases": [
-        "SR",
-        "Special Relativity"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "Einstein's theory for motion at high speed",
-      "shortExplanation": "Einstein's theory describing space, time, and motion when gravity is not the main effect.",
-      "replacementSuggestion": "Einstein's high-speed motion theory",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "relativity",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "DM",
-      "aliases": [
-        "DM",
-        "Dark Matter"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "invisible matter inferred from gravity",
-      "shortExplanation": "Matter that has not been directly observed but is inferred from its gravitational effects on galaxies and the universe.",
-      "replacementSuggestion": "dark matter",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "cosmology",
-        "astrophysics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "GW",
-      "aliases": [
-        "GW",
-        "Gravitational Wave",
-        "Gravitational Waves"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "ripples in spacetime",
-      "shortExplanation": "Ripples in spacetime produced by accelerating massive objects such as merging black holes or neutron stars.",
-      "replacementSuggestion": "spacetime ripple",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "physics",
-        "academia",
-        "astrophysics",
-        "relativity"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "BE",
-      "aliases": [
-        "BE",
-        "Benzoylecgonine"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "main cocaine metabolite",
-      "shortExplanation": "The primary metabolite of cocaine commonly measured in drug testing and forensic toxicology.",
-      "replacementSuggestion": "main cocaine breakdown product",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "toxicology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "IO",
-      "aliases": [
-        "IO",
-        "International Organization",
-        "International Organisation"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "can mean the journal or an international body",
-      "shortExplanation": "In political science, IO can refer to the journal International Organization or to an international organization such as the UN or WTO, depending on context.",
-      "replacementSuggestion": "international organization",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "publishing"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "CP",
-      "aliases": [
-        "CP",
-        "Comparative Politics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "subfield comparing domestic political systems",
-      "shortExplanation": "A subfield focused on comparing political systems, institutions, and processes across countries.",
-      "replacementSuggestion": "comparative politics",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "subfields",
-        "comparative-politics"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "UK",
-      "aliases": [
-        "UK",
-        "United Kingdom"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the United Kingdom",
-      "shortExplanation": "A standard shorthand for the United Kingdom in political science writing.",
-      "replacementSuggestion": "United Kingdom",
-      "ambiguous": false,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "country-terms"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "DI",
-      "aliases": [
-        "DI",
-        "Differentiated Integration"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "idea that not all EU states integrate at the same speed or in the same way",
-      "shortExplanation": "A concept describing how different EU member states may participate in integration to different degrees or at different speeds.",
-      "replacementSuggestion": "differentiated integration",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-integration",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "NF",
-      "aliases": [
-        "NF",
-        "Neofunctionalism"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "integration theory emphasizing spillover across policy areas",
-      "shortExplanation": "A foundational theory of European integration arguing that integration in one area can create pressure for integration in others.",
-      "replacementSuggestion": "neofunctionalism",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-integration",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "LI",
-      "aliases": [
-        "LI",
-        "Liberal Intergovernmentalism"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "integration theory emphasizing state bargaining and national interests",
-      "shortExplanation": "A major theory of European integration emphasizing national preferences, interstate bargaining, and institutional choice.",
-      "replacementSuggestion": "liberal intergovernmentalism",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-integration",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
       ]
     },
     {
       "term": "RT",
       "aliases": [
         "RT",
-        "Radiotherapy",
-        "Radiation Therapy"
+        "Radiotherapy"
       ],
       "category": "general",
       "domain": "general",
@@ -9514,134 +8414,12 @@ export const glossaryData = {
       "tags": [
         "oncology",
         "nhs",
-        "radiotherapy",
-        "us",
-        "radiation-oncology"
+        "radiotherapy"
       ],
       "contexts": [
         "oncology",
         "clinical-notes",
         "treatment"
-      ]
-    },
-    {
-      "term": "PD",
-      "aliases": [
-        "PD",
-        "Progressive Disease"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "cancer is worsening or growing",
-      "shortExplanation": "A response category meaning the disease is getting worse or spreading.",
-      "replacementSuggestion": "disease progression",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "us",
-        "response"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "treatment-response"
-      ]
-    },
-    {
-      "term": "SD",
-      "aliases": [
-        "SD",
-        "Stable Disease"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "cancer is not clearly shrinking or growing",
-      "shortExplanation": "A response category meaning the disease has not changed enough to count as clear improvement or worsening.",
-      "replacementSuggestion": "stable disease",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "us",
-        "response"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "treatment-response"
-      ]
-    },
-    {
-      "term": "PR",
-      "aliases": [
-        "PR",
-        "Partial Response"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "cancer has shrunk but not disappeared",
-      "shortExplanation": "A treatment response category meaning the cancer has decreased to a meaningful degree but is still present.",
-      "replacementSuggestion": "partial response",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "us",
-        "response"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "treatment-response"
-      ]
-    },
-    {
-      "term": "CR",
-      "aliases": [
-        "CR",
-        "Complete Response",
-        "Complete Remission"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "no detectable cancer after treatment",
-      "shortExplanation": "A treatment response category meaning no detectable disease is seen after treatment.",
-      "replacementSuggestion": "complete response",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "oncology",
-        "us",
-        "response"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "treatment-response"
-      ]
-    },
-    {
-      "term": "PC",
-      "aliases": [
-        "PC",
-        "Palliative Care"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "symptom-focused supportive care",
-      "shortExplanation": "Care focused on symptom relief, quality of life, and support for serious illness, at any stage of disease.",
-      "replacementSuggestion": "palliative care",
-      "ambiguous": true,
-      "priority": 8,
-      "tags": [
-        "palliative-care",
-        "us",
-        "supportive-care"
-      ],
-      "contexts": [
-        "palliative-care",
-        "clinical-notes"
       ]
     },
     {
@@ -9996,30 +8774,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "palliative sedation",
-      "aliases": [
-        "palliative sedation"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "reducing consciousness to relieve otherwise uncontrollable suffering",
-      "shortExplanation": "The use of sedation to relieve severe suffering from symptoms that cannot be adequately controlled in other ways.",
-      "replacementSuggestion": "sedation for refractory symptom relief",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "symptom-management"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "clinical-notes"
-      ]
-    },
-    {
       "term": "stable appearances",
       "aliases": [
         "stable appearances",
@@ -10066,29 +8820,6 @@ export const glossaryData = {
         "radiology",
         "nhs",
         "report"
-      ]
-    },
-    {
-      "term": "second-class post",
-      "aliases": [
-        "second-class post",
-        "second class post"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "slower, cheaper postal service",
-      "shortExplanation": "A lower-cost postal service that usually takes longer than first class.",
-      "replacementSuggestion": "economy post",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "postal",
-        "uk",
-        "delivery"
-      ],
-      "contexts": [
-        "postal",
-        "uk"
       ]
     },
     {
@@ -10293,104 +9024,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "two-level game",
-      "aliases": [
-        "two-level game",
-        "two level game"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "idea that leaders bargain both internationally and domestically at the same time",
-      "shortExplanation": "A framework showing how leaders negotiate internationally while also managing domestic political constraints.",
-      "replacementSuggestion": "domestic-and-international bargaining framework",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "Priority Mail",
-      "aliases": [
-        "Priority Mail"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "faster branded USPS delivery service",
-      "shortExplanation": "A USPS-branded domestic delivery service for quicker shipping and handling.",
-      "replacementSuggestion": "expedited postal service",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "postal",
-        "us",
-        "delivery",
-        "services"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "designer drug",
-      "aliases": [
-        "designer drug",
-        "designer drugs"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "synthetic drug modified to evade regulation or mimic known effects",
-      "shortExplanation": "A synthetic compound designed or marketed as a novel psychoactive substance, often with regulatory or forensic relevance.",
-      "replacementSuggestion": "novel synthetic drug",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "classification"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "regulation"
-      ]
-    },
-    {
-      "term": "mixed methods",
-      "aliases": [
-        "mixed methods",
-        "mixed-methods"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "research combining qualitative and quantitative approaches",
-      "shortExplanation": "A research design that combines qualitative and quantitative methods in the same study.",
-      "replacementSuggestion": "combined qualitative and quantitative methods",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "methods"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
       "term": "judgment debt",
       "aliases": [
         "judgment debt"
@@ -10483,31 +9116,6 @@ export const glossaryData = {
       "contexts": [
         "legal",
         "contracts"
-      ]
-    },
-    {
-      "term": "white glove",
-      "aliases": [
-        "white glove",
-        "white-glove",
-        "white glove delivery"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "premium delivery with extra handling or setup",
-      "shortExplanation": "A high-service delivery option that may include careful placement, unpacking, installation, or removal of packaging.",
-      "replacementSuggestion": "premium setup delivery",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "logistics",
-        "delivery",
-        "premium-service"
-      ],
-      "contexts": [
-        "logistics",
-        "delivery",
-        "retail"
       ]
     },
     {
@@ -10684,32 +9292,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "transition",
-      "aliases": [
-        "transition",
-        "transition to hospice",
-        "transition to palliative care"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "move from disease-focused treatment toward supportive end-of-life care",
-      "shortExplanation": "A shift in care focus, often from active disease treatment toward palliative or hospice care.",
-      "replacementSuggestion": "shift in goals of care",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "oncology",
-        "hospice",
-        "us",
-        "care-goals"
-      ],
-      "contexts": [
-        "oncology",
-        "hospice",
-        "clinical-notes"
-      ]
-    },
-    {
       "term": "hypodense",
       "aliases": [
         "hypodense",
@@ -10785,154 +9367,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "C-section",
-      "aliases": [
-        "C-section",
-        "Cesarean Section",
-        "Caesarean Section"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "surgical delivery of a baby",
-      "shortExplanation": "An operation used to deliver a baby through cuts in the abdomen and uterus.",
-      "replacementSuggestion": "cesarean delivery",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "healthcare",
-        "us",
-        "maternity",
-        "surgery"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "telemetry",
-      "aliases": [
-        "telemetry",
-        "tele"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "continuous heart monitoring",
-      "shortExplanation": "Continuous electronic monitoring of heart rhythm, usually in hospital.",
-      "replacementSuggestion": "heart rhythm monitoring",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "healthcare",
-        "us",
-        "cardiology",
-        "monitoring"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "signature",
-      "aliases": [
-        "signature",
-        "experimental signature"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "distinctive pattern that suggests a certain process or particle",
-      "shortExplanation": "A recognizable pattern in data that points to a particular interaction, decay, or physical effect.",
-      "replacementSuggestion": "distinct data pattern",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "data-analysis",
-        "experiments"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "deepening",
-      "aliases": [
-        "deepening"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "more intensive integration",
-      "shortExplanation": "A term describing the extension or strengthening of integration among existing member states.",
-      "replacementSuggestion": "more integration",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-integration",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "franking",
-      "aliases": [
-        "franking",
-        "franked mail",
-        "frank"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "machine-applied postage mark",
-      "shortExplanation": "A postage mark applied by machine instead of using a stamp.",
-      "replacementSuggestion": "machine postage marking",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "postal",
-        "uk",
-        "postage"
-      ],
-      "contexts": [
-        "postal",
-        "uk"
-      ]
-    },
-    {
-      "term": "deadhead",
-      "aliases": [
-        "deadhead",
-        "deadhead miles",
-        "bobtail"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "vehicle travelling empty without a paying load",
-      "shortExplanation": "A truck movement made without cargo, often seen as wasted capacity or cost.",
-      "replacementSuggestion": "empty vehicle run",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "logistics",
-        "trucking",
-        "efficiency"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation"
-      ]
-    },
-    {
       "term": "PR bleed",
       "aliases": [
         "PR bleed",
@@ -10981,31 +9415,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "widening",
-      "aliases": [
-        "widening",
-        "enlargement"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "adding new member states",
-      "shortExplanation": "A term describing the expansion of the EU through the admission of new member states.",
-      "replacementSuggestion": "adding member states",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-integration",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
       "term": "voidable",
       "aliases": [
         "voidable"
@@ -11049,156 +9458,6 @@ export const glossaryData = {
         "medicine",
         "nhs",
         "surgery"
-      ]
-    },
-    {
-      "term": "AdS/CFT",
-      "aliases": [
-        "AdS/CFT",
-        "Anti-de Sitter/Conformal Field Theory correspondence",
-        "AdS CFT"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "a duality linking gravity in one space to a quantum field theory on its boundary",
-      "shortExplanation": "A theoretical correspondence suggesting that a gravity theory in anti-de Sitter space can be equivalent to a conformal field theory in fewer dimensions.",
-      "replacementSuggestion": "gravity-field theory duality",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "string-theory",
-        "quantum-gravity"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "anomaly",
-      "aliases": [
-        "anomaly"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "result that does not match expectation",
-      "shortExplanation": "A deviation from the expected theoretical or experimental result that may or may not point to new physics.",
-      "replacementSuggestion": "unexpected deviation",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "data-analysis"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "SWGDRUG",
-      "aliases": [
-        "SWGDRUG",
-        "Scientific Working Group for the Analysis of Seized Drugs"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "forensic standards group for seized drug analysis",
-      "shortExplanation": "A standards-focused working group that provides guidance for forensic analysis of seized drugs.",
-      "replacementSuggestion": "drug-analysis standards group",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "standards"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics"
-      ]
-    },
-    {
-      "term": "cut-off",
-      "aliases": [
-        "cut-off",
-        "cutoff",
-        "threshold concentration"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "minimum concentration needed to count as positive",
-      "shortExplanation": "The threshold level used to decide whether a test result is reported as positive or negative.",
-      "replacementSuggestion": "threshold level",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "toxicology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "dataset",
-      "aliases": [
-        "dataset",
-        "data set"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "organized collection of data used for analysis",
-      "shortExplanation": "A structured collection of data used for empirical analysis in research.",
-      "replacementSuggestion": "research data collection",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "methods",
-        "data"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "hem/onc",
-      "aliases": [
-        "hem/onc",
-        "heme/onc",
-        "hematology oncology"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hematology and oncology specialty",
-      "shortExplanation": "A shorthand term for the combined specialty of hematology and oncology.",
-      "replacementSuggestion": "hematology-oncology",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "oncology",
-        "us",
-        "specialties"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes"
       ]
     },
     {
@@ -11322,81 +9581,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "rounds",
-      "aliases": [
-        "rounds",
-        "doing rounds"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "team reviewing patients in sequence",
-      "shortExplanation": "The routine process where the clinical team moves from patient to patient reviewing care.",
-      "replacementSuggestion": "patient review round",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "healthcare",
-        "us",
-        "workflow"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "crisis",
-      "aliases": [
-        "crisis",
-        "eurozone crisis",
-        "migration crisis",
-        "Brexit crisis"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major disruptive episode in EU politics",
-      "shortExplanation": "In EU studies, often a shorthand for a major disruptive episode such as the eurozone crisis, migration crisis, or Brexit-related turmoil.",
-      "replacementSuggestion": "major EU political crisis",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-studies",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "CA-125",
-      "aliases": [
-        "CA-125",
-        "Cancer Antigen 125"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "tumor marker often used in ovarian cancer",
-      "shortExplanation": "A blood marker often used in ovarian cancer monitoring and evaluation.",
-      "replacementSuggestion": "CA-125 tumor marker",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "oncology",
-        "us",
-        "tumor-markers"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "labs"
-      ]
-    },
-    {
       "term": "remedy",
       "aliases": [
         "remedy",
@@ -11418,80 +9602,6 @@ export const glossaryData = {
         "legal",
         "courts",
         "contracts"
-      ]
-    },
-    {
-      "term": "brady",
-      "aliases": [
-        "brady",
-        "bradycardic"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "slow heart rate",
-      "shortExplanation": "A shorthand way of saying the heart rate is slower than normal.",
-      "replacementSuggestion": "slow heart rate",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "healthcare",
-        "us",
-        "vitals",
-        "slang"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "quant",
-      "aliases": [
-        "quant",
-        "quantitative"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "quantitative research approach",
-      "shortExplanation": "A shorthand term for quantitative research methods using numerical data and statistical analysis.",
-      "replacementSuggestion": "quantitative method",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "methods"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "MOLST",
-      "aliases": [
-        "MOLST",
-        "Medical Orders for Life-Sustaining Treatment"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "medical orders about life-sustaining treatment",
-      "shortExplanation": "A state-specific medical order form documenting a person's preferences for life-sustaining treatment.",
-      "replacementSuggestion": "life-sustaining treatment order form",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "legal"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "clinical-notes"
       ]
     },
     {
@@ -11647,305 +9757,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "FWHM",
-      "aliases": [
-        "FWHM",
-        "Full Width at Half Maximum"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "measure of how wide a peak is at half its height",
-      "shortExplanation": "A standard way of measuring the width of a peak in a graph or spectrum at half its maximum height.",
-      "replacementSuggestion": "peak width at half height",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "data-analysis"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "WIMP",
-      "aliases": [
-        "WIMP",
-        "Weakly Interacting Massive Particle"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hypothetical dark matter particle candidate",
-      "shortExplanation": "A proposed heavy particle that interacts weakly and has long been considered a possible dark matter candidate.",
-      "replacementSuggestion": "dark matter candidate particle",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "cosmology",
-        "particle-physics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "APCI",
-      "aliases": [
-        "APCI",
-        "Atmospheric Pressure Chemical Ionization"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "mass spectrometry ionization method",
-      "shortExplanation": "A mass spectrometry ionization technique used for certain classes of analytes under atmospheric-pressure conditions.",
-      "replacementSuggestion": "atmospheric-pressure chemical ionization",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "mass-spectrometry",
-        "instrumentation"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "analytical-chemistry"
-      ]
-    },
-    {
-      "term": "APSR",
-      "aliases": [
-        "APSR",
-        "American Political Science Review"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "flagship political science journal",
-      "shortExplanation": "A leading academic journal in political science.",
-      "replacementSuggestion": "American Political Science Review",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "publishing",
-        "journals"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "publishing"
-      ]
-    },
-    {
-      "term": "LIEO",
-      "aliases": [
-        "LIEO",
-        "Liberal International Economic Order"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "postwar system of liberal economic rules and institutions",
-      "shortExplanation": "A phrase describing the post-Second World War economic order built around liberal trade, finance, and institutions.",
-      "replacementSuggestion": "liberal international economic order",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-political-economy",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "qual",
-      "aliases": [
-        "qual",
-        "qualitative"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "qualitative research approach",
-      "shortExplanation": "A shorthand term for qualitative research methods such as interviews, case studies, discourse analysis, or ethnography.",
-      "replacementSuggestion": "qualitative method",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "methods"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "ECSC",
-      "aliases": [
-        "ECSC",
-        "European Coal and Steel Community"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "founding European integration institution from 1951",
-      "shortExplanation": "A founding European integration institution created in 1951 and central to early integration history.",
-      "replacementSuggestion": "European Coal and Steel Community",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-history",
-        "integration"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "EPSR",
-      "aliases": [
-        "EPSR",
-        "European Political Science Review"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major European political science journal",
-      "shortExplanation": "A leading journal in European political science associated with ECPR.",
-      "replacementSuggestion": "European Political Science Review",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "journals",
-        "publishing"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "publishing"
-      ]
-    },
-    {
-      "term": "EJPR",
-      "aliases": [
-        "EJPR",
-        "European Journal of Political Research"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major European political science journal",
-      "shortExplanation": "A leading journal in European political science and one of the best-known ECPR-linked journals.",
-      "replacementSuggestion": "European Journal of Political Research",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "journals",
-        "publishing"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "publishing"
-      ]
-    },
-    {
-      "term": "JCMS",
-      "aliases": [
-        "JCMS",
-        "Journal of Common Market Studies"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major journal in EU studies and integration research",
-      "shortExplanation": "A leading journal for European integration and EU studies.",
-      "replacementSuggestion": "Journal of Common Market Studies",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "journals",
-        "eu-studies"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "publishing"
-      ]
-    },
-    {
-      "term": "IADL",
-      "aliases": [
-        "IADL",
-        "Instrumental Activities of Daily Living"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "more complex daily living tasks",
-      "shortExplanation": "More complex daily tasks such as managing medicines, shopping, cooking, finances, or transport.",
-      "replacementSuggestion": "instrumental daily activities",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "function"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "assessment"
-      ]
-    },
-    {
-      "term": "ESAS",
-      "aliases": [
-        "ESAS",
-        "Edmonton Symptom Assessment Scale"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "symptom scoring tool",
-      "shortExplanation": "A symptom assessment tool used to rate common symptoms such as pain, nausea, and shortness of breath.",
-      "replacementSuggestion": "symptom assessment scale",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "assessment"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "clinical-notes"
-      ]
-    },
-    {
       "term": "XML",
       "aliases": [
         "XML",
@@ -11991,32 +9802,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "ERP",
-      "aliases": [
-        "ERP",
-        "Enterprise Resource Planning"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "business software connecting major company processes",
-      "shortExplanation": "An integrated software system used to manage business functions such as finance, stock, purchasing, and logistics.",
-      "replacementSuggestion": "business operations software",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "logistics",
-        "software",
-        "enterprise",
-        "business-software"
-      ],
-      "contexts": [
-        "logistics",
-        "business",
-        "technology",
-        "software-development"
-      ]
-    },
-    {
       "term": "ACL",
       "aliases": [
         "ACL",
@@ -12036,196 +9821,6 @@ export const glossaryData = {
       "contexts": [
         "software-development",
         "security"
-      ]
-    },
-    {
-      "term": "IMb",
-      "aliases": [
-        "IMb",
-        "Intelligent Mail barcode"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "advanced USPS tracking and sorting barcode",
-      "shortExplanation": "A barcode used by USPS for tracking and automated mail sorting.",
-      "replacementSuggestion": "USPS tracking barcode",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "postal",
-        "us",
-        "tracking",
-        "barcode"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "D2D",
-      "aliases": [
-        "D2D",
-        "Door-to-Door"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "service from sender's site to recipient's site",
-      "shortExplanation": "A service where goods are collected from the shipper and delivered directly to the consignee.",
-      "replacementSuggestion": "door-to-door delivery",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "logistics",
-        "delivery",
-        "shipping"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation"
-      ]
-    },
-    {
-      "term": "YMS",
-      "aliases": [
-        "YMS",
-        "Yard Management System"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "software for tracking trailers and containers in the yard",
-      "shortExplanation": "Software used to monitor trailers, containers, and vehicle movements within a facility yard.",
-      "replacementSuggestion": "yard tracking software",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "logistics",
-        "yard",
-        "software"
-      ],
-      "contexts": [
-        "logistics",
-        "warehousing",
-        "transportation"
-      ]
-    },
-    {
-      "term": "VMI",
-      "aliases": [
-        "VMI",
-        "Vendor-Managed Inventory"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "supplier manages the customer's stock levels",
-      "shortExplanation": "An inventory model where the supplier monitors and replenishes stock for the customer.",
-      "replacementSuggestion": "supplier-managed stock",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "logistics",
-        "inventory",
-        "suppliers"
-      ],
-      "contexts": [
-        "logistics",
-        "inventory",
-        "supply-chain"
-      ]
-    },
-    {
-      "term": "CFS",
-      "aliases": [
-        "CFS",
-        "Container Freight Station"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "facility for combining or splitting shared container shipments",
-      "shortExplanation": "A facility where less-than-container shipments are consolidated or deconsolidated.",
-      "replacementSuggestion": "container handling station",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "logistics",
-        "containers",
-        "ocean-freight"
-      ],
-      "contexts": [
-        "logistics",
-        "shipping",
-        "international-trade"
-      ]
-    },
-    {
-      "term": "FEU",
-      "aliases": [
-        "FEU",
-        "Forty-foot Equivalent Unit"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "40-foot container unit",
-      "shortExplanation": "A container measure based on one 40-foot container, equal to two TEU.",
-      "replacementSuggestion": "40-foot container unit",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "logistics",
-        "containers",
-        "shipping-metrics"
-      ],
-      "contexts": [
-        "logistics",
-        "shipping",
-        "international-trade"
-      ]
-    },
-    {
-      "term": "B2B",
-      "aliases": [
-        "B2B",
-        "Business-to-Business"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "business selling to another business",
-      "shortExplanation": "A commercial relationship where one business sells goods or services to another business.",
-      "replacementSuggestion": "business-to-business sales",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "logistics",
-        "commerce",
-        "sales"
-      ],
-      "contexts": [
-        "logistics",
-        "business"
-      ]
-    },
-    {
-      "term": "B2C",
-      "aliases": [
-        "B2C",
-        "Business-to-Consumer"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "business selling directly to the public",
-      "shortExplanation": "A commercial model where a business sells directly to end consumers.",
-      "replacementSuggestion": "direct-to-consumer sales",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "logistics",
-        "commerce",
-        "retail"
-      ],
-      "contexts": [
-        "logistics",
-        "business",
-        "ecommerce"
       ]
     },
     {
@@ -12350,38 +9945,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "CHC",
-      "aliases": [
-        "CHC",
-        "Continuous Home Care",
-        "Continuing Healthcare"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "intensive hospice care provided at home",
-      "shortExplanation": "A higher level of hospice care provided in the home during periods of crisis or intense symptom needs.",
-      "replacementSuggestion": "continuous home hospice care",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "levels-of-care",
-        "healthcare",
-        "nhs",
-        "care-funding"
-      ],
-      "contexts": [
-        "hospice",
-        "clinical-notes",
-        "billing",
-        "medicine",
-        "nhs",
-        "community-care"
-      ]
-    },
-    {
       "term": "HCA",
       "aliases": [
         "HCA",
@@ -12481,621 +10044,10 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "QID",
-      "aliases": [
-        "QID",
-        "quater in die"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "four times a day",
-      "shortExplanation": "A prescription abbreviation meaning the medicine should be taken four times daily.",
-      "replacementSuggestion": "four times daily",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "healthcare",
-        "us",
-        "prescribing"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "prescriptions"
-      ]
-    },
-    {
-      "term": "BMI",
-      "aliases": [
-        "BMI",
-        "Body Mass Index"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "height and weight measure used to estimate body size",
-      "shortExplanation": "A calculation using height and weight to estimate body size category.",
-      "replacementSuggestion": "body size index",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "healthcare",
-        "us",
-        "measurements"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "OTC",
-      "aliases": [
-        "OTC",
-        "Over The Counter"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "medicine sold without a prescription",
-      "shortExplanation": "A medicine that can be bought without a prescription.",
-      "replacementSuggestion": "non-prescription medicine",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "healthcare",
-        "us",
-        "medication"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "CTA",
-      "aliases": [
-        "CTA",
-        "clear to auscultation"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "lungs sound clear when listened to",
-      "shortExplanation": "A phrase meaning no obvious abnormal lung sounds were heard with a stethoscope.",
-      "replacementSuggestion": "lungs sound clear",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "healthcare",
-        "us",
-        "respiratory",
-        "examination"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "NMR",
-      "aliases": [
-        "NMR",
-        "Nuclear Magnetic Resonance"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "technique using magnetic fields to study atomic structure",
-      "shortExplanation": "A technique that uses magnetic fields and radio waves to study the structure and environment of atomic nuclei.",
-      "replacementSuggestion": "magnetic resonance analysis",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "instrumentation",
-        "materials"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "TOF",
-      "aliases": [
-        "TOF",
-        "Time-of-Flight",
-        "Time of Flight"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "measurement based on how long something takes to travel",
-      "shortExplanation": "A method that identifies or characterizes particles by measuring the time they take to travel a known distance.",
-      "replacementSuggestion": "travel-time measurement",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "detectors",
-        "instrumentation"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "PMT",
-      "aliases": [
-        "PMT",
-        "Photomultiplier Tube"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "very sensitive light detector",
-      "shortExplanation": "A detector that converts faint light signals into amplified electrical signals.",
-      "replacementSuggestion": "high-sensitivity light detector",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "detectors",
-        "instrumentation"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "ADC",
-      "aliases": [
-        "ADC",
-        "Analog-to-Digital Converter",
-        "Analog to Digital Converter"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "device turning continuous signals into digital data",
-      "shortExplanation": "An electronic component that converts analog signals into digital values for analysis or storage.",
-      "replacementSuggestion": "signal digitizer",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "electronics",
-        "instrumentation"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "GUT",
-      "aliases": [
-        "GUT",
-        "Grand Unified Theory"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "theory trying to unify major forces of physics",
-      "shortExplanation": "A class of theories aiming to unite the strong, weak, and electromagnetic forces into one framework.",
-      "replacementSuggestion": "force-unification theory",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "STM",
-      "aliases": [
-        "STM",
-        "Scanning Tunneling Microscope",
-        "Scanning Tunneling Microscopy"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "atomic-scale surface imaging method",
-      "shortExplanation": "A technique or instrument that images surfaces at the atomic scale by using quantum tunneling.",
-      "replacementSuggestion": "atomic-scale tunneling microscope",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "condensed-matter",
-        "instrumentation"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "AFM",
-      "aliases": [
-        "AFM",
-        "Atomic Force Microscope",
-        "Atomic Force Microscopy"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "surface imaging method using a tiny probe",
-      "shortExplanation": "A technique or instrument that maps surfaces by measuring forces between a sharp tip and the sample.",
-      "replacementSuggestion": "atomic-force surface microscope",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "condensed-matter",
-        "instrumentation"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "AGN",
-      "aliases": [
-        "AGN",
-        "Active Galactic Nucleus"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "bright energetic center of a galaxy",
-      "shortExplanation": "A highly energetic galactic center powered by matter falling onto a supermassive black hole.",
-      "replacementSuggestion": "energetic galaxy core",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "astrophysics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "top",
-      "aliases": [
-        "top",
-        "top quark",
-        "top quark physics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the heaviest known quark",
-      "shortExplanation": "The top quark, the heaviest of the six known quark flavors.",
-      "replacementSuggestion": "top quark",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "M3G",
-      "aliases": [
-        "M3G",
-        "Morphine-3-glucuronide"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major morphine metabolite",
-      "shortExplanation": "A major metabolite formed when morphine is processed in the body.",
-      "replacementSuggestion": "major morphine breakdown product",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "pharmacology",
-        "toxicology",
-        "opioids"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "toxicology",
-        "pharmacology"
-      ]
-    },
-    {
-      "term": "M6G",
-      "aliases": [
-        "M6G",
-        "Morphine-6-glucuronide"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "active morphine metabolite",
-      "shortExplanation": "An active metabolite of morphine that contributes to opioid effects and is relevant in toxicology and pharmacology.",
-      "replacementSuggestion": "active morphine breakdown product",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "pharmacology",
-        "toxicology",
-        "opioids"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "toxicology",
-        "pharmacology"
-      ]
-    },
-    {
-      "term": "MDA",
-      "aliases": [
-        "MDA",
-        "3,4-Methylenedioxyamphetamine"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "psychoactive amphetamine-type compound",
-      "shortExplanation": "A psychoactive amphetamine-related compound discussed in forensic chemistry, toxicology, and controlled-substance analysis.",
-      "replacementSuggestion": "amphetamine-type psychoactive compound",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "toxicology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "PCP",
-      "aliases": [
-        "PCP",
-        "Phencyclidine"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "dissociative drug compound",
-      "shortExplanation": "A dissociative compound relevant in forensic toxicology and controlled-substance testing.",
-      "replacementSuggestion": "dissociative drug compound",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "toxicology"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "GBL",
-      "aliases": [
-        "GBL",
-        "Gamma-Butyrolactone"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "chemical linked to GHB in forensic and regulatory contexts",
-      "shortExplanation": "A chemical relevant in forensic and regulatory settings because of its relationship to GHB.",
-      "replacementSuggestion": "GHB-related chemical",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "regulation"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "regulation"
-      ]
-    },
-    {
-      "term": "ATS",
-      "aliases": [
-        "ATS",
-        "Amphetamine-Type Stimulant",
-        "Amphetamine Type Stimulant"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "broad stimulant drug category",
-      "shortExplanation": "A broad category used in forensic and regulatory contexts for amphetamine-related stimulants.",
-      "replacementSuggestion": "amphetamine-type stimulant group",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "classification"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "G20",
-      "aliases": [
-        "G20",
-        "Group of Twenty"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "forum of major world economies",
-      "shortExplanation": "A forum of major economies used in discussions of global governance and international political economy.",
-      "replacementSuggestion": "Group of Twenty",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-political-economy",
-        "global-governance"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "BoP",
-      "aliases": [
-        "BoP",
-        "Balance of Power"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "idea that power among states should be balanced to prevent domination",
-      "shortExplanation": "A central international relations concept about how states or alliances balance against concentrated power.",
-      "replacementSuggestion": "balance of power",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research",
-        "european-politics",
-        "international-relations"
-      ]
-    },
-    {
-      "term": "WHO",
-      "aliases": [
-        "WHO",
-        "World Health Organization",
-        "World Health Organisation"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major international health organization",
-      "shortExplanation": "An international organization often studied in global governance, health politics, and international institutions.",
-      "replacementSuggestion": "World Health Organization",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "global-governance"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "PRC",
-      "aliases": [
-        "PRC",
-        "People's Republic of China"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "formal state name for China",
-      "shortExplanation": "The formal state name used in many political science and international relations contexts for China.",
-      "replacementSuggestion": "People's Republic of China",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "country-terms"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "MNC",
-      "aliases": [
-        "MNC",
-        "Multinational Corporation"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "company operating across multiple countries",
-      "shortExplanation": "A corporation with operations in more than one country, often discussed in international political economy.",
-      "replacementSuggestion": "multinational corporation",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-political-economy"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
       "term": "CLL",
       "aliases": [
         "CLL",
-        "Chronic Lymphocytic Leukaemia",
-        "Chronic Lymphocytic Leukemia"
+        "Chronic Lymphocytic Leukaemia"
       ],
       "category": "general",
       "domain": "general",
@@ -13108,23 +10060,19 @@ export const glossaryData = {
         "oncology",
         "nhs",
         "haematology",
-        "cancer",
-        "us",
-        "hematology"
+        "cancer"
       ],
       "contexts": [
         "oncology",
         "haematology",
-        "clinical-notes",
-        "hematology"
+        "clinical-notes"
       ]
     },
     {
       "term": "CML",
       "aliases": [
         "CML",
-        "Chronic Myeloid Leukaemia",
-        "Chronic Myeloid Leukemia"
+        "Chronic Myeloid Leukaemia"
       ],
       "category": "general",
       "domain": "general",
@@ -13137,15 +10085,12 @@ export const glossaryData = {
         "oncology",
         "nhs",
         "haematology",
-        "cancer",
-        "us",
-        "hematology"
+        "cancer"
       ],
       "contexts": [
         "oncology",
         "haematology",
-        "clinical-notes",
-        "hematology"
+        "clinical-notes"
       ]
     },
     {
@@ -13164,8 +10109,7 @@ export const glossaryData = {
       "tags": [
         "oncology",
         "nhs",
-        "gastrointestinal-cancer",
-        "us"
+        "gastrointestinal-cancer"
       ],
       "contexts": [
         "oncology",
@@ -13173,83 +10117,27 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "XRT",
+      "term": "ADL",
       "aliases": [
-        "XRT",
-        "External Radiation Therapy",
-        "Radiotherapy",
-        "Radiation Therapy",
-        "External Radiotherapy"
+        "ADL",
+        "Activities of Daily Living"
       ],
       "category": "general",
       "domain": "general",
-      "tinyExplanation": "radiation treatment",
-      "shortExplanation": "A shorthand term for therapeutic radiation used to treat cancer.",
-      "replacementSuggestion": "radiation therapy",
+      "tinyExplanation": "basic self-care tasks",
+      "shortExplanation": "Basic daily tasks such as washing, dressing, eating, and toileting.",
+      "replacementSuggestion": "basic daily activities",
       "ambiguous": false,
       "priority": 7,
       "tags": [
-        "oncology",
-        "us",
-        "radiation-oncology",
-        "nhs",
-        "radiotherapy"
-      ],
-      "contexts": [
-        "oncology",
-        "treatment",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "NCI",
-      "aliases": [
-        "NCI",
-        "National Cancer Institute"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "US national cancer research institute",
-      "shortExplanation": "A major US government institute focused on cancer research and information.",
-      "replacementSuggestion": "National Cancer Institute",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "oncology",
-        "us",
-        "organizations"
-      ],
-      "contexts": [
-        "oncology",
-        "academic",
-        "policy"
-      ]
-    },
-    {
-      "term": "IDG",
-      "aliases": [
-        "IDG",
-        "Interdisciplinary Group"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hospice team meeting group",
-      "shortExplanation": "The hospice care team group that includes multiple disciplines and reviews the plan of care.",
-      "replacementSuggestion": "interdisciplinary hospice group",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "hospice",
         "palliative-care",
-        "us",
-        "teamwork",
-        "nhs"
+        "nhs",
+        "function"
       ],
       "contexts": [
+        "palliative-care",
         "hospice",
-        "clinical-notes",
-        "meetings",
-        "palliative-care"
+        "assessment"
       ]
     },
     {
@@ -13269,14 +10157,12 @@ export const glossaryData = {
         "palliative-care",
         "nhs",
         "teamwork",
-        "hospice",
-        "us"
+        "hospice"
       ],
       "contexts": [
         "palliative-care",
         "hospice",
-        "meetings",
-        "clinical-notes"
+        "meetings"
       ]
     },
     {
@@ -13329,41 +10215,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "AC",
-      "aliases": [
-        "AC",
-        "Doxorubicin and Cyclophosphamide",
-        "Adriamycin and Cyclophosphamide",
-        "Approved Clinician"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "common chemotherapy regimen",
-      "shortExplanation": "A chemotherapy regimen commonly referring to doxorubicin plus cyclophosphamide.",
-      "replacementSuggestion": "doxorubicin-cyclophosphamide regimen",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "oncology",
-        "us",
-        "chemotherapy",
-        "regimens",
-        "mental-health",
-        "nhs",
-        "legal",
-        "staff-roles"
-      ],
-      "contexts": [
-        "oncology",
-        "clinical-notes",
-        "treatment",
-        "mental-health",
-        "nhs",
-        "psychiatry",
-        "legal"
-      ]
-    },
-    {
       "term": "RC",
       "aliases": [
         "RC",
@@ -13390,107 +10241,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "BH",
-      "aliases": [
-        "BH",
-        "Black Hole"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "region where gravity is so strong even light cannot escape",
-      "shortExplanation": "An object or region of spacetime where gravity is intense enough that not even light can escape.",
-      "replacementSuggestion": "black hole",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "physics",
-        "academia",
-        "astrophysics",
-        "relativity"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "CS",
-      "aliases": [
-        "CS",
-        "Controlled Substance"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "regulated drug or chemical",
-      "shortExplanation": "A broad regulatory term for a substance controlled under drug laws.",
-      "replacementSuggestion": "controlled substance",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "chemistry",
-        "academia",
-        "regulation",
-        "classification"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "regulation"
-      ]
-    },
-    {
-      "term": "G7",
-      "aliases": [
-        "G7",
-        "Group of Seven"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "forum of major advanced economies",
-      "shortExplanation": "A forum of major advanced economies often discussed in global governance and international political economy.",
-      "replacementSuggestion": "Group of Seven",
-      "ambiguous": false,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-political-economy",
-        "global-governance"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "EC",
-      "aliases": [
-        "EC",
-        "European Community"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "older European integration framework before the current EU form",
-      "shortExplanation": "A historical term for the European Community, especially used in pre-Maastricht integration history.",
-      "replacementSuggestion": "European Community",
-      "ambiguous": true,
-      "priority": 7,
-      "tags": [
-        "political-science",
-        "academia",
-        "european-studies",
-        "history"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
       "term": "CA",
       "aliases": [
         "CA",
@@ -13507,8 +10257,7 @@ export const glossaryData = {
       "tags": [
         "oncology",
         "nhs",
-        "clinical-notes",
-        "us"
+        "clinical-notes"
       ],
       "contexts": [
         "oncology",
@@ -13713,29 +10462,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "accountable mail",
-      "aliases": [
-        "accountable mail"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "mail that needs a signature or tracked receipt",
-      "shortExplanation": "Mail requiring extra tracking or a signed receipt for delivery security.",
-      "replacementSuggestion": "signature-required mail",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "postal",
-        "us",
-        "tracking",
-        "security"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
       "term": "avid enhancement",
       "aliases": [
         "avid enhancement"
@@ -13931,28 +10657,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "letter post",
-      "aliases": [
-        "letter post"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "standard letter delivery service",
-      "shortExplanation": "The regular service used for sending letters through the postal system.",
-      "replacementSuggestion": "standard letter service",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "postal",
-        "uk",
-        "delivery"
-      ],
-      "contexts": [
-        "postal",
-        "uk"
-      ]
-    },
-    {
       "term": "tree-in-bud",
       "aliases": [
         "tree-in-bud",
@@ -14008,7 +10712,7 @@ export const glossaryData = {
       "term": "oriented x3",
       "aliases": [
         "oriented x3",
-        "oriented �3",
+        "oriented ×3",
         "oriented to time place and person"
       ],
       "category": "general",
@@ -14027,81 +10731,6 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "psychiatry"
-      ]
-    },
-    {
-      "term": "bounce back",
-      "aliases": [
-        "bounce back",
-        "bounced back"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "readmitted soon after discharge",
-      "shortExplanation": "A patient who returns to the hospital soon after being discharged.",
-      "replacementSuggestion": "quick readmission",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "healthcare",
-        "us",
-        "slang",
-        "readmission"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "negative x2",
-      "aliases": [
-        "negative x2",
-        "neg x2",
-        "negative times two"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "negative on two separate tests",
-      "shortExplanation": "A shorthand note meaning the same test was negative twice.",
-      "replacementSuggestion": "negative on two tests",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "healthcare",
-        "us",
-        "labs",
-        "clinical-notes"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "dark sector",
-      "aliases": [
-        "dark sector"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hypothetical hidden set of particles or forces beyond known physics",
-      "shortExplanation": "A proposed collection of unknown particles or interactions beyond the Standard Model, often linked to dark matter.",
-      "replacementSuggestion": "hidden new-physics sector",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "cosmology"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
       ]
     },
     {
@@ -14198,29 +10827,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "toy model",
-      "aliases": [
-        "toy model"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "simplified model used to test an idea",
-      "shortExplanation": "A deliberately simplified theoretical model used to explore or illustrate a concept.",
-      "replacementSuggestion": "simplified test model",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "physics",
-        "academia",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
       "term": "affidavit",
       "aliases": [
         "affidavit"
@@ -14263,31 +10869,6 @@ export const glossaryData = {
         "medicine",
         "nhs",
         "ward"
-      ]
-    },
-    {
-      "term": "Eurocrat",
-      "aliases": [
-        "Eurocrat",
-        "Eurocrats"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "EU civil servant or official, sometimes used critically",
-      "shortExplanation": "A term for an EU official or civil servant, sometimes used neutrally and sometimes with a critical tone.",
-      "replacementSuggestion": "EU official",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-studies",
-        "jargon"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
       ]
     },
     {
@@ -14359,31 +10940,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "strange",
-      "aliases": [
-        "strange",
-        "strange quark",
-        "strange particle"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "a quark flavor or particles containing that quark",
-      "shortExplanation": "A particle physics term referring to the strange quark or particles that contain it.",
-      "replacementSuggestion": "strange quark-related",
-      "ambiguous": true,
-      "priority": 6,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
       "term": "HoNOS",
       "aliases": [
         "HoNOS",
@@ -14405,130 +10961,6 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "psychiatry"
-      ]
-    },
-    {
-      "term": "cc/hr",
-      "aliases": [
-        "cc/hr",
-        "cc per hour",
-        "mL/hr"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "milliliters per hour",
-      "shortExplanation": "A rate showing how many milliliters of fluid are being given each hour.",
-      "replacementSuggestion": "milliliters per hour",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "healthcare",
-        "us",
-        "treatment",
-        "fluids"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "clinical-notes"
-      ]
-    },
-    {
-      "term": "SQUID",
-      "aliases": [
-        "SQUID",
-        "Superconducting Quantum Interference Device"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "extremely sensitive magnetic field detector",
-      "shortExplanation": "A highly sensitive device used to measure very small magnetic fields.",
-      "replacementSuggestion": "ultra-sensitive magnetometer",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "physics",
-        "academia",
-        "instrumentation",
-        "condensed-matter"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "ARPES",
-      "aliases": [
-        "ARPES",
-        "Angle-Resolved Photoemission Spectroscopy"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "technique for mapping electronic structure",
-      "shortExplanation": "An experimental method used to study the energy and momentum of electrons in materials.",
-      "replacementSuggestion": "electronic structure spectroscopy",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "physics",
-        "academia",
-        "condensed-matter",
-        "instrumentation"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "charm",
-      "aliases": [
-        "charm",
-        "charm quark"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "one type of quark",
-      "shortExplanation": "One of the six flavors of quark in particle physics.",
-      "replacementSuggestion": "charm quark type",
-      "ambiguous": true,
-      "priority": 6,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "IMpb",
-      "aliases": [
-        "IMpb",
-        "Intelligent Mail package barcode"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "USPS package tracking barcode",
-      "shortExplanation": "A barcode used by USPS for tracking and processing packages.",
-      "replacementSuggestion": "USPS package barcode",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "postal",
-        "us",
-        "tracking",
-        "barcode"
-      ],
-      "contexts": [
-        "postal",
-        "us"
       ]
     },
     {
@@ -14630,80 +11062,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "ESDP",
-      "aliases": [
-        "ESDP",
-        "European Security and Defence Policy"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "older name for the EU security and defence policy framework",
-      "shortExplanation": "The earlier name for what is now called the Common Security and Defence Policy.",
-      "replacementSuggestion": "older EU security and defence policy term",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-policy",
-        "history"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "EESC",
-      "aliases": [
-        "EESC",
-        "European Economic and Social Committee"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "EU advisory body for organized civil society and socio-economic interests",
-      "shortExplanation": "An EU advisory institution representing employers, workers, and other organized interests.",
-      "replacementSuggestion": "European Economic and Social Committee",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-institutions",
-        "civil-society"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "ASCO",
-      "aliases": [
-        "ASCO",
-        "American Society of Clinical Oncology"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major US oncology professional organization",
-      "shortExplanation": "A major professional society for clinical oncology in the United States.",
-      "replacementSuggestion": "American Society of Clinical Oncology",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "oncology",
-        "us",
-        "organizations"
-      ],
-      "contexts": [
-        "oncology",
-        "academic",
-        "policy"
-      ]
-    },
-    {
       "term": "CRUK",
       "aliases": [
         "CRUK",
@@ -14750,155 +11108,25 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "LSO",
+      "term": "ERP",
       "aliases": [
-        "LSO",
-        "Letter Sorting Office"
+        "ERP",
+        "Enterprise Resource Planning"
       ],
       "category": "general",
       "domain": "general",
-      "tinyExplanation": "facility where letters are sorted",
-      "shortExplanation": "A facility used for manual or automated processing and sorting of letters.",
-      "replacementSuggestion": "letter sorting centre",
+      "tinyExplanation": "software for running core business operations",
+      "shortExplanation": "Integrated software used to manage core business processes such as finance, HR, and operations.",
+      "replacementSuggestion": "business operations system",
       "ambiguous": false,
       "priority": 6,
       "tags": [
-        "postal",
-        "uk",
-        "operations"
+        "business-software",
+        "enterprise"
       ],
       "contexts": [
-        "postal",
-        "uk"
-      ]
-    },
-    {
-      "term": "CoR",
-      "aliases": [
-        "CoR",
-        "Committee of the Regions",
-        "COR",
-        "Carrier Optimal Routing",
-        "Contracting Officer Representative"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "EU advisory body representing regional and local interests",
-      "shortExplanation": "An EU advisory body representing regional and local authorities in the Union's decision-making system.",
-      "replacementSuggestion": "Committee of the Regions",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-institutions",
-        "postal",
-        "us",
-        "usps"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics",
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "NDC",
-      "aliases": [
-        "NDC",
-        "Network Distribution Center"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major USPS distribution hub",
-      "shortExplanation": "A USPS centre used for sorting and distributing mail across the network.",
-      "replacementSuggestion": "distribution hub",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "postal",
-        "us",
-        "sorting"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "ABC",
-      "aliases": [
-        "ABC",
-        "ABC Analysis",
-        "Activity-Based Costing"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "inventory grouping by value or costing method",
-      "shortExplanation": "In logistics, ABC often means classifying stock by value or importance, though it can also refer to activity-based costing.",
-      "replacementSuggestion": "priority stock grouping",
-      "ambiguous": true,
-      "priority": 6,
-      "tags": [
-        "logistics",
-        "inventory",
-        "analysis"
-      ],
-      "contexts": [
-        "logistics",
-        "inventory",
-        "finance"
-      ]
-    },
-    {
-      "term": "EOQ",
-      "aliases": [
-        "EOQ",
-        "Economic Order Quantity"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "best order size to balance stock costs",
-      "shortExplanation": "A calculation used to identify the order size that minimises total inventory and ordering costs.",
-      "replacementSuggestion": "optimal order size",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "logistics",
-        "inventory",
-        "planning"
-      ],
-      "contexts": [
-        "logistics",
-        "inventory",
-        "finance"
-      ]
-    },
-    {
-      "term": "GTM",
-      "aliases": [
-        "GTM",
-        "Global Trade Management"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "tools for handling international trade compliance and shipping",
-      "shortExplanation": "Software or processes used to manage tariffs, customs, compliance, and international shipping operations.",
-      "replacementSuggestion": "global trade management tools",
-      "ambiguous": true,
-      "priority": 6,
-      "tags": [
-        "logistics",
-        "trade",
-        "compliance",
-        "software"
-      ],
-      "contexts": [
-        "logistics",
-        "international-trade",
-        "technology"
+        "software-development",
+        "business"
       ]
     },
     {
@@ -15049,201 +11277,28 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "BCS",
+      "term": "XRT",
       "aliases": [
-        "BCS",
-        "Bardeen-Cooper-Schrieffer"
+        "XRT",
+        "External Radiation Therapy",
+        "External Radiotherapy"
       ],
       "category": "general",
       "domain": "general",
-      "tinyExplanation": "theory of conventional superconductivity",
-      "shortExplanation": "The standard theory describing how conventional superconductors work through paired electrons.",
-      "replacementSuggestion": "standard superconductivity theory",
+      "tinyExplanation": "radiation treatment",
+      "shortExplanation": "A shorthand term for external beam radiation treatment used in cancer care.",
+      "replacementSuggestion": "radiotherapy",
       "ambiguous": false,
       "priority": 6,
       "tags": [
-        "physics",
-        "academia",
-        "condensed-matter",
-        "theory"
+        "oncology",
+        "nhs",
+        "radiotherapy"
       ],
       "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "TOE",
-      "aliases": [
-        "TOE",
-        "Theory of Everything"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hypothetical theory unifying all fundamental forces",
-      "shortExplanation": "A hoped-for theory that would unify all fundamental interactions, including gravity, into one framework.",
-      "replacementSuggestion": "fully unified physics theory",
-      "ambiguous": true,
-      "priority": 6,
-      "tags": [
-        "physics",
-        "academia",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "MHD",
-      "aliases": [
-        "MHD",
-        "Magnetohydrodynamics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "study of fluids affected by magnetic fields",
-      "shortExplanation": "The study of electrically conducting fluids such as plasmas in the presence of magnetic fields.",
-      "replacementSuggestion": "magnetic fluid dynamics",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "physics",
-        "academia",
-        "plasma",
-        "astrophysics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "QSO",
-      "aliases": [
-        "QSO",
-        "Quasi-Stellar Object",
-        "quasar"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "very bright distant object powered by a galactic core",
-      "shortExplanation": "A very luminous distant object, now generally understood as a quasar powered by an active galactic nucleus.",
-      "replacementSuggestion": "quasar",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "physics",
-        "academia",
-        "astrophysics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "USA",
-      "aliases": [
-        "USA",
-        "United States of America"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "the United States",
-      "shortExplanation": "The United States of America, often used in comparative and international politics writing.",
-      "replacementSuggestion": "United States",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "political-science",
-        "academia",
-        "country-terms"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "JHA",
-      "aliases": [
-        "JHA",
-        "Justice and Home Affairs"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "older EU policy area covering justice and home affairs",
-      "shortExplanation": "A pre-Lisbon EU policy area covering justice and home affairs, often referenced in historical institutional analysis.",
-      "replacementSuggestion": "EU justice and home affairs",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "political-science",
-        "academia",
-        "eu-policy",
-        "history"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "european-politics"
-      ]
-    },
-    {
-      "term": "IRC",
-      "aliases": [
-        "IRC",
-        "Inpatient Respite Care"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "short-term inpatient hospice stay to give caregivers a break",
-      "shortExplanation": "A short inpatient hospice stay designed mainly to provide relief for family or other caregivers.",
-      "replacementSuggestion": "inpatient respite hospice care",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "levels-of-care"
-      ],
-      "contexts": [
-        "hospice",
+        "oncology",
         "clinical-notes",
-        "billing"
-      ]
-    },
-    {
-      "term": "NOE",
-      "aliases": [
-        "NOE",
-        "Notice of Election"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "form documenting election of hospice benefit",
-      "shortExplanation": "The document used when a patient elects the hospice benefit.",
-      "replacementSuggestion": "hospice election notice",
-      "ambiguous": false,
-      "priority": 6,
-      "tags": [
-        "hospice",
-        "us",
-        "billing",
-        "eligibility"
-      ],
-      "contexts": [
-        "hospice",
-        "administration",
-        "billing"
+        "treatment"
       ]
     },
     {
@@ -15296,6 +11351,81 @@ export const glossaryData = {
       ]
     },
     {
+      "term": "DNR",
+      "aliases": [
+        "DNR",
+        "Do Not Resuscitate"
+      ],
+      "category": "general",
+      "domain": "general",
+      "tinyExplanation": "older term meaning no CPR if the heart stops",
+      "shortExplanation": "An older shorthand term indicating resuscitation should not be attempted if the heart or breathing stops.",
+      "replacementSuggestion": "do not resuscitate decision",
+      "ambiguous": false,
+      "priority": 6,
+      "tags": [
+        "palliative-care",
+        "nhs",
+        "legal",
+        "resuscitation"
+      ],
+      "contexts": [
+        "palliative-care",
+        "hospice",
+        "clinical-notes"
+      ]
+    },
+    {
+      "term": "GIP",
+      "aliases": [
+        "GIP",
+        "General Inpatient Care"
+      ],
+      "category": "general",
+      "domain": "general",
+      "tinyExplanation": "short-term inpatient hospice care for symptom control",
+      "shortExplanation": "A short-term inpatient level of hospice or palliative care used for intensive symptom management.",
+      "replacementSuggestion": "general inpatient palliative care",
+      "ambiguous": true,
+      "priority": 6,
+      "tags": [
+        "palliative-care",
+        "nhs",
+        "hospice",
+        "levels-of-care"
+      ],
+      "contexts": [
+        "palliative-care",
+        "hospice",
+        "clinical-notes"
+      ]
+    },
+    {
+      "term": "IDG",
+      "aliases": [
+        "IDG",
+        "Interdisciplinary Group"
+      ],
+      "category": "general",
+      "domain": "general",
+      "tinyExplanation": "group of different professionals reviewing care together",
+      "shortExplanation": "A grouped team review involving multiple disciplines in palliative or hospice care.",
+      "replacementSuggestion": "interdisciplinary care group",
+      "ambiguous": false,
+      "priority": 6,
+      "tags": [
+        "palliative-care",
+        "nhs",
+        "teamwork",
+        "hospice"
+      ],
+      "contexts": [
+        "palliative-care",
+        "hospice",
+        "meetings"
+      ]
+    },
+    {
       "term": "AD",
       "aliases": [
         "AD",
@@ -15341,6 +11471,32 @@ export const glossaryData = {
         "medicine",
         "nhs",
         "drug-chart"
+      ]
+    },
+    {
+      "term": "AC",
+      "aliases": [
+        "AC",
+        "Approved Clinician"
+      ],
+      "category": "general",
+      "domain": "general",
+      "tinyExplanation": "senior clinician with legal powers under the Mental Health Act",
+      "shortExplanation": "A senior clinician authorised to make certain treatment and detention decisions under the Mental Health Act.",
+      "replacementSuggestion": "Mental Health Act approved clinician",
+      "ambiguous": true,
+      "priority": 6,
+      "tags": [
+        "mental-health",
+        "nhs",
+        "legal",
+        "staff-roles"
+      ],
+      "contexts": [
+        "mental-health",
+        "nhs",
+        "psychiatry",
+        "legal"
       ]
     },
     {
@@ -15392,51 +11548,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "automation-compatible mail",
-      "aliases": [
-        "automation-compatible mail"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "mail designed to be handled by machines",
-      "shortExplanation": "Mail prepared to meet barcode and layout rules so machines can scan and sort it automatically.",
-      "replacementSuggestion": "machine-sortable mail",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "postal",
-        "us",
-        "sorting",
-        "automation"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "alternate delivery service",
-      "aliases": [
-        "alternate delivery service"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "other ways to receive mail besides a normal carrier route",
-      "shortExplanation": "Postal delivery options such as PO Box, caller service, or general delivery instead of regular route delivery.",
-      "replacementSuggestion": "alternative mail delivery option",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "postal",
-        "us",
-        "delivery"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
       "term": "Fleischner guidelines",
       "aliases": [
         "Fleischner guidelines",
@@ -15463,51 +11574,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "address sequencing",
-      "aliases": [
-        "address sequencing"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "sorting mail into exact delivery order",
-      "shortExplanation": "The process of arranging mail in the precise order it will be delivered.",
-      "replacementSuggestion": "delivery-order sorting",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "postal",
-        "us",
-        "sorting"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "barcode clear zone",
-      "aliases": [
-        "barcode clear zone"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "envelope area reserved for barcode printing",
-      "shortExplanation": "A specific area on a mailpiece kept clear so barcode machines can read and print correctly.",
-      "replacementSuggestion": "barcode-only area",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "postal",
-        "us",
-        "automation",
-        "design"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
       "term": "what matters to me",
       "aliases": [
         "what matters to me"
@@ -15528,29 +11594,6 @@ export const glossaryData = {
         "palliative-care",
         "hospice",
         "care-planning"
-      ]
-    },
-    {
-      "term": "ballot materials",
-      "aliases": [
-        "ballot materials",
-        "absentee ballot materials"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "election mail materials",
-      "shortExplanation": "Special election-related postal materials, often including absentee voting items.",
-      "replacementSuggestion": "election mail items",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "postal",
-        "us",
-        "elections"
-      ],
-      "contexts": [
-        "postal",
-        "us"
       ]
     },
     {
@@ -15630,31 +11673,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "street name",
-      "aliases": [
-        "street name",
-        "street names"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "informal slang name for a drug",
-      "shortExplanation": "A non-technical slang name used outside formal scientific language to refer to a substance.",
-      "replacementSuggestion": "slang drug name",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "slang"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics"
-      ]
-    },
-    {
       "term": "waterworks",
       "aliases": [
         "waterworks"
@@ -15703,29 +11721,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "NCOA Link",
-      "aliases": [
-        "NCOA Link",
-        "National Change of Address Linkage"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "USPS address update system",
-      "shortExplanation": "A USPS-linked system used to update mailing lists using change-of-address data.",
-      "replacementSuggestion": "address change database",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "postal",
-        "us",
-        "addressing"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
       "term": "P&EoLC",
       "aliases": [
         "P&EoLC",
@@ -15750,31 +11745,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "NHPCO",
-      "aliases": [
-        "NHPCO",
-        "National Hospice and Palliative Care Organization"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "major US hospice and palliative care organization",
-      "shortExplanation": "A major US organization focused on hospice and palliative care advocacy and education.",
-      "replacementSuggestion": "National Hospice and Palliative Care Organization",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "organizations"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "policy"
-      ]
-    },
-    {
       "term": "SOAP",
       "aliases": [
         "SOAP",
@@ -15794,185 +11764,6 @@ export const glossaryData = {
       "contexts": [
         "software-development",
         "integration"
-      ]
-    },
-    {
-      "term": "AXIO",
-      "aliases": [
-        "AXIO",
-        "Axion",
-        "AXION"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hypothetical particle linked to a symmetry problem in physics",
-      "shortExplanation": "A proposed particle introduced to solve the strong CP problem and also considered a dark matter candidate.",
-      "replacementSuggestion": "hypothetical axion particle",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "physics",
-        "academia",
-        "particle-physics",
-        "theory"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "LAAM",
-      "aliases": [
-        "LAAM",
-        "Levo-alpha-acetylmethadol"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "long-acting opioid-related compound",
-      "shortExplanation": "A long-acting opioid-related compound discussed in pharmacology and substance regulation contexts.",
-      "replacementSuggestion": "long-acting opioid-related compound",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "chemistry",
-        "academia",
-        "pharmacology",
-        "opioids"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "pharmacology",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "MSO4",
-      "aliases": [
-        "MSO4",
-        "Morphine sulfate"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "morphine sulfate abbreviation",
-      "shortExplanation": "An abbreviation for morphine sulfate that appears in some records, though it may be avoided because of confusion risk.",
-      "replacementSuggestion": "morphine sulfate",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "chemistry",
-        "academia",
-        "pharmacology",
-        "opioids"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "toxicology",
-        "pharmacology"
-      ]
-    },
-    {
-      "term": "BARB",
-      "aliases": [
-        "BARB",
-        "Barbiturates"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "barbiturate drug class shorthand",
-      "shortExplanation": "A shorthand label for barbiturates in forensic or toxicology contexts.",
-      "replacementSuggestion": "barbiturate drug class",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "chemistry",
-        "academia",
-        "toxicology",
-        "classification"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics",
-        "toxicology"
-      ]
-    },
-    {
-      "term": "SWOT",
-      "aliases": [
-        "SWOT",
-        "Strengths Weaknesses Opportunities Threats"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "framework for assessing strategic position",
-      "shortExplanation": "A strategic analysis framework looking at strengths, weaknesses, opportunities, and threats.",
-      "replacementSuggestion": "strategic assessment framework",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "political-science",
-        "academia",
-        "policy-analysis",
-        "methods"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "policy"
-      ]
-    },
-    {
-      "term": "HQRP",
-      "aliases": [
-        "HQRP",
-        "Hospice Quality Reporting Program"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "CMS hospice quality reporting program",
-      "shortExplanation": "A US hospice quality reporting program tied to regulatory requirements.",
-      "replacementSuggestion": "hospice quality reporting program",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "policy",
-        "billing"
-      ],
-      "contexts": [
-        "hospice",
-        "administration",
-        "quality-reporting"
-      ]
-    },
-    {
-      "term": "LUPA",
-      "aliases": [
-        "LUPA",
-        "Low Utilization Payment Adjustment"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "billing adjustment for low hospice visit use",
-      "shortExplanation": "A Medicare payment adjustment triggered when hospice service use falls below set thresholds.",
-      "replacementSuggestion": "low utilization payment adjustment",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "hospice",
-        "us",
-        "billing"
-      ],
-      "contexts": [
-        "hospice",
-        "administration",
-        "billing"
       ]
     },
     {
@@ -16023,96 +11814,6 @@ export const glossaryData = {
         "palliative-care",
         "hospice",
         "service-development"
-      ]
-    },
-    {
-      "term": "POC",
-      "aliases": [
-        "POC",
-        "Post Office Counter"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "customer service counter in a post office",
-      "shortExplanation": "A public-facing service counter inside a post office.",
-      "replacementSuggestion": "post office counter",
-      "ambiguous": true,
-      "priority": 5,
-      "tags": [
-        "postal",
-        "uk",
-        "customer-service"
-      ],
-      "contexts": [
-        "postal",
-        "uk"
-      ]
-    },
-    {
-      "term": "5PL",
-      "aliases": [
-        "5PL",
-        "Fifth-Party Logistics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "digitally focused end-to-end logistics coordination",
-      "shortExplanation": "A newer logistics model focused on e-commerce, digital platforms, and full supply-chain visibility.",
-      "replacementSuggestion": "digital logistics coordinator",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "logistics",
-        "ecommerce",
-        "supply-chain"
-      ],
-      "contexts": [
-        "logistics",
-        "supply-chain"
-      ]
-    },
-    {
-      "term": "1PL",
-      "aliases": [
-        "1PL",
-        "First-Party Logistics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "company handling its own logistics",
-      "shortExplanation": "A model where the business manages its own logistics internally instead of outsourcing.",
-      "replacementSuggestion": "in-house logistics",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "logistics",
-        "operations"
-      ],
-      "contexts": [
-        "logistics",
-        "supply-chain"
-      ]
-    },
-    {
-      "term": "2PL",
-      "aliases": [
-        "2PL",
-        "Second-Party Logistics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "carrier handling transport only",
-      "shortExplanation": "An asset-based logistics provider focused mainly on transportation, such as a trucking company or shipping line.",
-      "replacementSuggestion": "transport-only provider",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "logistics",
-        "transport"
-      ],
-      "contexts": [
-        "logistics",
-        "transportation"
       ]
     },
     {
@@ -16188,131 +11889,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "off",
-      "aliases": [
-        "off",
-        "patient's off"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "seems unwell or deteriorating",
-      "shortExplanation": "Informal shorthand meaning the patient seems unstable, different from baseline, or worsening.",
-      "replacementSuggestion": "seems to be deteriorating",
-      "ambiguous": true,
-      "priority": 5,
-      "tags": [
-        "healthcare",
-        "us",
-        "slang"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "informal"
-      ]
-    },
-    {
-      "term": "SYM",
-      "aliases": [
-        "SYM",
-        "Super Yang-Mills"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "supersymmetric gauge theory",
-      "shortExplanation": "A class of supersymmetric gauge theories often used in high-energy theoretical physics.",
-      "replacementSuggestion": "supersymmetric gauge theory",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "physics",
-        "academia",
-        "theory",
-        "particle-physics"
-      ],
-      "contexts": [
-        "physics",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "NRT",
-      "aliases": [
-        "NRT",
-        "Neorealism",
-        "Structural Realism"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "realist theory focusing on the structure of the international system",
-      "shortExplanation": "A version of realist theory emphasizing how the structure of the international system shapes state behaviour.",
-      "replacementSuggestion": "neorealist theory",
-      "ambiguous": false,
-      "priority": 5,
-      "tags": [
-        "political-science",
-        "academia",
-        "international-relations",
-        "theory"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "research"
-      ]
-    },
-    {
-      "term": "EPS",
-      "aliases": [
-        "EPS",
-        "European Political Science"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "journal on the political science profession and teaching",
-      "shortExplanation": "A journal focused on the discipline, profession, and teaching of political science in Europe.",
-      "replacementSuggestion": "European Political Science journal",
-      "ambiguous": true,
-      "priority": 5,
-      "tags": [
-        "political-science",
-        "academia",
-        "journals",
-        "publishing"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "publishing"
-      ]
-    },
-    {
-      "term": "HIS",
-      "aliases": [
-        "HIS",
-        "Hospice Item Set"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "hospice quality data collection set",
-      "shortExplanation": "A standardized data collection set used in US hospice quality reporting.",
-      "replacementSuggestion": "hospice data collection set",
-      "ambiguous": true,
-      "priority": 5,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "quality-reporting"
-      ],
-      "contexts": [
-        "hospice",
-        "administration",
-        "quality-reporting"
-      ]
-    },
-    {
       "term": "MPC",
       "aliases": [
         "MPC",
@@ -16359,98 +11935,6 @@ export const glossaryData = {
         "medicine",
         "nhs",
         "ward-notes"
-      ]
-    },
-    {
-      "term": "PS",
-      "aliases": [
-        "PS",
-        "PS: Political Science & Politics"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "political science journal, though the acronym can be context-sensitive",
-      "shortExplanation": "A political science journal published by APSA, though the letters PS can also mean other things in different contexts.",
-      "replacementSuggestion": "PS Political Science & Politics journal",
-      "ambiguous": true,
-      "priority": 5,
-      "tags": [
-        "political-science",
-        "academia",
-        "publishing",
-        "journals"
-      ],
-      "contexts": [
-        "political-science",
-        "academia",
-        "publishing"
-      ]
-    },
-    {
-      "term": "advance deposit account",
-      "aliases": [
-        "advance deposit account"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "prepaid postage account for mailers",
-      "shortExplanation": "A prepaid funds account used by bulk mailers to pay postage and related fees.",
-      "replacementSuggestion": "prepaid postage account",
-      "ambiguous": false,
-      "priority": 4,
-      "tags": [
-        "postal",
-        "us",
-        "payment"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "frequent flyer",
-      "aliases": [
-        "frequent flyer"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "patient with repeated admissions or visits",
-      "shortExplanation": "Informal slang for a patient who has frequent hospital or emergency visits.",
-      "replacementSuggestion": "patient with frequent visits",
-      "ambiguous": false,
-      "priority": 4,
-      "tags": [
-        "healthcare",
-        "us",
-        "slang"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "informal"
-      ]
-    },
-    {
-      "term": "attachment",
-      "aliases": [
-        "attachment"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "extra item fixed to a main mailpiece",
-      "shortExplanation": "An item attached to a main mailpiece, often for advertising or added messaging.",
-      "replacementSuggestion": "attached mail item",
-      "ambiguous": true,
-      "priority": 4,
-      "tags": [
-        "postal",
-        "us",
-        "mail-design"
-      ],
-      "contexts": [
-        "postal",
-        "us"
       ]
     },
     {
@@ -16527,54 +12011,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "AAHPM",
-      "aliases": [
-        "AAHPM",
-        "American Academy of Hospice and Palliative Medicine"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "US professional palliative medicine organization",
-      "shortExplanation": "A US professional organization for hospice and palliative medicine clinicians.",
-      "replacementSuggestion": "American Academy of Hospice and Palliative Medicine",
-      "ambiguous": false,
-      "priority": 4,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "organizations"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "policy"
-      ]
-    },
-    {
-      "term": "PMOD",
-      "aliases": [
-        "PMOD",
-        "Priority Mail Open and Distribute"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "USPS service for sending mail to be entered deeper in the network",
-      "shortExplanation": "A USPS service that moves mail to a destination facility for later distribution.",
-      "replacementSuggestion": "priority redistribution service",
-      "ambiguous": false,
-      "priority": 4,
-      "tags": [
-        "postal",
-        "us",
-        "services"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
       "term": "BAME",
       "aliases": [
         "BAME",
@@ -16598,101 +12034,6 @@ export const glossaryData = {
         "mental-health",
         "nhs",
         "policy"
-      ]
-    },
-    {
-      "term": "HPNA",
-      "aliases": [
-        "HPNA",
-        "Hospice and Palliative Nurses Association"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "US hospice and palliative nursing organization",
-      "shortExplanation": "A US professional organization for nurses in hospice and palliative care.",
-      "replacementSuggestion": "Hospice and Palliative Nurses Association",
-      "ambiguous": false,
-      "priority": 4,
-      "tags": [
-        "hospice",
-        "palliative-care",
-        "us",
-        "organizations"
-      ],
-      "contexts": [
-        "hospice",
-        "palliative-care",
-        "policy"
-      ]
-    },
-    {
-      "term": "ADM",
-      "aliases": [
-        "ADM",
-        "Area Delivery Manager"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "manager overseeing delivery operations",
-      "shortExplanation": "A supervisory role responsible for overseeing postal delivery operations in an area.",
-      "replacementSuggestion": "delivery area manager",
-      "ambiguous": false,
-      "priority": 4,
-      "tags": [
-        "postal",
-        "uk",
-        "management"
-      ],
-      "contexts": [
-        "postal",
-        "uk"
-      ]
-    },
-    {
-      "term": "ASR",
-      "aliases": [
-        "ASR",
-        "Area Safety Rep"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "regional safety representative",
-      "shortExplanation": "A safety representative working across a postal region.",
-      "replacementSuggestion": "regional safety representative",
-      "ambiguous": false,
-      "priority": 4,
-      "tags": [
-        "postal",
-        "uk",
-        "safety"
-      ],
-      "contexts": [
-        "postal",
-        "uk"
-      ]
-    },
-    {
-      "term": "ISC",
-      "aliases": [
-        "ISC",
-        "Information Service Center",
-        "International Service Center"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "USPS information or international service centre term",
-      "shortExplanation": "A USPS abbreviation that can refer to an information centre or an international service centre depending on context.",
-      "replacementSuggestion": "postal service centre term",
-      "ambiguous": true,
-      "priority": 4,
-      "tags": [
-        "postal",
-        "us",
-        "usps"
-      ],
-      "contexts": [
-        "postal",
-        "us"
       ]
     },
     {
@@ -16745,30 +12086,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "hit",
-      "aliases": [
-        "hit",
-        "we got a hit"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "new patient arrival or admission",
-      "shortExplanation": "Informal shorthand meaning a new patient or case has arrived, often in the emergency department.",
-      "replacementSuggestion": "new admission or arrival",
-      "ambiguous": true,
-      "priority": 4,
-      "tags": [
-        "healthcare",
-        "us",
-        "slang"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "informal"
-      ]
-    },
-    {
       "term": "LCP",
       "aliases": [
         "LCP",
@@ -16790,171 +12107,6 @@ export const glossaryData = {
         "palliative-care",
         "policy",
         "historical"
-      ]
-    },
-    {
-      "term": "circling the drain",
-      "aliases": [
-        "circling the drain"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "very close to death",
-      "shortExplanation": "Dark humor slang meaning a patient is critically ill and may be near death.",
-      "replacementSuggestion": "critically ill and near death",
-      "ambiguous": false,
-      "priority": 3,
-      "tags": [
-        "healthcare",
-        "us",
-        "slang",
-        "dark-humor"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "informal"
-      ]
-    },
-    {
-      "term": "TIGER/ZIP+4",
-      "aliases": [
-        "TIGER/ZIP+4",
-        "Topological Integrated Geographic Encoding and Referencing / ZIP+4"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "US address and mapping system term",
-      "shortExplanation": "A US addressing and geographic reference system used for location and routing data.",
-      "replacementSuggestion": "address mapping system",
-      "ambiguous": false,
-      "priority": 3,
-      "tags": [
-        "postal",
-        "us",
-        "addressing",
-        "mapping"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "train wreck",
-      "aliases": [
-        "train wreck"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "very medically complex patient",
-      "shortExplanation": "Informal slang for a patient with many severe or complicated medical issues.",
-      "replacementSuggestion": "very medically complex patient",
-      "ambiguous": false,
-      "priority": 3,
-      "tags": [
-        "healthcare",
-        "us",
-        "slang"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "informal"
-      ]
-    },
-    {
-      "term": "aerogramme",
-      "aliases": [
-        "aerogramme",
-        "aerogram"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "lightweight foldable airmail letter sheet",
-      "shortExplanation": "A thin foldable letter form designed for airmail, now mostly historical or obsolete.",
-      "replacementSuggestion": "lightweight airmail letter sheet",
-      "ambiguous": false,
-      "priority": 3,
-      "tags": [
-        "postal",
-        "uk",
-        "historical"
-      ],
-      "contexts": [
-        "postal",
-        "uk"
-      ]
-    },
-    {
-      "term": "air sack",
-      "aliases": [
-        "air sack",
-        "air tray"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "light-load mail container",
-      "shortExplanation": "An informal term for a lightly filled mail container used in transport.",
-      "replacementSuggestion": "light mail container",
-      "ambiguous": false,
-      "priority": 3,
-      "tags": [
-        "postal",
-        "us",
-        "informal",
-        "transport"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "MO-SB",
-      "aliases": [
-        "MO-SB",
-        "Money Order Savings Bank office"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "post office handling money orders and savings services",
-      "shortExplanation": "A historical or hybrid post office type that handled money orders and savings functions.",
-      "replacementSuggestion": "money order and savings office",
-      "ambiguous": false,
-      "priority": 3,
-      "tags": [
-        "postal",
-        "uk",
-        "historical"
-      ],
-      "contexts": [
-        "postal",
-        "uk"
-      ]
-    },
-    {
-      "term": "flush",
-      "aliases": [
-        "flush",
-        "labs flush"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "normal or fine",
-      "shortExplanation": "Informal shorthand meaning something looks okay or normal.",
-      "replacementSuggestion": "looks normal",
-      "ambiguous": true,
-      "priority": 3,
-      "tags": [
-        "healthcare",
-        "us",
-        "slang"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "informal"
       ]
     },
     {
@@ -16984,31 +12136,6 @@ export const glossaryData = {
       ]
     },
     {
-      "term": "COCA",
-      "aliases": [
-        "COCA",
-        "cocaine shorthand"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "older shorthand for cocaine",
-      "shortExplanation": "An older or less common shorthand for cocaine sometimes encountered in legacy forensic notes.",
-      "replacementSuggestion": "cocaine shorthand",
-      "ambiguous": false,
-      "priority": 3,
-      "tags": [
-        "chemistry",
-        "academia",
-        "forensic-chemistry",
-        "legacy-usage"
-      ],
-      "contexts": [
-        "chemistry",
-        "academia",
-        "forensics"
-      ]
-    },
-    {
       "term": "BHOC",
       "aliases": [
         "BHOC",
@@ -17030,127 +12157,6 @@ export const glossaryData = {
         "oncology",
         "administration",
         "local-services"
-      ]
-    },
-    {
-      "term": "AES",
-      "aliases": [
-        "AES",
-        "Address Enhancement Services",
-        "Automated Enrollment System"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "USPS acronym used for addressing or enrolment systems",
-      "shortExplanation": "A USPS abbreviation that can refer to Address Enhancement Services or Automated Enrollment System depending on context.",
-      "replacementSuggestion": "USPS addressing system term",
-      "ambiguous": true,
-      "priority": 3,
-      "tags": [
-        "postal",
-        "us",
-        "usps"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "AMS",
-      "aliases": [
-        "AMS",
-        "Address Management Services",
-        "Address Management System",
-        "Alternate Mailing System"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "USPS addressing or mailing system term",
-      "shortExplanation": "A USPS abbreviation used for several address or mailing-related systems.",
-      "replacementSuggestion": "USPS address management term",
-      "ambiguous": true,
-      "priority": 3,
-      "tags": [
-        "postal",
-        "us",
-        "usps"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "ASF",
-      "aliases": [
-        "ASF",
-        "Administrative Support Facility",
-        "Auxiliary Service Facility"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "USPS support facility term",
-      "shortExplanation": "A USPS abbreviation for a support or auxiliary facility.",
-      "replacementSuggestion": "postal support facility",
-      "ambiguous": true,
-      "priority": 3,
-      "tags": [
-        "postal",
-        "us",
-        "usps"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "CDS",
-      "aliases": [
-        "CDS",
-        "Computerized Delivery Sequence",
-        "Contract Delivery Service"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "USPS delivery sequence or contract delivery term",
-      "shortExplanation": "A USPS abbreviation that can refer to delivery sequence systems or contracted delivery service.",
-      "replacementSuggestion": "postal delivery service term",
-      "ambiguous": true,
-      "priority": 3,
-      "tags": [
-        "postal",
-        "us",
-        "usps"
-      ],
-      "contexts": [
-        "postal",
-        "us"
-      ]
-    },
-    {
-      "term": "CPP",
-      "aliases": [
-        "CPP",
-        "Centralized Postage Payment",
-        "Commercial Plus price"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "USPS payment or pricing term",
-      "shortExplanation": "A USPS abbreviation used for postage payment or commercial pricing programmes.",
-      "replacementSuggestion": "postal payment term",
-      "ambiguous": true,
-      "priority": 3,
-      "tags": [
-        "postal",
-        "us",
-        "usps"
-      ],
-      "contexts": [
-        "postal",
-        "us"
       ]
     },
     {
@@ -17176,30 +12182,6 @@ export const glossaryData = {
         "palliative-care",
         "administration",
         "regional-services"
-      ]
-    },
-    {
-      "term": "gomer",
-      "aliases": [
-        "gomer"
-      ],
-      "category": "general",
-      "domain": "general",
-      "tinyExplanation": "derogatory slang for a difficult or frequently admitted patient",
-      "shortExplanation": "A derogatory slang term historically used for a patient seen as chronically unwell or repeatedly admitted. Best treated as offensive slang, not neutral terminology.",
-      "replacementSuggestion": "derogatory slang term",
-      "ambiguous": false,
-      "priority": 2,
-      "tags": [
-        "healthcare",
-        "us",
-        "slang",
-        "offensive"
-      ],
-      "contexts": [
-        "medicine",
-        "us-hospital",
-        "informal"
       ]
     },
     {
@@ -18212,6 +13194,38 @@ export const glossaryData = {
       "tinyExplanation": "smallest version worth launching",
       "shortExplanation": "The simplest version of a product that is useful enough to test with real users.",
       "replacementSuggestion": "first usable version",
+      "ambiguous": false,
+      "priority": 0,
+      "tags": [],
+      "contexts": []
+    },
+    {
+      "term": "SLA",
+      "aliases": [
+        "SLA",
+        "service level agreement"
+      ],
+      "category": "workplace",
+      "domain": "workplace",
+      "tinyExplanation": "promised service standard",
+      "shortExplanation": "A formal agreement about expected service quality, uptime, or response times.",
+      "replacementSuggestion": "service promise",
+      "ambiguous": false,
+      "priority": 0,
+      "tags": [],
+      "contexts": []
+    },
+    {
+      "term": "KPI",
+      "aliases": [
+        "KPI",
+        "key performance indicator"
+      ],
+      "category": "workplace",
+      "domain": "workplace",
+      "tinyExplanation": "number used to judge performance",
+      "shortExplanation": "A metric chosen to measure progress or success.",
+      "replacementSuggestion": "success metric",
       "ambiguous": false,
       "priority": 0,
       "tags": [],

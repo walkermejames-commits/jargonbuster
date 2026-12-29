@@ -252,7 +252,7 @@ export const legalDictionary = {
     },
     {
       term: "tenancy",
-      aliases: ["tenancy agreement"],
+      aliases: [],
       tiny: "the legal arrangement for renting a property",
       short: "The legal agreement allowing someone to rent and live in a property.",
       replaceWith: "rental agreement",

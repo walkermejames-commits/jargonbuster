@@ -1,0 +1,219 @@
+OVERALL 127/127 = 100.0%
+benefits: 21/21 (100%) letters=3 detections=22
+council: 13/13 (100%) letters=2 detections=13
+housing: 19/19 (100%) letters=3 detections=24
+debt: 17/17 (100%) letters=3 detections=19
+medical: 12/12 (100%) letters=2 detections=16
+mental health: 7/7 (100%) letters=1 detections=6
+legal: 13/13 (100%) letters=2 detections=15
+employment: 13/13 (100%) letters=2 detections=15
+police: 12/12 (100%) letters=2 detections=13
+
+PER LETTER
+dwp-uc-sanction [benefits] 7/7 missed=[] missedAcronyms=[]
+dwp-pip-decision [benefits] 8/8 missed=[] missedAcronyms=[]
+dwp-esa-wca [benefits] 6/6 missed=[] missedAcronyms=[]
+council-tax-arrears [council] 7/7 missed=[] missedAcronyms=[]
+council-housing-benefit-overpayment [council] 6/6 missed=[] missedAcronyms=[]
+housing-section21 [housing] 6/6 missed=[] missedAcronyms=[]
+housing-arrears-nosp [housing] 7/7 missed=[] missedAcronyms=[]
+housing-disrepair [housing] 6/6 missed=[] missedAcronyms=[]
+debt-default-notice [debt] 6/6 missed=[] missedAcronyms=[]
+debt-bailiff-visit [debt] 6/6 missed=[] missedAcronyms=[]
+debt-breathing-space [debt] 5/5 missed=[] missedAcronyms=[]
+nhs-referral [medical] 6/6 missed=[] missedAcronyms=[]
+nhs-discharge [medical] 6/6 missed=[] missedAcronyms=[]
+nhs-mental-health-section [mental health] 7/7 missed=[] missedAcronyms=[]
+court-claim-form [legal] 6/6 missed=[] missedAcronyms=[]
+court-summons-magistrates [legal] 7/7 missed=[] missedAcronyms=[]
+employment-disciplinary [employment] 7/7 missed=[] missedAcronyms=[]
+employment-redundancy [employment] 6/6 missed=[] missedAcronyms=[]
+police-bail [police] 6/6 missed=[] missedAcronyms=[]
+police-victim-update [police] 6/6 missed=[] missedAcronyms=[]
+
+MISSED TERM FREQUENCY
+
+DETECTIONS DETAIL (for misleading-explanation review)
+
+## dwp-uc-sanction
+- "sanction" -> sanction [benefits/medium] benefit payment reduced or stopped for a period
+- "Universal Credit" -> Universal Credit [benefits/medium] the main benefit for people on a low income or out of work
+- "claimant commitment" -> claimant commitment [benefits/medium] benefit agreement about what you are expected to do
+- "mandatory reconsideration" -> mandatory reconsideration [benefits/medium] ask DWP to look again at a benefit decision
+- "work coach" -> work coach [benefits/medium] the DWP person who agrees your benefit activities with you
+- "assessment period" -> assessment period [benefits/medium] the monthly period used to work out your Universal Credit
+- "hardship payment" -> hardship payment [benefits/medium] emergency money if a sanction leaves you unable to pay for essentials
+
+## dwp-pip-decision
+- "Personal Independence Payment" -> Personal Independence Payment [benefits/medium] benefit for people with a long-term health condition or disability
+- "PIP" -> Personal Independence Payment [benefits/medium] benefit for people with a long-term health condition or disability
+- "daily living component" -> daily living component [benefits/medium] the PIP part for everyday tasks
+- "mobility component" -> mobility component [benefits/medium] the PIP part for getting around
+- "descriptors" -> descriptor [benefits/medium] one of the activities DWP scores in a benefit assessment
+- "assessment" -> assessment [benefits/medium] a check DWP uses to decide about your benefit
+- "mandatory reconsideration" -> mandatory reconsideration [benefits/high] ask DWP to look again at a benefit decision
+- "appeal" -> appeal [legal/medium] ask an independent tribunal or court to change a decision
+- "independent tribunal" -> tribunal [legal/high] an independent panel that decides appeals
+
+## dwp-esa-wca
+- "Work Capability Assessment" -> Work Capability Assessment [benefits/medium] assessment of how your health affects your ability to work
+- "limited capability for work" -> limited capability for work [benefits/medium] DWP accepts your health limits your ability to work
+- "support group" -> support group [benefits/medium] group for people not expected to work or prepare for work
+- "Employment and Support Allowance" -> Employment and Support Allowance [benefits/medium] benefit for people who cannot work because of illness or disability
+- "fit notes" -> fit note [benefits/high] note from a doctor saying you are not fit for work, or may be with changes
+- "mandatory reconsideration" -> mandatory reconsideration [benefits/medium] ask DWP to look again at a benefit decision
+
+## council-tax-arrears
+- "council tax arrears" -> council tax arrears [council/high] council tax that is overdue
+- "magistrates' court" -> magistrates' court [legal/high] the court that deals with most criminal cases first
+- "liability order" -> liability order [council/medium] court confirmation that council tax is owed
+- "summons" -> summons [legal/high] official order to attend court
+- "liability order" -> liability order [council/medium] court confirmation that council tax is owed
+- "enforcement agent" -> enforcement agent [debt/medium] person authorised to collect certain debts
+- "attachment of earnings" -> attachment of earnings [council/medium] money taken from your wages to pay a debt
+
+## council-housing-benefit-overpayment
+- "Housing Benefit" -> Housing Benefit [council/high] benefit that helps pay rent
+- "change of circumstances" -> change of circumstances [benefits/medium] a change in your life that may affect your benefit
+- "overpayment" -> overpayment [benefits/medium] money paid to you by mistake that they want back
+- "recovery" -> recovery [debt/medium] collecting money they say you owe
+- "appeal" -> appeal [legal/medium] ask an independent tribunal or court to change a decision
+- "discretionary housing payment" -> discretionary housing payment [council/high] extra council money that may help with rent
+
+## housing-section21
+- "Tenant" -> tenant [housing/high] the person renting the property
+- "Section 21" -> Section 21 notice [housing/high] notice that a landlord may use to start ending a tenancy
+- "assured shorthold tenancy" -> assured shorthold tenancy [housing/high] the most common type of private rented tenancy
+- "notice to quit" -> notice to quit [housing/high] notice telling a tenant the landlord wants the tenancy to end
+- "tenancy agreement" -> tenancy agreement [housing/high] the contract between tenant and landlord
+- "possession proceedings" -> possession proceedings [housing/high] court process about whether someone must leave a home
+- "deposit" -> deposit [housing/medium] money held as protection against damage or unpaid rent
+
+## housing-arrears-nosp
+- "rent arrears" -> rent arrears [housing/medium] rent that is overdue
+- "Notice of Seeking Possession" -> Notice of Seeking Possession [housing/high] formal warning that a landlord may ask the court to end your tenancy
+- "Section 8" -> Section 8 notice [housing/high] landlord notice relying on a legal ground to end a tenancy
+- "Ground 8" -> Ground 8 [housing/high] a legal ground based on serious rent arrears
+- "arrears" -> arrears [housing/high] money that should already have been paid but has not been paid
+- "possession order" -> possession order [housing/high] court order saying a landlord can take back a property
+- "suspended possession order" -> suspended possession order [housing/medium] court order that lets you stay if you keep to payment terms
+- "arrears" -> rent arrears [housing/medium] rent that is overdue
+- "tenancy" -> tenancy [housing/high] the legal arrangement for renting a property
+
+## housing-disrepair
+- "Housing Association" -> housing association [housing/high] a not-for-profit landlord providing social housing
+- "disrepair" -> disrepair [housing/high] damage or faults in a rented home that need fixing
+- "damp and mould" -> damp and mould [housing/high] moisture and mould growth in a home, which can affect health
+- "landlord" -> landlord [housing/high] the owner or provider of the rented property
+- "repairing obligation" -> repairing obligation [housing/high] the landlord's legal duty to carry out certain repairs
+- "tenancy agreement" -> tenancy agreement [housing/high] the contract between tenant and landlord
+- "environmental health" -> environmental health [council/high] council team that deals with unsafe housing and health risks
+- "Housing Ombudsman" -> Housing Ombudsman [housing/high] independent service for complaints about social landlords
+
+## debt-default-notice
+- "default notice" -> default notice [debt/high] formal warning that a credit agreement is behind
+- "Consumer Credit Act" -> Consumer Credit Act [debt/medium] the law that protects people who borrow money
+- "arrears" -> arrears [housing/medium] money that should already have been paid but has not been paid
+- "terminate your agreement" -> termination [debt/medium] ending an agreement
+- "termination" -> termination [debt/medium] ending an agreement
+- "default" -> default [debt/medium] falling behind on a credit agreement so it is recorded as broken
+- "credit reference agencies" -> credit reference agency [debt/medium] company that holds records of borrowing and repayments
+
+## debt-bailiff-visit
+- "enforcement" -> enforcement [debt/medium] taking steps to make someone obey a court order or pay
+- "bailiffs" -> enforcement agent [debt/medium] person authorised to collect certain debts
+- "Notice of Enforcement" -> Notice of Enforcement [debt/medium] formal warning before bailiffs can visit
+- "controlled goods agreement" -> controlled goods agreement [debt/medium] agreement where bailiffs list goods but leave them while you pay
+- "county court judgment" -> CCJ [debt/medium] a county court order saying someone owes money
+- "CCJ" -> CCJ [debt/medium] a county court order saying someone owes money
+
+## debt-breathing-space
+- "debt adviser" -> debt advice [debt/high] free help to deal with debts
+- "Breathing Space" -> Breathing Space [debt/high] 60 days where most creditors must pause enforcement and freeze interest
+- "Debt Respite Scheme" -> Debt Respite Scheme [debt/high] the official name for Breathing Space
+- "creditors" -> creditor [debt/high] a person or company you owe money to
+- "enforcement" -> enforcement [debt/high] taking steps to make someone obey a court order or pay
+- "debt advice" -> debt advice [debt/high] free help to deal with debts
+
+## nhs-referral
+- "GP" -> GP [medical/high] your local doctor
+- "referral" -> referral [medical/medium] being sent to another service or specialist
+- "referral" -> referral [medical/medium] being sent to another service or specialist
+- "triaged" -> triage [medical/medium] sorting patients by how urgent their need is
+- "consultant" -> consultant [medical/medium] a senior specialist doctor
+- "outpatient" -> outpatient [medical/medium] hospital appointment without staying overnight
+- "waiting list" -> waiting list [medical/medium] the list of people waiting for treatment or an appointment
+- "GP" -> GP [medical/high] your local doctor
+- "NHS" -> NHS [medical/high] the National Health Service
+
+## nhs-discharge
+- "discharged" -> discharge [medical/medium] leaving hospital after treatment
+- "diagnosis" -> diagnosis [medical/medium] the medical name for what is wrong
+- "discharge summary" -> discharge [medical/medium] leaving hospital after treatment
+- "prescription" -> prescription [medical/medium] authorisation for medicine from a pharmacy
+- "dosage" -> dosage [medical/medium] how much medicine to take and how often
+- "follow-up appointment" -> follow-up [medical/medium] a later check after treatment
+- "contraindication" -> contraindication [medical/medium] a reason a treatment or medicine may not be safe for you
+
+## nhs-mental-health-section
+- "detained" -> detained [mental health/medium] kept in hospital under the Mental Health Act
+- "Section 2 of the Mental Health Act" -> Section 2 [mental health/medium] detention in hospital for assessment under the Mental Health Act
+- "Approved Mental Health Professional" -> Approved Mental Health Professional [mental health/high] professional who can apply for someone to be detained for assessment
+- "nearest relative" -> nearest relative [mental health/high] a family member with specific rights under the Mental Health Act
+- "appeal to a tribunal" -> appeal [legal/medium] ask an independent tribunal or court to change a decision
+- "independent advocate" -> advocate [mental health/medium] someone who helps you understand your rights and speak up
+
+## court-claim-form
+- "County Court" -> county court [legal/high] the court that deals with most civil money claims
+- "claim form" -> claim form [legal/high] the court document that starts a civil claim
+- "particulars of claim" -> particulars of claim [legal/high] the details of what the claimant says happened and what they want
+- "acknowledgment of service" -> acknowledgment of service [legal/medium] form telling the court you received a claim and what you intend to do
+- "defence" -> defence [legal/medium] your formal response explaining why a claim should not succeed
+- "claimant" -> claimant [legal/medium] the person bringing a claim, or claiming a benefit
+- "default judgment" -> default judgment [legal/medium] court decision against you because you did not respond in time
+
+## court-summons-magistrates
+- "summoned" -> summons [legal/high] official order to attend court
+- "magistrates' court" -> magistrates' court [legal/high] the court that deals with most criminal cases first
+- "enter a plea" -> plea [legal/high] your formal answer in court: guilty or not guilty
+- "guilty" -> guilty [legal/medium] admitting, or being found to have committed, an offence
+- "not guilty" -> not guilty [legal/high] denying an offence, so the case must be proved
+- "legal aid" -> legal aid [legal/high] public money that may help pay for legal advice or representation
+- "duty solicitor" -> duty solicitor [legal/high] free solicitor available at court or the police station
+- "summons" -> summons [legal/high] official order to attend court
+
+## employment-disciplinary
+- "disciplinary hearing" -> disciplinary hearing [employment/high] formal work meeting about alleged conduct or performance issues
+- "gross misconduct" -> gross misconduct [employment/medium] very serious wrongdoing at work that can lead to dismissal without notice
+- "suspension on full pay" -> suspension [employment/medium] being told not to come to work while something is investigated
+- "right to be accompanied" -> right to be accompanied [employment/medium] the right to bring a union rep or colleague to certain meetings
+- "union representative" -> trade union [employment/medium] organisation that represents workers
+- "dismissal" -> dismissal [employment/medium] being sacked from your job
+- "appeal" -> appeal [legal/medium] ask an independent tribunal or court to change a decision
+- "Acas" -> Acas [employment/medium] the independent service for workplace advice and conciliation
+
+## employment-redundancy
+- "redundancy" -> redundancy [employment/medium] losing your job because the role is no longer needed
+- "consultation period" -> consultation [employment/medium] discussions with staff before changes such as redundancies
+- "redundancy" -> redundancy [employment/medium] losing your job because the role is no longer needed
+- "notice period" -> notice period [employment/medium] the warning time required before a job or tenancy ends
+- "statutory redundancy pay" -> statutory redundancy pay [employment/medium] the minimum redundancy payment set by law
+- "settlement agreement" -> settlement agreement [employment/medium] legal agreement to end employment or settle a dispute, usually for a payment
+- "Acas" -> Acas [employment/medium] the independent service for workplace advice and conciliation
+
+## police-bail
+- "arrested" -> arrested [police/medium] taken into police custody on suspicion of an offence
+- "taken into custody" -> custody [police/medium] being held by the police
+- "caution" -> caution [police/medium] formal police warning, or the warning given before questioning
+- "released under investigation" -> released under investigation [police/high] allowed to leave while police continue enquiries
+- "police bail" -> police bail [police/high] release from custody with conditions and a return date
+- "charged" -> charged [police/medium] formally accused of an offence, usually leading to court
+- "solicitor" -> solicitor [legal/high] a qualified lawyer who advises and represents people
+
+## police-victim-update
+- "crime reference number" -> crime reference number [police/medium] the police reference for a reported crime
+- "investigation" -> investigation [police/medium] police enquiries into a reported crime
+- "victim" -> victim [police/medium] the person harmed by a crime
+- "Crown Prosecution Service" -> Crown Prosecution Service [police/medium] the service that decides whether to charge and prosecutes criminal cases
+- "CPS" -> Crown Prosecution Service [police/medium] the service that decides whether to charge and prosecutes criminal cases
+- "charge" -> charged [police/medium] formally accused of an offence, usually leading to court
