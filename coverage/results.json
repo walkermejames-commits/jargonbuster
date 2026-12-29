@@ -1219,5 +1219,304 @@
    }
   ],
   "rewrite": "Dear Ms Example, Thank you for reporting this crime. Your police reference number for the crime (crime reference number) is at the top of this letter. The police enquiries (investigation) is ongoing and, as the person harmed by the crime (victim), you will be updated every 28 days. If a suspect is identified, the file may be sent to the the prosecution service (Crown Prosecution Service) (the prosecution service) to decide whether to formally accused of an offence (charge)."
+ },
+ {
+  "id": "hmrc-tax-credits-overpayment",
+  "domain": "benefits",
+  "expected": 7,
+  "caught": 6,
+  "missed": [
+   "penalty"
+  ],
+  "missedAcr": [
+   "HM"
+  ],
+  "detections": [
+   {
+    "m": "HM Revenue and Customs",
+    "canon": "HM Revenue and Customs",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "the government department for tax"
+   },
+   {
+    "m": "HMRC",
+    "canon": "HM Revenue and Customs",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "the government department for tax"
+   },
+   {
+    "m": "tax credits",
+    "canon": "tax credits",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "older payments to help with living costs and children"
+   },
+   {
+    "m": "overpayment",
+    "canon": "overpayment",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "money paid to you by mistake that they want back"
+   },
+   {
+    "m": "Child Benefit",
+    "canon": "Child Benefit",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "money to help with the cost of raising a child"
+   },
+   {
+    "m": "Assessment",
+    "canon": "assessment",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "a check DWP uses to decide about your benefit"
+   },
+   {
+    "m": "appeal",
+    "canon": "appeal",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "ask an independent tribunal or court to change a decision"
+   }
+  ],
+  "rewrite": "Dear Ms Example, the tax department (HM Revenue and Customs) (the tax department) has checked your older payments to help with living costs (tax credits) claim and found an money paid by mistake that they want back (overpayment) because your income changed. We will recover this from future payments. Your money to help raise a child (Child Benefit) is not affected. If you complete a Self a check to decide about your benefit (Assessment) tax return, tell us about the change there too. A penalty may apply if information was given late. You have the right to ask an independent tribunal or court to change the decision (appeal) this decision."
+ },
+ {
+  "id": "school-exclusion",
+  "domain": "legal",
+  "expected": 7,
+  "caught": 7,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "fixed period exclusion",
+    "canon": "fixed period exclusion",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "sent home from school for a set number of days"
+   },
+   {
+    "m": "permanent exclusion",
+    "canon": "permanent exclusion",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "expelled from school for good"
+   },
+   {
+    "m": "governing board",
+    "canon": "governing board",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "the group that oversees a school"
+   },
+   {
+    "m": "permanent exclusion",
+    "canon": "permanent exclusion",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "expelled from school for good"
+   },
+   {
+    "m": "independent review panel",
+    "canon": "independent review panel",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "an independent group that checks a school exclusion decision"
+   },
+   {
+    "m": "pupil referral unit",
+    "canon": "pupil referral unit",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "a school for pupils who cannot attend mainstream school"
+   },
+   {
+    "m": "safeguarding",
+    "canon": "safeguarding",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "keeping children and vulnerable people safe from harm"
+   }
+  ],
+  "rewrite": "Dear Parent, Your child has been given a sent home from school for a set time (fixed period exclusion) of three days for persistent disruptive behaviour. This is not a expelled from school for good (permanent exclusion). You may make representations to the the group that oversees the school (governing board). If a expelled from school for good is later decided, you can ask for an an independent panel that checks the decision (independent review panel). Alternative provision may be arranged at a a school for pupils who cannot attend mainstream school (pupil referral unit). The school also has keeping people safe from harm (safeguarding) duties it must follow."
+ },
+ {
+  "id": "home-office-immigration",
+  "domain": "legal",
+  "expected": 7,
+  "caught": 6,
+  "missed": [
+   "sponsor"
+  ],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "leave to remain",
+    "canon": "leave to remain",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "permission to live in the UK"
+   },
+   {
+    "m": "indefinite leave to remain",
+    "canon": "indefinite leave to remain",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "permission to live in the UK permanently"
+   },
+   {
+    "m": "biometric residence permit",
+    "canon": "biometric residence permit",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "a card that proved your immigration status"
+   },
+   {
+    "m": "asylum",
+    "canon": "asylum",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "asking the UK for protection because it is not safe at home"
+   },
+   {
+    "m": "liable",
+    "canon": "liability",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "legal responsibility"
+   },
+   {
+    "m": "deportation",
+    "canon": "deportation",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "being forced to leave the UK"
+   },
+   {
+    "m": "administrative review",
+    "canon": "administrative review",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "asking the Home Office to check its own decision for mistakes"
+   }
+  ],
+  "rewrite": "Dear Applicant, Your application for permission to live in the UK (leave to remain) has been refused. You do not have permission to live in the UK permanently (indefinite leave to remain) and your a card proving immigration status (biometric residence permit) will be cancelled. If you claimed asking the UK for protection (asylum), different rules may apply. You may be legal responsibility (liable) to being forced to leave the UK (deportation). You can apply for an asking the Home Office to check for mistakes (administrative review) of this decision. Your sponsor has been informed."
+ },
+ {
+  "id": "energy-debt",
+  "domain": "debt",
+  "expected": 7,
+  "caught": 7,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "arrears",
+    "canon": "arrears",
+    "dom": "housing",
+    "conf": "medium",
+    "expl": "money that should already have been paid but has not been paid"
+   },
+   {
+    "m": "prepayment meter",
+    "canon": "prepayment meter",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "a meter where you pay for energy before you use it"
+   },
+   {
+    "m": "tariff",
+    "canon": "energy tariff",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "the price plan for your gas or electricity"
+   },
+   {
+    "m": "standing charge",
+    "canon": "standing charge",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "a daily charge for being connected to energy"
+   },
+   {
+    "m": "Priority Services Register",
+    "canon": "Priority Services Register",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "free extra help from energy and water companies if you are vulnerable"
+   },
+   {
+    "m": "Energy Ombudsman",
+    "canon": "Energy Ombudsman",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "an independent service that settles complaints about energy companies"
+   },
+   {
+    "m": "Disconnection",
+    "canon": "energy disconnection",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "having your gas or electricity cut off"
+   }
+  ],
+  "rewrite": "Dear Customer, Your energy account is in overdue payment (arrears). We may fit a a pay-before-you-use energy meter (prepayment meter) so you pay as you go. Your your energy price plan (tariff) includes a daily a daily connection charge (standing charge) even if you use no energy. If someone in your home is vulnerable, join the free extra help for vulnerable customers (Priority Services Register). If we cannot agree a repayment plan, you can complain to the an independent complaints service (Energy Ombudsman). having your energy cut off (Disconnection) is a last resort."
+ },
+ {
+  "id": "dvla-licence",
+  "domain": "legal",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "driving licence",
+    "canon": "driving licence",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "the official document that lets you drive"
+   },
+   {
+    "m": "penalty points",
+    "canon": "penalty points",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "points added to your licence for driving offences"
+   },
+   {
+    "m": "fixed penalty notice",
+    "canon": "fixed penalty notice",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "an on-the-spot fine you can pay instead of going to court"
+   },
+   {
+    "m": "disqualification from driving",
+    "canon": "driving disqualification",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "being banned from driving"
+   },
+   {
+    "m": "endorsement",
+    "canon": "licence endorsement",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "a record of a driving offence on your licence"
+   },
+   {
+    "m": "SORN",
+    "canon": "SORN",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "telling DVLA your vehicle is off the road and not taxed"
+   }
+  ],
+  "rewrite": "Dear Driver, Your your licence to drive (driving licence) has been endorsed with points on your driving licence (penalty points) following a an on-the-spot fine (fixed penalty notice). If you reach 12 points you may face a ban from driving (disqualification from driving). The an offence record on your licence (endorsement) will stay on your record for the period shown. If your vehicle is off the road, you must make a telling DVLA the vehicle is off the road (SORN) declaration."
  }
 ]
