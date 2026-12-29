@@ -1,0 +1,160 @@
+{
+  "domain": "police",
+  "entries": [
+    {
+      "term": "Police bail variation",
+      "aliases": [
+        "variation of your pre-charge bail",
+        "vary your police bail conditions"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "police",
+      "ambiguity": null,
+      "definition": "A change to police bail conditions, such as an address or permitted contact arrangement.",
+      "exampleSentence": "Your request for a police bail variation has been refused.",
+      "whatToCheck": "Check which conditions still apply and ask your solicitor about the route to request a change.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice of no further action",
+      "aliases": [
+        "no further action on this investigation",
+        "police no further action"
+      ],
+      "caseSensitiveAliases": [
+        "NFA"
+      ],
+      "domain": "police",
+      "ambiguity": null,
+      "definition": "Police or prosecutors have decided not to continue with the specified matter at this time.",
+      "exampleSentence": "We have issued a notice of no further action in relation to the allegation stated.",
+      "whatToCheck": "Check which allegation and person the notice covers and whether any other matter remains open.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Voluntary police interview",
+      "aliases": [
+        "voluntary interview under caution",
+        "police voluntary interview"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "police",
+      "ambiguity": null,
+      "definition": "An interview a person attends by arrangement without being under arrest at that point. If under caution, what they say may be used as evidence.",
+      "exampleSentence": "You are invited to attend a voluntary interview under caution.",
+      "whatToCheck": "Check the time and allegation. You can ask about free independent legal advice before attendance.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Police custody record",
+      "aliases": [
+        "pace custody record",
+        "police detention record"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "police",
+      "ambiguity": null,
+      "definition": "A record of what happened in police custody, including decisions, rights and timings.",
+      "exampleSentence": "A copy of your police custody record can be requested using the details below.",
+      "whatToCheck": "Check who can request it and ask your solicitor to help correct an important error.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Police detention review",
+      "aliases": [
+        "review of police detention",
+        "custody detention review"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "police",
+      "ambiguity": null,
+      "definition": "An officer reviews whether there are still grounds to keep a person in police detention.",
+      "exampleSentence": "Your next police detention review is due at the time recorded below.",
+      "whatToCheck": "Ask the custody staff or your solicitor how to raise concerns or make representations.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Police property receipt",
+      "aliases": [
+        "seized property receipt",
+        "police seizure receipt"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "police",
+      "ambiguity": null,
+      "definition": "A record of items the police took or held, often with an identifying reference.",
+      "exampleSentence": "Keep your police property receipt when contacting the property office.",
+      "whatToCheck": "Compare the listed items with what was taken and ask how to request their return.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice of intended prosecution",
+      "aliases": [
+        "notice of intended prosecution for a road traffic offence"
+      ],
+      "caseSensitiveAliases": [
+        "NIP"
+      ],
+      "domain": "police",
+      "ambiguity": null,
+      "definition": "A notice warning that prosecution is being considered for a specified motoring allegation.",
+      "exampleSentence": "This Notice of Intended Prosecution relates to the vehicle and time shown.",
+      "whatToCheck": "Check for a separate request to identify the driver and note its deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Section 172 driver information notice",
+      "aliases": [
+        "section 172 notice",
+        "section 172 requirement",
+        "requirement to identify the driver"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "police",
+      "ambiguity": null,
+      "definition": "A formal request under road traffic law to give information about who was driving or to provide information you are required to give.",
+      "exampleSentence": "You must respond to the Section 172 driver information notice by the date stated.",
+      "whatToCheck": "Read who must respond and how. If you did not drive or are unsure, give truthful information and obtain legal advice promptly if needed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Victims’ Right to Review",
+      "aliases": [
+        "victims' right to review",
+        "victim right to review"
+      ],
+      "caseSensitiveAliases": [
+        "VRR"
+      ],
+      "domain": "police",
+      "ambiguity": null,
+      "definition": "A scheme allowing an eligible victim to ask the police or prosecutors to review certain decisions not to take a case forward.",
+      "exampleSentence": "Your Victims’ Right to Review options are enclosed with this decision.",
+      "whatToCheck": "Check which body made the decision, its time limit and how it accepts requests.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Victim Personal Statement",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "VPS"
+      ],
+      "domain": "police",
+      "ambiguity": null,
+      "definition": "A statement about how a crime affected a victim. It can be considered at sentencing if there is a conviction.",
+      "exampleSentence": "You can provide a Victim Personal Statement with help from the officer named.",
+      "whatToCheck": "Ask how it may be used or shared and whether you can provide updates.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

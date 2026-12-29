@@ -1,0 +1,1107 @@
+{
+  "domain": "hmrc-tax",
+  "entries": [
+    {
+      "term": "Tax code",
+      "aliases": [
+        "paye tax code",
+        "tax coding"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A code that tells your employer or pension provider how much Income Tax to take.",
+      "exampleSentence": "We have sent your new tax code to your employer.",
+      "whatToCheck": "Compare it with your payslip and check that HMRC lists the right jobs and pensions.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Pay As You Earn",
+      "aliases": [
+        "pay-as-you-earn"
+      ],
+      "caseSensitiveAliases": [
+        "PAYE"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "The system employers and pension providers use to take Income Tax from pay or pensions.",
+      "exampleSentence": "We have updated your PAYE record.",
+      "whatToCheck": "Compare the employer and tax taken with your payslip.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Self Assessment",
+      "aliases": [
+        "self-assessment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "HMRC’s system for collecting tax from people who report their income in a tax return.",
+      "exampleSentence": "You must complete Self Assessment for the year shown.",
+      "whatToCheck": "Check the separate filing and payment dates.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Tax return",
+      "aliases": [
+        "self assessment return",
+        "self-assessment return"
+      ],
+      "caseSensitiveAliases": [
+        "SA100"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A form that reports income and other details HMRC uses to work out tax.",
+      "exampleSentence": "We have received your tax return.",
+      "whatToCheck": "Keep your submission receipt and check whether payment is still due.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "PAYE Coding Notice",
+      "aliases": [
+        "notice of coding",
+        "tax coding notice"
+      ],
+      "caseSensitiveAliases": [
+        "P2"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "An HMRC notice showing your tax code and how it was worked out.",
+      "exampleSentence": "Your PAYE Coding Notice shows why your code has changed.",
+      "whatToCheck": "Check the income estimates and deductions on the notice.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Tax underpayment",
+      "aliases": [
+        "underpaid tax",
+        "income tax underpayment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "A benefits underpayment is money the agency may owe the claimant.",
+      "definition": "HMRC says that too little tax was paid for the period shown.",
+      "exampleSentence": "We will collect this tax underpayment through your code where possible.",
+      "whatToCheck": "Check the year, calculation and collection method.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Tax overpayment",
+      "aliases": [
+        "overpaid tax",
+        "income tax overpayment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "A benefits overpayment is often money the agency says it paid you in error.",
+      "definition": "HMRC thinks you paid more tax than you owed.",
+      "exampleSentence": "Our calculation shows a tax overpayment for the year shown.",
+      "whatToCheck": "Check the figures and use HMRC’s official refund service.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Child Benefit",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A payment for someone responsible for bringing up a child who meets the scheme rules.",
+      "exampleSentence": "Your Child Benefit award has been updated.",
+      "whatToCheck": "Check the children listed and any changes you need to report.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Child Tax Credit",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A former HMRC benefit for people responsible for children. Tax credits ended in April 2025, though older awards and debts can still appear in letters.",
+      "exampleSentence": "We have revised your Child Tax Credit award for the period shown.",
+      "whatToCheck": "Check the dates, household details and figures used.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Tax credits award",
+      "aliases": [
+        "legacy tax credits award",
+        "award of tax credits"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "Other HMRC letters may use tax credit to mean a relief or offset against tax.",
+      "definition": "An HMRC decision about how much Child Tax Credit or Working Tax Credit you qualified for under the former scheme. Letters can still refer to an award made before tax credits ended in April 2025.",
+      "exampleSentence": "We have corrected your tax credits award for the period shown.",
+      "whatToCheck": "Check the period, income and household details. Use the challenge route and deadline in the notice if you disagree.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Working Tax Credit",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A former HMRC benefit for eligible people in work. Letters can still cover awards or debts from before the scheme ended.",
+      "exampleSentence": "This notice sets out your final Working Tax Credit award.",
+      "whatToCheck": "Check the income and work details HMRC used.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Tax credits overpayment",
+      "aliases": [
+        "tax credit overpayment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "HMRC says it paid more under the old tax credits scheme than you qualified for.",
+      "exampleSentence": "Your tax credits overpayment has been passed to DWP for collection.",
+      "whatToCheck": "Check who made the decision and who is collecting the money. Ask about the route for challenging it.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "High Income Child Benefit Charge",
+      "aliases": [
+        "high-income child benefit charge"
+      ],
+      "caseSensitiveAliases": [
+        "HICBC"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A tax charge that can apply if you or your partner get Child Benefit and one of you has adjusted net income above the relevant threshold.",
+      "exampleSentence": "You may need to pay the High Income Child Benefit Charge this year.",
+      "whatToCheck": "Check the threshold for the tax year and the income used.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "National Insurance",
+      "aliases": [
+        "national insurance contributions"
+      ],
+      "caseSensitiveAliases": [
+        "NICs"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "Contributions or credits that can count towards the State Pension and certain benefits.",
+      "exampleSentence": "Your National Insurance record shows a gap.",
+      "whatToCheck": "Ask whether filling the gap would increase your entitlement before paying.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Class 2 National Insurance",
+      "aliases": [
+        "class 2 contributions",
+        "class 2 national insurance contributions"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "National Insurance linked to self-employment. Depending on the year and your profits, it can count as paid, be payable under older rules, or be available voluntarily.",
+      "exampleSentence": "You may choose to pay Class 2 National Insurance for this year.",
+      "whatToCheck": "Check the rules for that year and whether paying would improve your record.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Class 4 National Insurance",
+      "aliases": [
+        "class 4 contributions",
+        "class 4 national insurance contributions"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "National Insurance charged on some self-employed profits and usually collected through Self Assessment.",
+      "exampleSentence": "We included Class 4 National Insurance in your calculation.",
+      "whatToCheck": "Check the profit figure and the tax year.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Tax penalty notice",
+      "aliases": [
+        "self assessment penalty notice",
+        "paye penalty notice"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "Penalty notices also exist for school attendance and driving.",
+      "definition": "HMRC is telling you it has charged a penalty. The notice should give the reason.",
+      "exampleSentence": "This tax penalty notice relates to the return for the year shown.",
+      "whatToCheck": "Check the reason, payment date and deadline to challenge it.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Late filing penalty",
+      "aliases": [
+        "late return penalty"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A charge for filing a tax return late. It can apply even if you owe no tax.",
+      "exampleSentence": "We have charged a late filing penalty for your return.",
+      "whatToCheck": "Check your filing receipt and the appeal instructions.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Tax enquiry",
+      "aliases": [
+        "self assessment enquiry",
+        "enquiry into your tax return"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A formal HMRC check into a tax return or another tax matter.",
+      "exampleSentence": "We are opening a tax enquiry into your return.",
+      "whatToCheck": "Note the records HMRC wants and ask the named officer if you need more time.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Tax compliance check",
+      "aliases": [
+        "hmrc compliance check",
+        "compliance check into your tax affairs"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "Other regulators use compliance checks for their own rules.",
+      "definition": "HMRC is checking whether the correct tax was reported and paid.",
+      "exampleSentence": "We are starting a tax compliance check and need the records listed.",
+      "whatToCheck": "Check what HMRC wants and when you need to reply.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Time to Pay arrangement",
+      "aliases": [
+        "time to pay agreement",
+        "time to pay plan"
+      ],
+      "caseSensitiveAliases": [
+        "TTP"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": "Courts also allow time to pay some fines and judgments.",
+      "definition": "An agreement with HMRC to pay a debt in instalments.",
+      "exampleSentence": "We have agreed a Time to Pay arrangement starting on the date below.",
+      "whatToCheck": "Check the instalments and interest. Contact HMRC if a payment will be difficult.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "HMRC Debt Management",
+      "aliases": [
+        "hmrc debt management team"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "The part of HMRC that collects overdue tax and discusses payment options.",
+      "exampleSentence": "Please contact HMRC Debt Management about the balance shown.",
+      "whatToCheck": "Use HMRC’s official contact details and have the tax type, period and reference ready.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Coding out",
+      "aliases": [
+        "coded out through your tax code",
+        "coded out through paye"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "HMRC adjusts your tax code so extra tax is taken from pay or pension to collect money you owe.",
+      "exampleSentence": "We are coding out the amount shown through your pay.",
+      "whatToCheck": "Check which debt is included and whether you need to pay anything separately.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Personal Allowance",
+      "aliases": [
+        "income tax personal allowance"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "The amount of income most people can get before paying Income Tax, depending on their circumstances.",
+      "exampleSentence": "Your tax code calculation includes your Personal Allowance.",
+      "whatToCheck": "Check the amount for the tax year and any adjustments.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Marriage Allowance",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A scheme that lets an eligible person transfer part of their Personal Allowance to a spouse or civil partner.",
+      "exampleSentence": "We have applied Marriage Allowance to your tax code.",
+      "whatToCheck": "Check which partner is transferring the allowance and which years it covers.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Blind Person’s Allowance",
+      "aliases": [
+        "blind person's allowance"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "An extra amount of income an eligible person can receive before paying Income Tax.",
+      "exampleSentence": "We have included Blind Person’s Allowance in your tax code.",
+      "whatToCheck": "Check the eligibility rules for your part of the UK.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Student loan repayment",
+      "aliases": [
+        "student loan deductions",
+        "student loan deduction"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "An amount collected through payroll or Self Assessment based on income and the repayment plan.",
+      "exampleSentence": "We have included student loan repayment in your calculation.",
+      "whatToCheck": "Check your plan and any deductions already taken from your pay.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Plan 1 student loan",
+      "aliases": [
+        "student loan plan 1",
+        "plan 1 repayments",
+        "plan 1 student loan deductions",
+        "student loan repayment plan 1",
+        "plan 1 loan"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A repayment plan used for some borrowers, including many funded through Student Finance Northern Ireland or who began older courses elsewhere.",
+      "exampleSentence": "Your employer has been told to make Plan 1 student loan deductions.",
+      "whatToCheck": "Confirm the plan and threshold for the year with the Student Loans Company.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Plan 2 student loan",
+      "aliases": [
+        "student loan plan 2",
+        "plan 2 repayments",
+        "plan 2 student loan deductions",
+        "student loan repayment plan 2",
+        "plan 2 loan"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A repayment plan used for many borrowers funded through Student Finance Wales and some funded through Student Finance England.",
+      "exampleSentence": "Your Plan 2 student loan deductions are shown on your payslip.",
+      "whatToCheck": "Compare your active plan and the threshold for your pay period.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Plan 4 student loan",
+      "aliases": [
+        "student loan plan 4",
+        "plan 4 repayments",
+        "plan 4 student loan deductions",
+        "student loan repayment plan 4",
+        "plan 4 loan"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "The repayment plan generally used for loans through the Student Awards Agency Scotland.",
+      "exampleSentence": "Your payroll record now shows a Plan 4 student loan.",
+      "whatToCheck": "Check the plan in your Student Loans Company account.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Plan 5 student loan",
+      "aliases": [
+        "student loan plan 5",
+        "plan 5 repayments",
+        "plan 5 student loan deductions",
+        "student loan repayment plan 5",
+        "plan 5 loan"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "The repayment plan used for many borrowers who started an undergraduate course funded by Student Finance England from August 2023.",
+      "exampleSentence": "We have received a start notice for your Plan 5 student loan.",
+      "whatToCheck": "Check your repayment start date and the applicable threshold.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Postgraduate Loan",
+      "aliases": [
+        "postgraduate loan repayment"
+      ],
+      "caseSensitiveAliases": [
+        "PGL"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": "Other postgraduate borrowing can follow a different repayment plan.",
+      "definition": "A separate repayment plan for eligible master’s or doctoral loans from England or Wales. Deductions can run alongside undergraduate loan deductions.",
+      "exampleSentence": "We have included a Postgraduate Loan deduction in this pay period.",
+      "whatToCheck": "Compare both deductions with the plans in your Student Loans Company account.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Value Added Tax",
+      "aliases": [
+        "value-added tax"
+      ],
+      "caseSensitiveAliases": [
+        "VAT"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A tax charged on many goods and services. VAT-registered businesses usually report what they charge and what they can reclaim.",
+      "exampleSentence": "Your Value Added Tax registration starts on the date shown.",
+      "whatToCheck": "Check the effective date, registration number and first return date.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Making Tax Digital",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "MTD"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "Rules requiring certain businesses and individuals to keep digital records and report through compatible software.",
+      "exampleSentence": "You may need to use Making Tax Digital for Income Tax.",
+      "whatToCheck": "Check the tax, start date and exemptions. VAT and Income Tax use different rules.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Employer PAYE liability",
+      "aliases": [
+        "paye liability",
+        "employer paye bill"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "Employer liability can also mean responsibility for an injury or other employment claim.",
+      "definition": "The amount an employer owes HMRC for payroll items such as deducted tax and National Insurance.",
+      "exampleSentence": "Your Employer PAYE liability for this period is detailed below.",
+      "whatToCheck": "Compare it with your payroll submissions and payments.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Real Time Information",
+      "aliases": [
+        "paye real time information"
+      ],
+      "caseSensitiveAliases": [
+        "RTI"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "The system employers use to report pay and deductions to HMRC, usually on or before payday.",
+      "exampleSentence": "Our Real Time Information records show earnings for this pay period.",
+      "whatToCheck": "Compare the reported date and amount with your payslip.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "P45",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "The form an employer gives you when you leave. It includes pay and tax information up to your leaving date in that tax year.",
+      "exampleSentence": "Please give your P45 to your new employer’s payroll team.",
+      "whatToCheck": "Check the leaving date, code and pay figures with your former employer.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "P60",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "An annual summary of pay or pension and tax from an employer or pension provider at the end of the tax year.",
+      "exampleSentence": "Your P60 for the year ending 5 April is now available.",
+      "whatToCheck": "Keep a copy and compare it with your last payslip for that year.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "P11D",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A form an employer uses to report certain taxable expenses and benefits that are not taxed through payroll.",
+      "exampleSentence": "Your P11D shows the company car benefit.",
+      "whatToCheck": "Check the dates and values. Ask payroll if a benefit seems to have been counted twice.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Benefits in kind",
+      "aliases": [
+        "benefit in kind",
+        "taxable benefits in kind"
+      ],
+      "caseSensitiveAliases": [
+        "BIK"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": "DWP benefits usually mean state payments rather than perks from employment.",
+      "definition": "Non-cash things your employer provides, such as a company car, that may count as taxable income.",
+      "exampleSentence": "Your new tax code includes an amount for benefits in kind.",
+      "whatToCheck": "Check the value and whether payroll has already taxed the benefit.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Salary sacrifice",
+      "aliases": [
+        "salary exchange arrangement",
+        "salary sacrifice arrangement"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "An agreement to give up part of your cash salary in exchange for a benefit such as a pension contribution.",
+      "exampleSentence": "Your salary sacrifice arrangement starts in April.",
+      "whatToCheck": "Check the effect on take-home pay and any pay-related entitlements.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Attachment of earnings order for tax debt",
+      "aliases": [
+        "attachment of earnings for tax debt"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "Courts also make attachment of earnings orders for other debts or fines. DWP Direct Earnings Attachment and coding out are separate routes.",
+      "definition": "If a court makes this order, your employer must take money from your wages to pay the debt named in it.",
+      "exampleSentence": "The court has issued an attachment of earnings order for tax debt.",
+      "whatToCheck": "Check the court, creditor and deduction amounts. Ask the court or a debt adviser about your options.",
+      "confidence": "medium",
+      "flagged": false
+    },
+    {
+      "term": "Direct Recovery of Debts",
+      "aliases": [
+        "direct recovery of tax debts"
+      ],
+      "caseSensitiveAliases": [
+        "DRD"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "An HMRC process that can recover certain unpaid tax or tax credit debts directly from bank or building society accounts, with safeguards.",
+      "exampleSentence": "This notice concerns Direct Recovery of Debts from the account listed.",
+      "whatToCheck": "Check what stage the notice describes and the deadline to raise objections.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Company insolvency",
+      "aliases": [
+        "corporate insolvency"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "Personal insolvency follows separate procedures.",
+      "definition": "A company cannot pay its debts when due, or owes more than the value of what it owns.",
+      "exampleSentence": "Please confirm whether company insolvency proceedings have started.",
+      "whatToCheck": "Check which procedure is involved and who is handling it.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Winding-up petition",
+      "aliases": [
+        "winding up petition"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A request to a court to close a company and put it into liquidation.",
+      "exampleSentence": "We have presented a winding-up petition for the company named above.",
+      "whatToCheck": "Check whether a hearing has been listed or an order made. Seek insolvency advice promptly.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Company strike-off",
+      "aliases": [
+        "company strike off",
+        "strike off the company",
+        "strike the company off the register"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "Removing a company from the Companies House register. The company is dissolved when removal takes effect.",
+      "exampleSentence": "Notice of proposed company strike-off has been published in the Gazette.",
+      "whatToCheck": "Check the Gazette notice, dates and how to object if the company should stay registered.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Companies House",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "The UK body that registers limited companies and keeps public company records.",
+      "exampleSentence": "Companies House has accepted your filing.",
+      "whatToCheck": "Confirm the filing and company number on the official register.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Confirmation statement",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "CS01"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A filing confirming that a company’s registered information is up to date.",
+      "exampleSentence": "Your confirmation statement is due for the period shown.",
+      "whatToCheck": "Check the registered information, any updates and the filing date.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "People with significant control",
+      "aliases": [
+        "person with significant control",
+        "psc register",
+        "register of people with significant control"
+      ],
+      "caseSensitiveAliases": [
+        "PSC",
+        "PSCs"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "People who own or control a company in a way covered by Companies House rules.",
+      "exampleSentence": "Please confirm the company’s people with significant control.",
+      "whatToCheck": "Check who meets the conditions and what details Companies House requires.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Dormant company",
+      "aliases": [
+        "dormant for corporation tax",
+        "dormant accounts"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "Companies House and HMRC use different tests for dormancy.",
+      "definition": "A company with no relevant activity under the sender’s rules. Some filing duties can still apply.",
+      "exampleSentence": "We have recorded this as a dormant company for Corporation Tax.",
+      "whatToCheck": "Check which authority sent the letter and which statements, accounts or returns are still due.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Corporation Tax",
+      "aliases": [
+        "corporation tax bill",
+        "corporation tax return"
+      ],
+      "caseSensitiveAliases": [
+        "CT600"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A tax on the profits of limited companies and some other organisations.",
+      "exampleSentence": "Your Corporation Tax payment is due for the accounting period shown.",
+      "whatToCheck": "Check the accounting period and the separate filing and payment dates.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Capital Gains Tax",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "CGT"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A tax that can be due on the gain when you sell, give away or otherwise dispose of an asset that has risen in value.",
+      "exampleSentence": "Please report any Capital Gains Tax due on this disposal.",
+      "whatToCheck": "Check the disposal date, reliefs and any separate property reporting deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Inheritance Tax",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "IHT"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A tax that can apply to an estate after someone dies and to some gifts or transfers.",
+      "exampleSentence": "We need more information to finalise your Inheritance Tax calculation.",
+      "whatToCheck": "Check which assets, debts and reliefs HMRC included.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Stamp Duty on shares",
+      "aliases": [
+        "stamp duty on share transfers"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "People often use stamp duty to mean a property purchase tax.",
+      "definition": "A tax that can apply when shares are transferred using a stock transfer form.",
+      "exampleSentence": "Your stock transfer form shows Stamp Duty on shares is due.",
+      "whatToCheck": "Check which transaction and tax the letter refers to.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Stamp Duty Land Tax",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "SDLT"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": "Scotland uses Land and Buildings Transaction Tax, and Wales uses Land Transaction Tax.",
+      "definition": "A tax that can apply when you buy land or property in England or Northern Ireland.",
+      "exampleSentence": "Your Stamp Duty Land Tax return has been received.",
+      "whatToCheck": "Check the completion date, property details and relief with your conveyancer.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Customs Duty",
+      "aliases": [
+        "import duty"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A charge that can apply to imported goods. Other taxes and carrier fees may also appear on the bill.",
+      "exampleSentence": "Customs Duty has been assessed on the goods listed.",
+      "whatToCheck": "Check the declared value, description and payment reference.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Excise duty",
+      "aliases": [
+        "excise duties"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A tax on certain goods such as alcohol, tobacco products and fuel.",
+      "exampleSentence": "You must account for excise duty on the goods released from the warehouse.",
+      "whatToCheck": "Check the goods, quantity and period covered.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Unique Taxpayer Reference",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "UTR"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A ten-digit number HMRC uses to identify you or your organisation for certain taxes.",
+      "exampleSentence": "Quote your Unique Taxpayer Reference when contacting us about this return.",
+      "whatToCheck": "Check the number in your HMRC account and share it only with authorised people.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "PAYE tax calculation",
+      "aliases": [
+        "paye reconciliation"
+      ],
+      "caseSensitiveAliases": [
+        "P800"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "HMRC compares Income Tax due with tax already taken from pay or pension for a tax year.",
+      "exampleSentence": "Your PAYE tax calculation shows an overpayment.",
+      "whatToCheck": "Compare income and tax from each job or pension with your P60s.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Simple Assessment",
+      "aliases": [
+        "simple assessment tax bill"
+      ],
+      "caseSensitiveAliases": [
+        "PA302"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A bill for Income Tax that HMRC has calculated using information it holds.",
+      "exampleSentence": "Your Simple Assessment payment is due by the date shown.",
+      "whatToCheck": "Check the income and tax already paid. Follow the notice if a figure is wrong.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice to file a tax return",
+      "aliases": [
+        "notice to file a self assessment return"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "An instruction from HMRC to file a return for the period stated.",
+      "exampleSentence": "We have issued a notice to file a tax return for the year shown.",
+      "whatToCheck": "Check the deadline. If you think you no longer need to file, ask HMRC whether it will withdraw the notice.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Self Assessment payments on account",
+      "aliases": [
+        "payments on account for self assessment",
+        "payments on account towards your next tax bill"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "Advance payments towards your next Self Assessment bill, usually based on the previous year’s bill.",
+      "exampleSentence": "Your Self Assessment payments on account are shown below.",
+      "whatToCheck": "Check which year each payment goes towards and whether HMRC credited earlier payments.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Self Assessment balancing payment",
+      "aliases": [
+        "balancing payment for self assessment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "The amount left to pay for a tax year after advance payments have been taken into account.",
+      "exampleSentence": "Your Self Assessment balancing payment is shown separately.",
+      "whatToCheck": "Check what you already paid and which year the balance covers.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Late payment interest on tax",
+      "aliases": [
+        "interest on overdue tax"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "Interest can also be charged on other overdue bills and debts.",
+      "definition": "Interest HMRC charges after a tax payment is due. A separate penalty may also apply.",
+      "exampleSentence": "Late payment interest on tax has been added to your balance.",
+      "whatToCheck": "Check when payments were credited and ask for an up-to-date balance.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Reasonable excuse for late filing",
+      "aliases": [
+        "reasonable excuse for a tax penalty",
+        "reasonable excuse for late payment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": "Reasonable excuse is also used in other legal settings.",
+      "definition": "A reason HMRC or a tribunal may accept when deciding whether a penalty should stand.",
+      "exampleSentence": "Please explain why you believe you had a reasonable excuse for late filing.",
+      "whatToCheck": "Check how to appeal and include important dates and any evidence.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Discovery assessment",
+      "aliases": [
+        "discovery tax assessment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A formal assessment HMRC may issue to collect tax for an earlier period when the legal conditions are met.",
+      "exampleSentence": "We have issued a discovery assessment for the tax year shown.",
+      "whatToCheck": "Check the explanation, amount and challenge deadline. Consider taking tax advice.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "HMRC statutory review",
+      "aliases": [
+        "statutory review of a tax decision"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A different HMRC officer looks again at a tax decision that qualifies for review.",
+      "exampleSentence": "You may accept our offer of an HMRC statutory review by the date below.",
+      "whatToCheck": "Check when you must respond and how a review affects any tribunal appeal.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Adjusted net income",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "Taxable income adjusted for certain reliefs, such as eligible pension contributions or Gift Aid.",
+      "exampleSentence": "We used your adjusted net income to calculate the charge.",
+      "whatToCheck": "Check which income and deductions HMRC included for the year.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Full Payment Submission",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "FPS"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A payroll report sent to HMRC showing employees’ pay and deductions.",
+      "exampleSentence": "Your Full Payment Submission was received after the recorded payday.",
+      "whatToCheck": "Check the submission receipt and the pay date in payroll.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Employer Payment Summary",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "EPS"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A payroll report for certain adjustments or for a period when nobody was paid.",
+      "exampleSentence": "Submit an Employer Payment Summary to report the adjustment.",
+      "whatToCheck": "Check the period and amount against the employer’s PAYE account.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "VAT return",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A report showing VAT charged, VAT that can be reclaimed and what is owed or due back.",
+      "exampleSentence": "Your VAT return must be filed by the date shown.",
+      "whatToCheck": "Check the reporting period and payment date.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "VAT registration threshold",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "The amount of taxable turnover that can trigger the requirement to register for VAT.",
+      "exampleSentence": "Your turnover appears to exceed the VAT registration threshold.",
+      "whatToCheck": "Check which sales count, the relevant period and the effective registration date.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Land and Buildings Transaction Tax",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "LBTT"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A tax that can apply to purchases or leases of land or buildings in Scotland.",
+      "exampleSentence": "Revenue Scotland has received your Land and Buildings Transaction Tax return.",
+      "whatToCheck": "Check the property, transaction date and relief with your conveyancer.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Land Transaction Tax",
+      "aliases": [
+        "welsh land transaction tax"
+      ],
+      "caseSensitiveAliases": [
+        "LTT"
+      ],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A tax that can apply to purchases or leases of land or buildings in Wales.",
+      "exampleSentence": "The Welsh Revenue Authority has received your Land Transaction Tax payment.",
+      "whatToCheck": "Check the property, payment reference and any relief.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Emergency tax code",
+      "aliases": [
+        "paye emergency tax code"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "hmrc-tax",
+      "ambiguity": null,
+      "definition": "A temporary tax code often used when payroll lacks up-to-date information.",
+      "exampleSentence": "We used an emergency tax code for your first payment.",
+      "whatToCheck": "Give payroll your P45 or starter details if needed and compare the code with your HMRC account.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

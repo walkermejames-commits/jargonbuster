@@ -1,0 +1,166 @@
+{
+  "domain": "medical",
+  "entries": [
+    {
+      "term": "Advice and guidance request",
+      "aliases": [
+        "gp advice and guidance request",
+        "specialist advice and guidance request"
+      ],
+      "caseSensitiveAliases": [
+        "A&G"
+      ],
+      "domain": "medical",
+      "ambiguity": "Advice and guidance can also describe ordinary support information.",
+      "definition": "A clinician asks a specialist for advice on your care. The specialist may suggest tests, treatment or a referral.",
+      "exampleSentence": "Your GP has sent an advice and guidance request to the dermatology team.",
+      "whatToCheck": "Ask whether you are also on a waiting list and when to expect an update.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Referral to treatment pathway",
+      "aliases": [
+        "referral-to-treatment pathway",
+        "referral to treatment waiting time"
+      ],
+      "caseSensitiveAliases": [
+        "RTT"
+      ],
+      "domain": "medical",
+      "ambiguity": null,
+      "definition": "The period tracked from a qualifying referral to the start of treatment or another event that stops the clock under NHS rules in England.",
+      "exampleSentence": "Your referral to treatment pathway remains open.",
+      "whatToCheck": "Ask the booking team for the referral date, current status and what to do if your needs change.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Patient-initiated follow-up",
+      "aliases": [
+        "patient initiated follow-up",
+        "patient initiated follow up"
+      ],
+      "caseSensitiveAliases": [
+        "PIFU"
+      ],
+      "domain": "medical",
+      "ambiguity": null,
+      "definition": "A follow-up arrangement where you contact the service for a review if agreed problems occur within a set time.",
+      "exampleSentence": "You have been placed on a patient-initiated follow-up pathway for six months.",
+      "whatToCheck": "Check when to contact the clinic, how to reach it and when the arrangement ends.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Patient Advice and Liaison Service",
+      "aliases": [
+        "patient advice and liaison team"
+      ],
+      "caseSensitiveAliases": [
+        "PALS"
+      ],
+      "domain": "medical",
+      "ambiguity": null,
+      "definition": "An NHS service in England that can help patients with concerns, questions and problems about care.",
+      "exampleSentence": "You can raise this with our Patient Advice and Liaison Service.",
+      "whatToCheck": "Ask what help the team can give and how to make a formal complaint if you need one.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Non-emergency patient transport",
+      "aliases": [
+        "non emergency patient transport",
+        "non-emergency patient transport service"
+      ],
+      "caseSensitiveAliases": [
+        "NEPTS"
+      ],
+      "domain": "medical",
+      "ambiguity": null,
+      "definition": "Transport to or from healthcare appointments for eligible people who need extra support to travel for medical reasons.",
+      "exampleSentence": "We have assessed your eligibility for non-emergency patient transport.",
+      "whatToCheck": "Check the collection arrangements and tell the booking service about mobility or accessibility needs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "NHS Continuing Healthcare checklist",
+      "aliases": [
+        "continuing healthcare checklist",
+        "chc checklist"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "medical",
+      "ambiguity": null,
+      "definition": "An initial screening tool in England to decide whether someone should have a full assessment for NHS Continuing Healthcare.",
+      "exampleSentence": "We have completed your NHS Continuing Healthcare checklist.",
+      "whatToCheck": "Ask for the outcome in writing and what happens next.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Continuing Healthcare Decision Support Tool",
+      "aliases": [
+        "chc decision support tool",
+        "continuing healthcare dst"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "medical",
+      "ambiguity": "Other services can use decision support tools for different assessments.",
+      "definition": "In England, a form a multidisciplinary team uses to record needs and make a recommendation about eligibility for NHS Continuing Healthcare.",
+      "exampleSentence": "A meeting has been arranged to complete the Continuing Healthcare Decision Support Tool.",
+      "whatToCheck": "Ask who can attend and what records and evidence the team will consider.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Funded Nursing Care",
+      "aliases": [
+        "nhs-funded nursing care",
+        "nhs funded nursing care"
+      ],
+      "caseSensitiveAliases": [
+        "FNC"
+      ],
+      "domain": "medical",
+      "ambiguity": null,
+      "definition": "An NHS payment towards eligible nursing care in a care home providing nursing in England. It is usually paid to the care home.",
+      "exampleSentence": "We have approved NHS-funded nursing care from the date shown.",
+      "whatToCheck": "Ask the care home and NHS team how it is reflected in the charges and when it will be reviewed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Discharge to assess",
+      "aliases": [
+        "discharge-to-assess pathway"
+      ],
+      "caseSensitiveAliases": [
+        "D2A"
+      ],
+      "domain": "medical",
+      "ambiguity": null,
+      "definition": "A hospital discharge process where longer-term care needs are assessed after discharge, once the person has had time to recover.",
+      "exampleSentence": "We have arranged discharge to assess support at home.",
+      "whatToCheck": "Check the immediate care plan, key contact and how and when longer-term needs will be assessed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Integrated Care Board",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "ICB"
+      ],
+      "domain": "medical",
+      "ambiguity": null,
+      "definition": "An NHS body responsible for planning and funding many local NHS services in England.",
+      "exampleSentence": "The Integrated Care Board will respond to your request for a review.",
+      "whatToCheck": "Check which team is handling it and who to contact if your circumstances change.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

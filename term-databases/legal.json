@@ -1,0 +1,155 @@
+{
+  "domain": "legal",
+  "entries": [
+    {
+      "term": "Directions questionnaire",
+      "aliases": [
+        "allocation questionnaire for a civil claim"
+      ],
+      "caseSensitiveAliases": [
+        "N180",
+        "N181"
+      ],
+      "domain": "legal",
+      "ambiguity": null,
+      "definition": "A form asking the parties for details the court uses to decide how a civil claim should proceed.",
+      "exampleSentence": "File your directions questionnaire by the date on this notice.",
+      "whatToCheck": "Check the form number and whether copies must also go to other parties.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice of allocation",
+      "aliases": [
+        "notice of allocation to the small claims track",
+        "notice of allocation to the fast track"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "legal",
+      "ambiguity": null,
+      "definition": "A notice telling the parties which procedure a civil court will use for their claim. It may include steps they must take.",
+      "exampleSentence": "The notice of allocation sets out dates for exchanging witness statements.",
+      "whatToCheck": "Check the track, hearing details and each deadline on the notice.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Unless order",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "legal",
+      "ambiguity": null,
+      "definition": "A court order saying a stated consequence will follow if a party misses the required step.",
+      "exampleSentence": "The unless order requires the claimant to file the documents by 4 pm.",
+      "whatToCheck": "Identify the exact requirement, deadline and consequence. Get legal advice promptly if compliance is difficult.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Set aside a default judgment",
+      "aliases": [
+        "set aside the default judgment",
+        "application to set aside judgment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "legal",
+      "ambiguity": "Courts can set aside other orders under different rules.",
+      "definition": "An application asking the court to cancel a judgment entered because a claim was not responded to in time or another default occurred.",
+      "exampleSentence": "The court has listed your application to set aside judgment.",
+      "whatToCheck": "Check whether a hearing is needed, the evidence required and whether enforcement is paused.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Pre-trial checklist",
+      "aliases": [
+        "pretrial checklist",
+        "listing questionnaire for trial"
+      ],
+      "caseSensitiveAliases": [
+        "N170"
+      ],
+      "domain": "legal",
+      "ambiguity": null,
+      "definition": "A form parties may have to file to tell a civil court whether the case is ready for trial.",
+      "exampleSentence": "Your pre-trial checklist must be filed by the date shown.",
+      "whatToCheck": "Check any unfinished directions, witness availability and the filing deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Stay of proceedings",
+      "aliases": [
+        "proceedings are stayed",
+        "proceedings be stayed"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "legal",
+      "ambiguity": "Immigration permission to stay has a different meaning.",
+      "definition": "A pause in a court case. The order can say how long it lasts or which event will end it.",
+      "exampleSentence": "A stay of proceedings is ordered until the mediation appointment has taken place.",
+      "whatToCheck": "Check the scope of the pause and which dates or duties still apply.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Relief from sanctions",
+      "aliases": [
+        "application for relief from sanctions"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "legal",
+      "ambiguity": "DWP sanctions are reductions of a benefit award.",
+      "definition": "A request for the court to lift a consequence of failing to comply with a rule, practice direction or order.",
+      "exampleSentence": "Your application for relief from sanctions will be considered at the hearing.",
+      "whatToCheck": "Check which missed requirement is involved and what evidence the court wants.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice of discontinuance",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "N279"
+      ],
+      "domain": "legal",
+      "ambiguity": null,
+      "definition": "A notice that a claimant is ending all or part of a civil claim. Costs can still be an issue.",
+      "exampleSentence": "We have received a notice of discontinuance in this claim.",
+      "whatToCheck": "Check which part has ended and whether the court still needs to decide costs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Single Justice Procedure Notice",
+      "aliases": [
+        "single justice procedure"
+      ],
+      "caseSensitiveAliases": [
+        "SJPN"
+      ],
+      "domain": "legal",
+      "ambiguity": null,
+      "definition": "A notice for certain criminal cases in England and Wales that can be decided by a magistrate on the papers if the procedure allows.",
+      "exampleSentence": "Your Single Justice Procedure Notice gives instructions for entering a plea.",
+      "whatToCheck": "Check the response deadline and how to request an open court hearing. Seek advice if you are unsure how to respond.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice of fine and collection order",
+      "aliases": [
+        "fine collection order",
+        "collection order for a court fine"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "legal",
+      "ambiguity": null,
+      "definition": "Details of the amount ordered by a criminal court and how it will be collected.",
+      "exampleSentence": "The notice of fine and collection order sets out your payment instalments.",
+      "whatToCheck": "Check the balance, due dates and the fines office to contact if you cannot keep up.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}
