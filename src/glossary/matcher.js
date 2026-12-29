@@ -19,8 +19,26 @@ function scoreCandidate({ term, selectedDomain, contextWindow }) {
   const contextText = normalizeText(contextWindow);
   const contextTokens = new Set(tokenize(contextWindow));
 
+  const namedDomain = selectedDomain && selectedDomain !== "general";
+
+  // A term tagged/contexted for the selected domain is a plausible
+  // cross-domain match (enforcement agent in a council letter,
+  // appeal in a benefits letter) even if its home domain differs.
+  const domainMarkers = [...(term.tags || []), ...(term.contexts || [])].map(
+    normalizeText
+  );
+  const hasDomainMarker =
+    namedDomain && domainMarkers.includes(normalizeText(selectedDomain));
+
   if (term.uiDomain === selectedDomain) {
     score += 2;
+  } else if (hasDomainMarker) {
+    score += 2;
+  } else if (namedDomain && term.uiDomain !== "general") {
+    // Same-domain preference: an off-domain reading of an ambiguous
+    // word (arrears, settlement, discharge) must earn its place with
+    // context, not win by default.
+    score -= 1;
   }
 
   if (selectedDomain === "general") {
@@ -102,6 +120,17 @@ export function detectTerms(text, selectedDomain) {
         contexts: entry.term.contexts || [],
         aliases: entry.term.aliases || []
       };
+
+      // Hide low-confidence off-domain matches in a named-domain
+      // view: they are where the embarrassing false positives lived.
+      const namedDomain = selectedDomain && selectedDomain !== "general";
+      if (
+        namedDomain &&
+        confidence === "low" &&
+        entry.term.uiDomain !== selectedDomain
+      ) {
+        continue;
+      }
 
       candidates.push(record);
     }

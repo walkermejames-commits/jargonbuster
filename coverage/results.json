@@ -1,0 +1,1223 @@
+[
+ {
+  "id": "dwp-uc-sanction",
+  "domain": "benefits",
+  "expected": 7,
+  "caught": 7,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "sanction",
+    "canon": "sanction",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "benefit payment reduced or stopped for a period"
+   },
+   {
+    "m": "Universal Credit",
+    "canon": "Universal Credit",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "the main benefit for people on a low income or out of work"
+   },
+   {
+    "m": "claimant commitment",
+    "canon": "claimant commitment",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "benefit agreement about what you are expected to do"
+   },
+   {
+    "m": "mandatory reconsideration",
+    "canon": "mandatory reconsideration",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "ask DWP to look again at a benefit decision"
+   },
+   {
+    "m": "work coach",
+    "canon": "work coach",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "the DWP person who agrees your benefit activities with you"
+   },
+   {
+    "m": "assessment period",
+    "canon": "assessment period",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "the monthly period used to work out your Universal Credit"
+   },
+   {
+    "m": "hardship payment",
+    "canon": "hardship payment",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "emergency money if a sanction leaves you unable to pay for essentials"
+   }
+  ],
+  "rewrite": "Dear Ms Example, We have decided to apply a benefit payment reduced or stopped for a period (sanction) to your the main low-income benefit (Universal Credit) because you did not attend your appointment on 12 January and did not provide a good reason. This means your payment will be reduced for 91 days. You agreed to the activities in your benefit agreement about what you are expected to do (claimant commitment). If you disagree with this decision you can ask for a ask DWP to look at the decision again (mandatory reconsideration) within one month. Please contact your your Jobcentre adviser (work coach) through your journal. Your next the month used to work out your payment (assessment period) ends on 28 January. You may be able to apply for a emergency money for essentials (hardship payment) if you cannot pay for essentials."
+ },
+ {
+  "id": "dwp-pip-decision",
+  "domain": "benefits",
+  "expected": 8,
+  "caught": 8,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "Personal Independence Payment",
+    "canon": "Personal Independence Payment",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "benefit for people with a long-term health condition or disability"
+   },
+   {
+    "m": "PIP",
+    "canon": "Personal Independence Payment",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "benefit for people with a long-term health condition or disability"
+   },
+   {
+    "m": "daily living component",
+    "canon": "daily living component",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "the PIP part for everyday tasks"
+   },
+   {
+    "m": "mobility component",
+    "canon": "mobility component",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "the PIP part for getting around"
+   },
+   {
+    "m": "descriptors",
+    "canon": "descriptor",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "one of the activities DWP scores in a benefit assessment"
+   },
+   {
+    "m": "assessment",
+    "canon": "assessment",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "a check DWP uses to decide about your benefit"
+   },
+   {
+    "m": "mandatory reconsideration",
+    "canon": "mandatory reconsideration",
+    "dom": "benefits",
+    "conf": "high",
+    "expl": "ask DWP to look again at a benefit decision"
+   },
+   {
+    "m": "appeal",
+    "canon": "appeal",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "ask an independent tribunal or court to change a decision"
+   },
+   {
+    "m": "independent tribunal",
+    "canon": "tribunal",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "an independent panel that decides appeals"
+   }
+  ],
+  "rewrite": "Dear Mr Example, We have looked at your claim for the disability benefit (Personal Independence Payment) (the disability benefit). We have decided you are not entitled to the the PIP part for everyday tasks (daily living component) or the the PIP part for getting around (mobility component). This is because you did not score enough points against the one of the scored assessment activities (descriptors) at your a check to decide about your benefit (assessment). If you think this decision is wrong, you must ask us to look at it again (a ask DWP to look at the decision again (mandatory reconsideration)) before you can ask an independent tribunal or court to change the decision (appeal) to an independent appeal panel (independent tribunal)."
+ },
+ {
+  "id": "dwp-esa-wca",
+  "domain": "benefits",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "Work Capability Assessment",
+    "canon": "Work Capability Assessment",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "assessment of how your health affects your ability to work"
+   },
+   {
+    "m": "limited capability for work",
+    "canon": "limited capability for work",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "DWP accepts your health limits your ability to work"
+   },
+   {
+    "m": "support group",
+    "canon": "support group",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "group for people not expected to work or prepare for work"
+   },
+   {
+    "m": "Employment and Support Allowance",
+    "canon": "Employment and Support Allowance",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "benefit for people who cannot work because of illness or disability"
+   },
+   {
+    "m": "fit notes",
+    "canon": "fit note",
+    "dom": "benefits",
+    "conf": "high",
+    "expl": "note from a doctor saying you are not fit for work, or may be with changes"
+   },
+   {
+    "m": "mandatory reconsideration",
+    "canon": "mandatory reconsideration",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "ask DWP to look again at a benefit decision"
+   }
+  ],
+  "rewrite": "Dear Mrs Example, Following your assessment of how your health affects work (Work Capability Assessment), we have decided you have DWP accepts your health limits your ability to work (limited capability for work) and have been placed in the the group not expected to work (support group) for the sickness benefit (Employment and Support Allowance). You do not need to send doctor's note about fitness for work (fit notes). If your condition changes you must tell us straight away. If you disagree you can ask for a ask DWP to look at the decision again (mandatory reconsideration)."
+ },
+ {
+  "id": "council-tax-arrears",
+  "domain": "council",
+  "expected": 7,
+  "caught": 7,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "council tax arrears",
+    "canon": "council tax arrears",
+    "dom": "council",
+    "conf": "high",
+    "expl": "council tax that is overdue"
+   },
+   {
+    "m": "magistrates' court",
+    "canon": "magistrates' court",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "the court that deals with most criminal cases first"
+   },
+   {
+    "m": "liability order",
+    "canon": "liability order",
+    "dom": "council",
+    "conf": "medium",
+    "expl": "court confirmation that council tax is owed"
+   },
+   {
+    "m": "summons",
+    "canon": "summons",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "official order to attend court"
+   },
+   {
+    "m": "liability order",
+    "canon": "liability order",
+    "dom": "council",
+    "conf": "medium",
+    "expl": "court confirmation that council tax is owed"
+   },
+   {
+    "m": "enforcement agent",
+    "canon": "enforcement agent",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "person authorised to collect certain debts"
+   },
+   {
+    "m": "attachment of earnings",
+    "canon": "attachment of earnings",
+    "dom": "council",
+    "conf": "medium",
+    "expl": "money taken from your wages to pay a debt"
+   }
+  ],
+  "rewrite": "Dear Resident, Our records show overdue council tax (council tax arrears) of £842. 16 for the current year. If you do not pay or contact us within 14 days we will apply to the the magistrates' court (magistrates' court) for a court confirmation that the council says money is owed (liability order). A official order to attend court (summons) will be issued and costs added. Once a court confirmation that the council says money is owed is granted we may instruct an authorised debt collector (enforcement agent) or apply for an money taken from your wages to pay the debt (attachment of earnings)."
+ },
+ {
+  "id": "council-housing-benefit-overpayment",
+  "domain": "council",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "Housing Benefit",
+    "canon": "Housing Benefit",
+    "dom": "council",
+    "conf": "high",
+    "expl": "benefit that helps pay rent"
+   },
+   {
+    "m": "change of circumstances",
+    "canon": "change of circumstances",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "a change in your life that may affect your benefit"
+   },
+   {
+    "m": "overpayment",
+    "canon": "overpayment",
+    "dom": "benefits",
+    "conf": "medium",
+    "expl": "money paid to you by mistake that they want back"
+   },
+   {
+    "m": "recovery",
+    "canon": "recovery",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "collecting money they say you owe"
+   },
+   {
+    "m": "appeal",
+    "canon": "appeal",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "ask an independent tribunal or court to change a decision"
+   },
+   {
+    "m": "discretionary housing payment",
+    "canon": "discretionary housing payment",
+    "dom": "council",
+    "conf": "high",
+    "expl": "extra council money that may help with rent"
+   }
+  ],
+  "rewrite": "Dear Ms Example, We have recalculated your benefit that helps pay rent (Housing Benefit) following a a change that may affect your benefit (change of circumstances) you did not report. This has created an money paid by mistake that they want back (overpayment) of £1,204. We will recover this by reducing your weekly benefit (collecting money they say you owe (recovery)). If you disagree you have one month to ask an independent tribunal or court to change the decision (appeal). You may apply for a extra council help with rent (discretionary housing payment) if you are struggling to pay your rent."
+ },
+ {
+  "id": "housing-section21",
+  "domain": "housing",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "Tenant",
+    "canon": "tenant",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "the person renting the property"
+   },
+   {
+    "m": "Section 21",
+    "canon": "Section 21 notice",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "notice that a landlord may use to start ending a tenancy"
+   },
+   {
+    "m": "assured shorthold tenancy",
+    "canon": "assured shorthold tenancy",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "the most common type of private rented tenancy"
+   },
+   {
+    "m": "notice to quit",
+    "canon": "notice to quit",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "notice telling a tenant the landlord wants the tenancy to end"
+   },
+   {
+    "m": "tenancy agreement",
+    "canon": "tenancy agreement",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "the contract between tenant and landlord"
+   },
+   {
+    "m": "possession proceedings",
+    "canon": "possession proceedings",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "court process about whether someone must leave a home"
+   },
+   {
+    "m": "deposit",
+    "canon": "deposit",
+    "dom": "housing",
+    "conf": "medium",
+    "expl": "money held as protection against damage or unpaid rent"
+   }
+  ],
+  "rewrite": "Dear person renting the property (Tenant), We are writing to give you notice under notice that may start the process of ending your tenancy (Section 21) of the Housing Act 1988. Your the usual private rented tenancy (assured shorthold tenancy) will end on 30 April and you must leave the property by that date. This notice that the landlord wants the tenancy to end (notice to quit) does not end your the rental contract (tenancy agreement) immediately; if you do not leave we may start court process about whether you must leave the property (possession proceedings) in court. Your money held as security (deposit) is held in a government-backed scheme."
+ },
+ {
+  "id": "housing-arrears-nosp",
+  "domain": "housing",
+  "expected": 7,
+  "caught": 7,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "rent arrears",
+    "canon": "rent arrears",
+    "dom": "housing",
+    "conf": "medium",
+    "expl": "rent that is overdue"
+   },
+   {
+    "m": "Notice of Seeking Possession",
+    "canon": "Notice of Seeking Possession",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "formal warning that a landlord may ask the court to end your tenancy"
+   },
+   {
+    "m": "Section 8",
+    "canon": "Section 8 notice",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "landlord notice relying on a legal ground to end a tenancy"
+   },
+   {
+    "m": "Ground 8",
+    "canon": "Ground 8",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "a legal ground based on serious rent arrears"
+   },
+   {
+    "m": "arrears",
+    "canon": "arrears",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "money that should already have been paid but has not been paid"
+   },
+   {
+    "m": "possession order",
+    "canon": "possession order",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "court order saying a landlord can take back a property"
+   },
+   {
+    "m": "suspended possession order",
+    "canon": "suspended possession order",
+    "dom": "housing",
+    "conf": "medium",
+    "expl": "court order that lets you stay if you keep to payment terms"
+   },
+   {
+    "m": "arrears",
+    "canon": "rent arrears",
+    "dom": "housing",
+    "conf": "medium",
+    "expl": "rent that is overdue"
+   },
+   {
+    "m": "tenancy",
+    "canon": "tenancy",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "the legal arrangement for renting a property"
+   }
+  ],
+  "rewrite": "Dear Mr Example, Your overdue rent payments (rent arrears) now stand at £1,530. We enclose a formal warning the landlord may go to court (Notice of Seeking Possession) under landlord notice based on a legal ground (Section 8), the serious rent arrears ground (Ground 8) of the Housing Act 1988. If the overdue payment (arrears) are not cleared we will apply to court for a court order to take back the property (possession order). The court may grant a court order letting you stay if you keep to the terms (suspended possession order) if you agree to pay the overdue rent payments by instalments and keep to the terms of your rental agreement (tenancy)."
+ },
+ {
+  "id": "housing-disrepair",
+  "domain": "housing",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "Housing Association",
+    "canon": "housing association",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "a not-for-profit landlord providing social housing"
+   },
+   {
+    "m": "disrepair",
+    "canon": "disrepair",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "damage or faults in a rented home that need fixing"
+   },
+   {
+    "m": "damp and mould",
+    "canon": "damp and mould",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "moisture and mould growth in a home, which can affect health"
+   },
+   {
+    "m": "landlord",
+    "canon": "landlord",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "the owner or provider of the rented property"
+   },
+   {
+    "m": "repairing obligation",
+    "canon": "repairing obligation",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "the landlord's legal duty to carry out certain repairs"
+   },
+   {
+    "m": "tenancy agreement",
+    "canon": "tenancy agreement",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "the contract between tenant and landlord"
+   },
+   {
+    "m": "environmental health",
+    "canon": "environmental health",
+    "dom": "council",
+    "conf": "high",
+    "expl": "council team that deals with unsafe housing and health risks"
+   },
+   {
+    "m": "Housing Ombudsman",
+    "canon": "Housing Ombudsman",
+    "dom": "housing",
+    "conf": "high",
+    "expl": "independent service for complaints about social landlords"
+   }
+  ],
+  "rewrite": "Dear social housing landlord (Housing Association), I am reporting damage or faults needing repair (disrepair) at my home: damp and mould growth (damp and mould) in the bedroom and a leaking roof. As my person or company renting out the property (landlord) you have a the landlord's duty to do repairs (repairing obligation) under the the rental contract (tenancy agreement). If this is not resolved I will contact the council team for unsafe housing (environmental health) at the council and then the the independent housing complaints service (Housing Ombudsman)."
+ },
+ {
+  "id": "debt-default-notice",
+  "domain": "debt",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "default notice",
+    "canon": "default notice",
+    "dom": "debt",
+    "conf": "high",
+    "expl": "formal warning that a credit agreement is behind"
+   },
+   {
+    "m": "Consumer Credit Act",
+    "canon": "Consumer Credit Act",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "the law that protects people who borrow money"
+   },
+   {
+    "m": "arrears",
+    "canon": "arrears",
+    "dom": "housing",
+    "conf": "medium",
+    "expl": "money that should already have been paid but has not been paid"
+   },
+   {
+    "m": "terminate your agreement",
+    "canon": "termination",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "ending an agreement"
+   },
+   {
+    "m": "termination",
+    "canon": "termination",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "ending an agreement"
+   },
+   {
+    "m": "default",
+    "canon": "default",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "falling behind on a credit agreement so it is recorded as broken"
+   },
+   {
+    "m": "credit reference agencies",
+    "canon": "credit reference agency",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "company that holds records of borrowing and repayments"
+   }
+  ],
+  "rewrite": "Dear Customer, This is a formal warning that payments are behind (default notice) served under Section 87(1) of the the borrowing protection law (Consumer Credit Act) 1974. You are in overdue payment (arrears) of £312. 45. If you do not pay within 14 days we may ending the agreement (end your agreement) (ending the agreement), demand the full balance, and register a seriously behind on a credit agreement (default) with company holding your credit record (credit reference agencies), which may affect your ability to obtain credit."
+ },
+ {
+  "id": "debt-bailiff-visit",
+  "domain": "debt",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "enforcement",
+    "canon": "enforcement",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "taking steps to make someone obey a court order or pay"
+   },
+   {
+    "m": "bailiffs",
+    "canon": "enforcement agent",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "person authorised to collect certain debts"
+   },
+   {
+    "m": "Notice of Enforcement",
+    "canon": "Notice of Enforcement",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "formal warning before bailiffs can visit"
+   },
+   {
+    "m": "controlled goods agreement",
+    "canon": "controlled goods agreement",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "agreement where bailiffs list goods but leave them while you pay"
+   },
+   {
+    "m": "county court judgment",
+    "canon": "CCJ",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "a county court order saying someone owes money"
+   },
+   {
+    "m": "CCJ",
+    "canon": "CCJ",
+    "dom": "debt",
+    "conf": "medium",
+    "expl": "a county court order saying someone owes money"
+   }
+  ],
+  "rewrite": "Dear Occupier, We are forcing compliance through legal steps (enforcement) agents (authorised debt collector (bailiffs)) acting on behalf of the council. A formal warning before bailiffs can visit (Notice of Enforcement) was sent to you giving 7 clear days to pay. We will attend your address to take control of goods unless payment is made or a agreement listing goods while you pay (controlled goods agreement) is signed. This relates to an unpaid county court debt judgment (county court judgment) (county court debt judgment)."
+ },
+ {
+  "id": "debt-breathing-space",
+  "domain": "debt",
+  "expected": 5,
+  "caught": 5,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "debt adviser",
+    "canon": "debt advice",
+    "dom": "debt",
+    "conf": "high",
+    "expl": "free help to deal with debts"
+   },
+   {
+    "m": "Breathing Space",
+    "canon": "Breathing Space",
+    "dom": "debt",
+    "conf": "high",
+    "expl": "60 days where most creditors must pause enforcement and freeze interest"
+   },
+   {
+    "m": "Debt Respite Scheme",
+    "canon": "Debt Respite Scheme",
+    "dom": "debt",
+    "conf": "high",
+    "expl": "the official name for Breathing Space"
+   },
+   {
+    "m": "creditors",
+    "canon": "creditor",
+    "dom": "debt",
+    "conf": "high",
+    "expl": "a person or company you owe money to"
+   },
+   {
+    "m": "enforcement",
+    "canon": "enforcement",
+    "dom": "debt",
+    "conf": "high",
+    "expl": "taking steps to make someone obey a court order or pay"
+   },
+   {
+    "m": "debt advice",
+    "canon": "debt advice",
+    "dom": "debt",
+    "conf": "high",
+    "expl": "free help to deal with debts"
+   }
+  ],
+  "rewrite": "Dear Ms Example, Your free help with debts (debt adviser) has registered you for 60-day pause on debt enforcement (Breathing Space) under the the Breathing Space scheme (Debt Respite Scheme). For 60 days most company you owe money to (creditors) must stop forcing compliance through legal steps (enforcement) action and freeze interest and charges. You must continue to pay your ongoing bills and keep in contact with your free help with debts provider."
+ },
+ {
+  "id": "nhs-referral",
+  "domain": "medical",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "GP",
+    "canon": "GP",
+    "dom": "medical",
+    "conf": "high",
+    "expl": "your local doctor"
+   },
+   {
+    "m": "referral",
+    "canon": "referral",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "being sent to another service or specialist"
+   },
+   {
+    "m": "referral",
+    "canon": "referral",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "being sent to another service or specialist"
+   },
+   {
+    "m": "triaged",
+    "canon": "triage",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "sorting patients by how urgent their need is"
+   },
+   {
+    "m": "consultant",
+    "canon": "consultant",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "a senior specialist doctor"
+   },
+   {
+    "m": "outpatient",
+    "canon": "outpatient",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "hospital appointment without staying overnight"
+   },
+   {
+    "m": "waiting list",
+    "canon": "waiting list",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "the list of people waiting for treatment or an appointment"
+   },
+   {
+    "m": "GP",
+    "canon": "GP",
+    "dom": "medical",
+    "conf": "high",
+    "expl": "your local doctor"
+   },
+   {
+    "m": "NHS",
+    "canon": "NHS",
+    "dom": "medical",
+    "conf": "high",
+    "expl": "the National Health Service"
+   }
+  ],
+  "rewrite": "Dear Patient, Your your local doctor (GP) has made a being sent to a specialist or service (referral) to the cardiology department. Your being sent to a specialist or service will be sorting by urgency (triaged) by a senior specialist doctor (consultant) and you will be added to the hospital appointment without staying overnight (outpatient) list of people waiting for treatment (waiting list). We will write to you with an appointment. If your symptoms worsen, contact your your local doctor or the National Health Service (NHS) 111."
+ },
+ {
+  "id": "nhs-discharge",
+  "domain": "medical",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "discharged",
+    "canon": "discharge",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "leaving hospital after treatment"
+   },
+   {
+    "m": "diagnosis",
+    "canon": "diagnosis",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "the medical name for what is wrong"
+   },
+   {
+    "m": "discharge summary",
+    "canon": "discharge",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "leaving hospital after treatment"
+   },
+   {
+    "m": "prescription",
+    "canon": "prescription",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "authorisation for medicine from a pharmacy"
+   },
+   {
+    "m": "dosage",
+    "canon": "dosage",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "how much medicine to take and how often"
+   },
+   {
+    "m": "follow-up appointment",
+    "canon": "follow-up",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "a later check after treatment"
+   },
+   {
+    "m": "contraindication",
+    "canon": "contraindication",
+    "dom": "medical",
+    "conf": "medium",
+    "expl": "a reason a treatment or medicine may not be safe for you"
+   }
+  ],
+  "rewrite": "Dear Mrs Example, You were leaving hospital (discharged) from hospital on 4 January following treatment. Your medical name for what is wrong (diagnosis) is recorded in the enclosed leaving hospital. Please take your authorisation for medicine (prescription) medication at the stated how much medicine to take (dosage) and attend a later check after treatment (follow-up appointment) in six weeks. Tell your pharmacist about any reason a treatment may not be safe for you (contraindication) or allergy."
+ },
+ {
+  "id": "nhs-mental-health-section",
+  "domain": "mental health",
+  "expected": 7,
+  "caught": 7,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "detained",
+    "canon": "detained",
+    "dom": "mental health",
+    "conf": "medium",
+    "expl": "kept in hospital under the Mental Health Act"
+   },
+   {
+    "m": "Section 2 of the Mental Health Act",
+    "canon": "Section 2",
+    "dom": "mental health",
+    "conf": "medium",
+    "expl": "detention in hospital for assessment under the Mental Health Act"
+   },
+   {
+    "m": "Approved Mental Health Professional",
+    "canon": "Approved Mental Health Professional",
+    "dom": "mental health",
+    "conf": "high",
+    "expl": "professional who can apply for someone to be detained for assessment"
+   },
+   {
+    "m": "nearest relative",
+    "canon": "nearest relative",
+    "dom": "mental health",
+    "conf": "high",
+    "expl": "a family member with specific rights under the Mental Health Act"
+   },
+   {
+    "m": "appeal to a tribunal",
+    "canon": "appeal",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "ask an independent tribunal or court to change a decision"
+   },
+   {
+    "m": "independent advocate",
+    "canon": "advocate",
+    "dom": "mental health",
+    "conf": "medium",
+    "expl": "someone who helps you understand your rights and speak up"
+   }
+  ],
+  "rewrite": "Dear Mr Example, You have been kept in hospital under the Mental Health Act (detained) in hospital under detention in hospital for assessment (Section 2 of the Mental Health Act) 1983 for assessment. An professional who assesses for detention (Approved Mental Health Professional) made the application. Your family member with Mental Health Act rights (nearest relative) has been informed. You have the right to ask an independent tribunal or court to change the decision (appeal to a tribunal) and to speak to an independent person who helps you speak up (independent advocate)."
+ },
+ {
+  "id": "court-claim-form",
+  "domain": "legal",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "County Court",
+    "canon": "county court",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "the court that deals with most civil money claims"
+   },
+   {
+    "m": "claim form",
+    "canon": "claim form",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "the court document that starts a civil claim"
+   },
+   {
+    "m": "particulars of claim",
+    "canon": "particulars of claim",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "the details of what the claimant says happened and what they want"
+   },
+   {
+    "m": "acknowledgment of service",
+    "canon": "acknowledgment of service",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "form telling the court you received a claim and what you intend to do"
+   },
+   {
+    "m": "defence",
+    "canon": "defence",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "your formal response explaining why a claim should not succeed"
+   },
+   {
+    "m": "claimant",
+    "canon": "claimant",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "the person bringing a claim, or claiming a benefit"
+   },
+   {
+    "m": "default judgment",
+    "canon": "default judgment",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "court decision against you because you did not respond in time"
+   }
+  ],
+  "rewrite": "In the the civil court (County Court). A the document starting a court claim (claim form) has been issued against you. The details of the court claim (particulars of claim) are enclosed. You must file an form confirming you received the claim (acknowledgment of service) within 14 days if you intend to defend, and a your formal response to the claim (defence) within 28 days. If you do not respond, the the person making the claim (claimant) may obtain court decision because you did not respond (default judgment) against you."
+ },
+ {
+  "id": "court-summons-magistrates",
+  "domain": "legal",
+  "expected": 7,
+  "caught": 7,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "summoned",
+    "canon": "summons",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "official order to attend court"
+   },
+   {
+    "m": "magistrates' court",
+    "canon": "magistrates' court",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "the court that deals with most criminal cases first"
+   },
+   {
+    "m": "enter a plea",
+    "canon": "plea",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "your formal answer in court: guilty or not guilty"
+   },
+   {
+    "m": "guilty",
+    "canon": "guilty",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "admitting, or being found to have committed, an offence"
+   },
+   {
+    "m": "not guilty",
+    "canon": "not guilty",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "denying an offence, so the case must be proved"
+   },
+   {
+    "m": "legal aid",
+    "canon": "legal aid",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "public money that may help pay for legal advice or representation"
+   },
+   {
+    "m": "duty solicitor",
+    "canon": "duty solicitor",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "free solicitor available at court or the police station"
+   },
+   {
+    "m": "summons",
+    "canon": "summons",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "official order to attend court"
+   }
+  ],
+  "rewrite": "You are official order to attend court (summoned) to attend the the magistrates' court (magistrates' court) on 18 February. You will be asked to your answer in court: guilty or not guilty (enter a plea) of admitting or found to have committed the offence (guilty) or denying the offence (not guilty). You may be entitled to help paying for legal advice (legal aid), and a free solicitor at court or the police station (duty solicitor) will be available at court. Bring this official order to attend court and identification with you."
+ },
+ {
+  "id": "employment-disciplinary",
+  "domain": "employment",
+  "expected": 7,
+  "caught": 7,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "disciplinary hearing",
+    "canon": "disciplinary hearing",
+    "dom": "employment",
+    "conf": "high",
+    "expl": "formal work meeting about alleged conduct or performance issues"
+   },
+   {
+    "m": "gross misconduct",
+    "canon": "gross misconduct",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "very serious wrongdoing at work that can lead to dismissal without notice"
+   },
+   {
+    "m": "suspension on full pay",
+    "canon": "suspension",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "being told not to come to work while something is investigated"
+   },
+   {
+    "m": "right to be accompanied",
+    "canon": "right to be accompanied",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "the right to bring a union rep or colleague to certain meetings"
+   },
+   {
+    "m": "union representative",
+    "canon": "trade union",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "organisation that represents workers"
+   },
+   {
+    "m": "dismissal",
+    "canon": "dismissal",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "being sacked from your job"
+   },
+   {
+    "m": "appeal",
+    "canon": "appeal",
+    "dom": "legal",
+    "conf": "medium",
+    "expl": "ask an independent tribunal or court to change a decision"
+   },
+   {
+    "m": "Acas",
+    "canon": "Acas",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "the independent service for workplace advice and conciliation"
+   }
+  ],
+  "rewrite": "Dear Employee, You are invited to a formal work meeting about concerns (disciplinary hearing) on 22 January to consider allegations of very serious wrongdoing at work (gross misconduct). You remain on told not to come to work during an investigation (suspension on full pay). You have the right to bring a rep or colleague (right to be accompanied) by a trade workers' representative organisation (union representative) or a colleague. If the outcome is being sacked (dismissal) you will have the right of ask an independent tribunal or court to change the decision (appeal). the workplace advice and conciliation service (Acas) guidance applies to this process."
+ },
+ {
+  "id": "employment-redundancy",
+  "domain": "employment",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "redundancy",
+    "canon": "redundancy",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "losing your job because the role is no longer needed"
+   },
+   {
+    "m": "consultation period",
+    "canon": "consultation",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "discussions with staff before changes such as redundancies"
+   },
+   {
+    "m": "redundancy",
+    "canon": "redundancy",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "losing your job because the role is no longer needed"
+   },
+   {
+    "m": "notice period",
+    "canon": "notice period",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "the warning time required before a job or tenancy ends"
+   },
+   {
+    "m": "statutory redundancy pay",
+    "canon": "statutory redundancy pay",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "the minimum redundancy payment set by law"
+   },
+   {
+    "m": "settlement agreement",
+    "canon": "settlement agreement",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "legal agreement to end employment or settle a dispute, usually for a payment"
+   },
+   {
+    "m": "Acas",
+    "canon": "Acas",
+    "dom": "employment",
+    "conf": "medium",
+    "expl": "the independent service for workplace advice and conciliation"
+   }
+  ],
+  "rewrite": "Dear Ms Example, Your role is at risk of losing your job because the role is no longer needed (redundancy). We will begin a discussions before changes are decided (consultation period) of 30 days. If losing your job because the role is no longer needed is confirmed you will receive your required warning time (notice period) and minimum redundancy payment set by law (statutory redundancy pay) based on your length of service. We may offer a legal agreement to settle and give up claims (settlement agreement), for which you should take independent advice; the workplace advice and conciliation service (Acas) can explain your rights."
+ },
+ {
+  "id": "police-bail",
+  "domain": "police",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "arrested",
+    "canon": "arrested",
+    "dom": "police",
+    "conf": "medium",
+    "expl": "taken into police custody on suspicion of an offence"
+   },
+   {
+    "m": "taken into custody",
+    "canon": "custody",
+    "dom": "police",
+    "conf": "medium",
+    "expl": "being held by the police"
+   },
+   {
+    "m": "caution",
+    "canon": "caution",
+    "dom": "police",
+    "conf": "medium",
+    "expl": "formal police warning, or the warning given before questioning"
+   },
+   {
+    "m": "released under investigation",
+    "canon": "released under investigation",
+    "dom": "police",
+    "conf": "high",
+    "expl": "allowed to leave while police continue enquiries"
+   },
+   {
+    "m": "police bail",
+    "canon": "police bail",
+    "dom": "police",
+    "conf": "high",
+    "expl": "release from custody with conditions and a return date"
+   },
+   {
+    "m": "charged",
+    "canon": "charged",
+    "dom": "police",
+    "conf": "medium",
+    "expl": "formally accused of an offence, usually leading to court"
+   },
+   {
+    "m": "solicitor",
+    "canon": "solicitor",
+    "dom": "legal",
+    "conf": "high",
+    "expl": "a qualified lawyer who advises and represents people"
+   }
+  ],
+  "rewrite": "Dear Mr Example, You were taken into police custody (arrested) and held by the police (taken into custody), where you were interviewed under formal police warning (caution). You have been allowed to leave while police continue enquiries (released under investigation) / on release from custody with conditions (police bail) to return on 3 March. You have not been formally accused of an offence (charged). You are entitled to free legal advice from a qualified lawyer (solicitor)."
+ },
+ {
+  "id": "police-victim-update",
+  "domain": "police",
+  "expected": 6,
+  "caught": 6,
+  "missed": [],
+  "missedAcr": [],
+  "detections": [
+   {
+    "m": "crime reference number",
+    "canon": "crime reference number",
+    "dom": "police",
+    "conf": "medium",
+    "expl": "the police reference for a reported crime"
+   },
+   {
+    "m": "investigation",
+    "canon": "investigation",
+    "dom": "police",
+    "conf": "medium",
+    "expl": "police enquiries into a reported crime"
+   },
+   {
+    "m": "victim",
+    "canon": "victim",
+    "dom": "police",
+    "conf": "medium",
+    "expl": "the person harmed by a crime"
+   },
+   {
+    "m": "Crown Prosecution Service",
+    "canon": "Crown Prosecution Service",
+    "dom": "police",
+    "conf": "medium",
+    "expl": "the service that decides whether to charge and prosecutes criminal cases"
+   },
+   {
+    "m": "CPS",
+    "canon": "Crown Prosecution Service",
+    "dom": "police",
+    "conf": "medium",
+    "expl": "the service that decides whether to charge and prosecutes criminal cases"
+   },
+   {
+    "m": "charge",
+    "canon": "charged",
+    "dom": "police",
+    "conf": "medium",
+    "expl": "formally accused of an offence, usually leading to court"
+   }
+  ],
+  "rewrite": "Dear Ms Example, Thank you for reporting this crime. Your police reference number for the crime (crime reference number) is at the top of this letter. The police enquiries (investigation) is ongoing and, as the person harmed by the crime (victim), you will be updated every 28 days. If a suspect is identified, the file may be sent to the the prosecution service (Crown Prosecution Service) (the prosecution service) to decide whether to formally accused of an offence (charge)."
+ }
+]

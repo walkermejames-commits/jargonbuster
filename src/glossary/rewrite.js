@@ -35,10 +35,25 @@ function applySentenceCleanup(sentence) {
 function replaceDetections(text, detections) {
   let cursor = 0;
   let rewritten = "";
+  const substituted = new Set();
 
   for (const detection of detections) {
     rewritten += text.slice(cursor, detection.start);
-    rewritten += detection.replacementSuggestion || detection.matchedText;
+
+    // Rewrite safety: only high/medium-confidence detections are
+    // substituted. Low-confidence matches keep the original wording
+    // rather than risk inserting a wrong explanation into the letter.
+    if (detection.confidence === "low" || !detection.replacementSuggestion) {
+      rewritten += detection.matchedText;
+    } else if (substituted.has(detection.canonicalTerm)) {
+      rewritten += detection.replacementSuggestion;
+    } else {
+      // First use keeps the original term in brackets so the reader
+      // can match the plain English back to the letter.
+      substituted.add(detection.canonicalTerm);
+      rewritten += `${detection.replacementSuggestion} (${detection.matchedText})`;
+    }
+
     cursor = detection.end;
   }
 
