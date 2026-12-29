@@ -1,0 +1,152 @@
+{
+  "domain": "debt",
+  "entries": [
+    {
+      "term": "Affordability assessment for debt repayment",
+      "aliases": [
+        "debt repayment affordability assessment",
+        "income and expenditure assessment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "debt",
+      "ambiguity": "Lenders and other services also assess affordability for different decisions.",
+      "definition": "A review of what you have available to pay after essential costs.",
+      "exampleSentence": "We need an affordability assessment for debt repayment before we agree instalments.",
+      "whatToCheck": "Check the expenses included and explain any recent changes in income or essential costs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Full and final settlement offer",
+      "aliases": [
+        "full and final debt settlement",
+        "full and final offer"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "debt",
+      "ambiguity": "Settlement can also mean resolving an employment or legal claim.",
+      "definition": "An offer to settle a debt, sometimes for less than the balance. The terms determine whether anything can be collected afterwards.",
+      "exampleSentence": "Our full and final settlement offer remains open until the date shown.",
+      "whatToCheck": "Get written terms saying what balance will be cleared and how the account will be recorded.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Assignment of debt",
+      "aliases": [
+        "debt assignment",
+        "notice of assignment of debt"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "debt",
+      "ambiguity": null,
+      "definition": "A transfer of the right to collect a debt from one creditor to another.",
+      "exampleSentence": "This notice confirms the assignment of debt to the company named above.",
+      "whatToCheck": "Check the former creditor, new creditor and balance before changing where you pay.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Default sum notice",
+      "aliases": [
+        "notice of default sums"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "debt",
+      "ambiguity": null,
+      "definition": "A notice under consumer credit rules about charges added for a breach such as missing a payment.",
+      "exampleSentence": "Your notice of default sums lists a late payment charge.",
+      "whatToCheck": "Check which agreement and payment the charge relates to and ask for an explanation if it is wrong.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice of sums in arrears",
+      "aliases": [
+        "consumer credit notice of sums in arrears"
+      ],
+      "caseSensitiveAliases": [
+        "NOSIA"
+      ],
+      "domain": "debt",
+      "ambiguity": null,
+      "definition": "A formal notice giving overdue amounts under certain credit agreements after arrears reach the relevant trigger.",
+      "exampleSentence": "The enclosed notice of sums in arrears sets out missed payments.",
+      "whatToCheck": "Compare it with your statements and ask about affordable options if you cannot pay the amount shown.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Mental health crisis breathing space",
+      "aliases": [
+        "mental health crisis moratorium"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "debt",
+      "ambiguity": null,
+      "definition": "A form of Breathing Space in England and Wales for eligible people receiving qualifying mental health crisis treatment. It pauses certain collection actions.",
+      "exampleSentence": "We have been notified of your mental health crisis breathing space.",
+      "whatToCheck": "Ask your debt adviser which debts are included and what can still be paid or pursued.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Debt management plan",
+      "aliases": [
+        "debt management repayment plan"
+      ],
+      "caseSensitiveAliases": [
+        "DMP"
+      ],
+      "domain": "debt",
+      "ambiguity": null,
+      "definition": "An informal plan to make affordable payments towards debts, often managed by an adviser or provider.",
+      "exampleSentence": "Your debt management plan statement lists payments to your creditors.",
+      "whatToCheck": "Check which debts are covered and whether any provider fees or continued interest apply.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice of enforcement agent attendance",
+      "aliases": [
+        "enforcement agent attendance notice"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "debt",
+      "ambiguity": null,
+      "definition": "A notice or record saying an enforcement agent plans to attend or has attended about a debt.",
+      "exampleSentence": "This notice of enforcement agent attendance relates to the balance shown above.",
+      "whatToCheck": "Check which debt and creditor are named, what stage it has reached and how to dispute an error.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "County Court warrant of possession",
+      "aliases": [
+        "county court possession warrant"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "debt",
+      "ambiguity": "A warrant of control is used to enforce a money judgment.",
+      "definition": "An authority for a County Court bailiff to enforce a possession order and recover a property.",
+      "exampleSentence": "We have applied for a County Court warrant of possession.",
+      "whatToCheck": "Check with the court whether the warrant has been issued and get urgent housing advice about any eviction date.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Reduced payment arrangement",
+      "aliases": [
+        "reduced debt payment arrangement"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "debt",
+      "ambiguity": null,
+      "definition": "An agreement to pay a creditor less than the usual instalment, often for a specified period.",
+      "exampleSentence": "Your reduced payment arrangement will be reviewed after three months.",
+      "whatToCheck": "Check whether interest or charges continue and when the amount will be reviewed.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

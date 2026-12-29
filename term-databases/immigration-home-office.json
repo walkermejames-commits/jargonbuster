@@ -1,0 +1,1113 @@
+{
+  "domain": "immigration-home-office",
+  "entries": [
+    {
+      "term": "Leave to remain",
+      "aliases": [
+        "permission to stay",
+        "permission to remain"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Leave can also mean time off work or permission from a court.",
+      "definition": "Permission under immigration rules to stay in the UK. Check whether it has an end date and what conditions apply.",
+      "exampleSentence": "You have been granted leave to remain under the family route.",
+      "whatToCheck": "Check the start and end dates and your work, study and public funds conditions.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Indefinite Leave to Remain",
+      "aliases": [
+        "indefinite permission to stay"
+      ],
+      "caseSensitiveAliases": [
+        "ILR"
+      ],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Permission to live in the UK without a fixed end date, subject to the rules on keeping the status.",
+      "exampleSentence": "Your application for Indefinite Leave to Remain has been granted.",
+      "whatToCheck": "Check your immigration status record and the rules if you plan to spend time outside the UK.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Limited leave to remain",
+      "aliases": [
+        "limited leave",
+        "limited permission to stay"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Permission to stay in the UK until a set date, with conditions that depend on the route.",
+      "exampleSentence": "You have been granted limited leave to remain until the date shown.",
+      "whatToCheck": "Check your conditions and what application, if any, is needed before expiry.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Asylum claim",
+      "aliases": [
+        "claim for asylum"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A request for protection because you fear persecution or serious harm if returned to your country.",
+      "exampleSentence": "Your asylum claim has been registered.",
+      "whatToCheck": "Keep the acknowledgement and tell the Home Office if your contact details change.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Asylum seeker",
+      "aliases": [
+        "asylum applicant"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Someone who has asked for asylum and is waiting for a final decision on the claim.",
+      "exampleSentence": "This service is available to an asylum seeker who meets the other eligibility conditions.",
+      "whatToCheck": "Ask the named service what proof of your pending claim it needs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Refugee status",
+      "aliases": [
+        "recognition as a refugee"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Recognition that someone meets the legal definition of a refugee and qualifies for that protection.",
+      "exampleSentence": "We have granted you refugee status.",
+      "whatToCheck": "Check the related permission, how long it lasts and what the letter says about your next steps.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Humanitarian protection",
+      "aliases": [
+        "grant of humanitarian protection"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Protection for some people who face a real risk of serious harm if returned and do not qualify as refugees.",
+      "exampleSentence": "You have been granted humanitarian protection.",
+      "whatToCheck": "Check the permission dates, conditions and what the decision says about family members.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Discretionary leave",
+      "aliases": [
+        "discretionary leave to remain"
+      ],
+      "caseSensitiveAliases": [
+        "DL"
+      ],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Time-limited permission granted in particular circumstances under Home Office policy.",
+      "exampleSentence": "We have granted discretionary leave for the period shown.",
+      "whatToCheck": "Check your conditions and ask an adviser about any extension before it expires.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "UK visa",
+      "aliases": [
+        "uk visa application",
+        "visa for the uk"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Visa can also be the name of a payment card network.",
+      "definition": "Permission connected to entering or staying in the UK for a specified purpose.",
+      "exampleSentence": "We have received your UK visa application.",
+      "whatToCheck": "Check the route and application reference before uploading documents or paying a fee.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Entry clearance",
+      "aliases": [
+        "entry clearance application"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Permission sought before travelling to the UK, usually through an application made outside the country.",
+      "exampleSentence": "Your entry clearance application has been granted.",
+      "whatToCheck": "Check when you can travel and how to show your status.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Certificate of Sponsorship",
+      "aliases": [
+        "certificate of sponsorship reference"
+      ],
+      "caseSensitiveAliases": [
+        "CoS"
+      ],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "An electronic record a licensed employer assigns to support a sponsored work visa application.",
+      "exampleSentence": "Enter your Certificate of Sponsorship reference when you apply.",
+      "whatToCheck": "Check that your details, job and employer match the record.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Licensed sponsor",
+      "aliases": [
+        "licensed worker sponsor",
+        "licensed student sponsor"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "An organisation the Home Office has authorised to support applications under particular worker or student routes.",
+      "exampleSentence": "Your application names a licensed sponsor that must confirm your place.",
+      "whatToCheck": "Check the relevant official register and ask the organisation to confirm its details.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Biometric Residence Permit",
+      "aliases": [
+        "biometric residence permits"
+      ],
+      "caseSensitiveAliases": [
+        "BRP"
+      ],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A former physical card that showed immigration permission. The UK has moved to digital status records for people granted an eVisa.",
+      "exampleSentence": "You should now use your eVisa to show the status previously recorded on your Biometric Residence Permit.",
+      "whatToCheck": "Check the permission in your UKVI account separately from any date printed on the card.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "eVisa",
+      "aliases": [
+        "digital immigration status"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "The online Home Office record of your identity, UK immigration permission and conditions.",
+      "exampleSentence": "Your eVisa is available in your UKVI account.",
+      "whatToCheck": "Check that your details and current passport are linked correctly, especially before travel.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration status share code",
+      "aliases": [
+        "share code for your immigration status",
+        "right to work share code",
+        "right to rent share code"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Share codes can also be used to give access to a driving licence record.",
+      "definition": "A temporary code that lets someone check the relevant part of your UK immigration status online.",
+      "exampleSentence": "Generate a right to work share code for your employer.",
+      "whatToCheck": "Choose the right purpose when creating the code and check its expiry date.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Right to work check",
+      "aliases": [
+        "right-to-work check"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "An employer checks that you have permission to do the work offered in the UK.",
+      "exampleSentence": "We need to complete a right to work check before your start date.",
+      "whatToCheck": "Check what evidence is accepted for your status and ask payroll or recruitment who handles it.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Right to rent check",
+      "aliases": [
+        "right-to-rent check"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A landlord or agent in England checks that an adult can legally rent the property under immigration rules.",
+      "exampleSentence": "Please provide evidence for your right to rent check.",
+      "whatToCheck": "Confirm the check is for an address in England and see which documents or code can be used.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "No recourse to public funds",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "NRPF"
+      ],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A condition that limits access to certain benefits and housing assistance listed as public funds in immigration rules.",
+      "exampleSentence": "Your permission has a no recourse to public funds condition.",
+      "whatToCheck": "Check which help counts as public funds and seek regulated advice before making a claim if unsure.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Destitution for asylum support",
+      "aliases": [
+        "destitute for asylum support",
+        "destitution assessment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Other support schemes may use different tests for destitution.",
+      "definition": "An asylum support test about whether you have suitable accommodation and enough to meet essential living needs.",
+      "exampleSentence": "We will consider your destitution assessment before deciding your support application.",
+      "whatToCheck": "Check what evidence is needed about your accommodation, money and essential needs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Asylum support",
+      "aliases": [
+        "asylum accommodation and support"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Home Office help with accommodation, money for essentials, or both for people who meet the relevant asylum support rules.",
+      "exampleSentence": "We have received your application for asylum support.",
+      "whatToCheck": "Check what kind of help you applied for and contact the asylum support service if your circumstances change.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Section 95 support",
+      "aliases": [
+        "section 95 asylum support",
+        "support under section 95"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Support under the Immigration and Asylum Act 1999 for eligible people who are destitute and generally have an asylum claim or appeal pending.",
+      "exampleSentence": "Your Section 95 support will start on the date stated.",
+      "whatToCheck": "Check what accommodation or payments are included and what changes you need to report.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Section 4 support",
+      "aliases": [
+        "section 4 asylum support",
+        "section 4(2) support"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Basic support that some destitute people with refused asylum claims may qualify for if they meet further conditions.",
+      "exampleSentence": "We have made a decision on your Section 4 support application.",
+      "whatToCheck": "Check the reasons and any appeal route or deadline. Ask a specialist asylum support adviser if you need help.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Dispersal accommodation",
+      "aliases": [
+        "asylum dispersal accommodation"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Housing allocated by the Home Office or its contractor in an area where it has space.",
+      "exampleSentence": "You have been allocated dispersal accommodation from the date shown.",
+      "whatToCheck": "Check move details and tell the support service about health, accessibility or safety needs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration reporting conditions",
+      "aliases": [
+        "immigration reporting requirement",
+        "reporting condition of your immigration bail"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Requirements to check in with the Home Office as part of an immigration process or bail conditions.",
+      "exampleSentence": "Your immigration reporting conditions require you to attend the centre listed below.",
+      "whatToCheck": "Check the date, location and method. Contact the reporting team promptly if there is a problem.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration bail",
+      "aliases": [
+        "bail 201 notice",
+        "immigration bail conditions"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Police and criminal court bail follow different rules.",
+      "definition": "Permission to remain out of immigration detention or be released from it, subject to conditions.",
+      "exampleSentence": "The conditions of your immigration bail are set out below.",
+      "whatToCheck": "Read every condition and seek advice before making any change that could affect compliance.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Removal directions",
+      "aliases": [
+        "directions for removal"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Directions from a court may instead be instructions for running a case.",
+      "definition": "Instructions for when and how the Home Office intends to remove someone from the UK.",
+      "exampleSentence": "Removal directions have been set for the date stated in the notice.",
+      "whatToCheck": "Check the date and contact a regulated immigration adviser or solicitor promptly.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Deportation order",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "An order requiring someone to leave the UK and barring return while the order is in force.",
+      "exampleSentence": "We have enclosed the deportation order relating to your case.",
+      "whatToCheck": "Ask a regulated adviser promptly about the effect of the order and any challenge deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Administrative removal",
+      "aliases": [
+        "notice of administrative removal"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A process under immigration law for removing a person who has no valid permission to be in the UK, if the legal conditions apply.",
+      "exampleSentence": "You are liable to administrative removal for the reasons stated.",
+      "whatToCheck": "Check whether the notice sets a date or asks for a reply. Get regulated advice promptly.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Curtailment of leave",
+      "aliases": [
+        "curtailment of permission",
+        "visa curtailment",
+        "cancellation of permission to stay"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "The Home Office shortens or ends existing immigration permission.",
+      "exampleSentence": "This notice confirms curtailment of leave from the date shown.",
+      "whatToCheck": "Check the revised end date and any application or challenge options promptly.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration overstayer",
+      "aliases": [
+        "visa overstayer",
+        "overstayed your visa",
+        "overstayed your permission"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Someone who stayed in the UK after their permission ended without another basis for remaining.",
+      "exampleSentence": "We consider you an immigration overstayer for the period shown.",
+      "whatToCheck": "Check the dates and whether an earlier application extended your permission. Ask a regulated adviser.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Illegal working penalty",
+      "aliases": [
+        "illegal working civil penalty",
+        "civil penalty for illegal working"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Other civil penalty notices can cover right to rent, tax or different obligations.",
+      "definition": "A Home Office financial penalty an employer may face for employing someone they were not allowed to employ under immigration rules.",
+      "exampleSentence": "We have issued an illegal working penalty in respect of the employment listed.",
+      "whatToCheck": "Check the basis, evidence and deadlines to object or appeal.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration civil penalty",
+      "aliases": [
+        "civil penalty under immigration legislation"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Civil penalties occur in other legal and regulatory domains.",
+      "definition": "A financial charge for an alleged immigration-related breach, such as employing someone without permission or failing a right to rent duty.",
+      "exampleSentence": "Please quote the reference on your immigration civil penalty notice.",
+      "whatToCheck": "Check which rule is cited and the route and deadline for challenging it.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Sponsor licence",
+      "aliases": [
+        "worker sponsor licence",
+        "student sponsor licence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Home Office permission for an organisation to support applications under particular work or study routes.",
+      "exampleSentence": "Your sponsor licence application has been approved.",
+      "whatToCheck": "Check the routes covered, sponsor duties and any dates in the notice.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Skilled Worker visa",
+      "aliases": [
+        "skilled worker permission"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Permission for an eligible job with an authorised employer, subject to the route’s conditions.",
+      "exampleSentence": "We have granted your Skilled Worker visa for the period listed.",
+      "whatToCheck": "Check the role, employer and what to do before changing jobs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Family visa",
+      "aliases": [
+        "family route visa",
+        "family route application"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "An immigration route for certain family members to join or stay with someone in the UK.",
+      "exampleSentence": "Your family visa application has been granted under the partner route.",
+      "whatToCheck": "Check the precise route, conditions and end date shown.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Spouse visa",
+      "aliases": [
+        "spouse or partner visa",
+        "visa as a spouse"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Permission under a partner route based on being married to an eligible person.",
+      "exampleSentence": "Your spouse visa has been granted until the date shown.",
+      "whatToCheck": "Check the route, time limit and any conditions before planning an extension.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Fiancé visa",
+      "aliases": [
+        "fiance visa",
+        "fiancée visa",
+        "fiancee visa",
+        "proposed civil partner visa"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Temporary permission under the family route to marry or form a civil partnership in the UK and apply to stay if eligible.",
+      "exampleSentence": "Your fiancé visa allows you to enter during the period stated.",
+      "whatToCheck": "Check the ceremony deadline, work conditions and when to apply to stay.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Standard Visitor visa",
+      "aliases": [
+        "visitor visa",
+        "standard visitor permission"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Permission for a visit such as tourism, seeing family or some business activities, subject to conditions.",
+      "exampleSentence": "Your Standard Visitor visa is valid for travel from the date shown.",
+      "whatToCheck": "Check permitted activities, entry dates and how long each stay is allowed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Student visa",
+      "aliases": [
+        "student route visa",
+        "student permission"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Permission to study on an eligible course, usually with a licensed education provider.",
+      "exampleSentence": "We have granted your Student visa for the period below.",
+      "whatToCheck": "Check the education provider, dates and any limits on work.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Graduate visa",
+      "aliases": [
+        "graduate route visa",
+        "graduate route permission"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Permission for eligible people who have completed a UK course and meet the Graduate route rules.",
+      "exampleSentence": "Your Graduate visa application has been successful.",
+      "whatToCheck": "Check your expiry date and which routes you could apply for afterwards.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration Health Surcharge",
+      "aliases": [
+        "health surcharge"
+      ],
+      "caseSensitiveAliases": [
+        "IHS"
+      ],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A charge that many immigration applicants pay to access NHS services during their permission. Some NHS charges can still apply.",
+      "exampleSentence": "Your Immigration Health Surcharge payment has been received.",
+      "whatToCheck": "Check your payment reference and whether any exemption or refund applies.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration application fee waiver",
+      "aliases": [
+        "application fee waiver",
+        "visa fee waiver",
+        "immigration fee waiver"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Other services also waive application fees.",
+      "definition": "Permission to apply under an eligible route without paying some or all relevant charges, usually after a separate request.",
+      "exampleSentence": "Your immigration application fee waiver request has been granted.",
+      "whatToCheck": "Check exactly what was waived, how to use any code and the submission deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Super priority service",
+      "aliases": [
+        "super priority visa service"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A paid option for a faster decision on some immigration applications. Additional checks can still take longer.",
+      "exampleSentence": "You selected the super priority service when submitting your application.",
+      "whatToCheck": "Check when the service clock starts and whether further evidence has been requested.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration decision letter",
+      "aliases": [
+        "home office decision letter",
+        "visa decision letter"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "A decision letter can also come from DWP, a school or another authority.",
+      "definition": "A Home Office letter or message giving the outcome of an immigration application and any conditions or routes to challenge it.",
+      "exampleSentence": "Please retain this immigration decision letter with your records.",
+      "whatToCheck": "Check the reference, outcome, dates and any action required.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration refusal letter",
+      "aliases": [
+        "home office refusal letter",
+        "visa refusal letter"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Other services also issue refusal letters.",
+      "definition": "A Home Office decision giving reasons why an immigration application or claim was refused.",
+      "exampleSentence": "Your immigration refusal letter explains the decision on each requirement.",
+      "whatToCheck": "Check whether an appeal or review is available and when you must act.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration appeal rights",
+      "aliases": [
+        "right of appeal to the immigration and asylum chamber",
+        "right to appeal this immigration decision"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Appeal rights in other domains follow different procedures.",
+      "definition": "The ability to ask a tribunal to reconsider certain immigration decisions.",
+      "exampleSentence": "Your immigration appeal rights are set out at the end of this letter.",
+      "whatToCheck": "Check where to appeal, how long you have and whether an appeal can be brought from inside the UK.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration administrative review",
+      "aliases": [
+        "visa administrative review",
+        "administrative review of your immigration decision",
+        "apply for administrative review"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Administrative review can also refer to other organisations reviewing their decisions.",
+      "definition": "A Home Office review of an eligible immigration decision for caseworking errors.",
+      "exampleSentence": "You may apply for administrative review of your immigration decision.",
+      "whatToCheck": "Check eligibility, deadline and how a new application could affect your options.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Immigration judicial review",
+      "aliases": [
+        "judicial review of an immigration decision"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Judicial review also covers decisions by other public bodies.",
+      "definition": "A legal challenge to whether an immigration decision or process was lawful.",
+      "exampleSentence": "Your letter before claim concerns a proposed immigration judicial review.",
+      "whatToCheck": "Get specialist advice promptly about deadlines, other remedies and costs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Fresh asylum claim",
+      "aliases": [
+        "fresh claim for asylum",
+        "treated as a fresh claim"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A decision to treat further submissions as a new protection or human rights claim because the legal test is met.",
+      "exampleSentence": "Your further submissions have been accepted as a fresh asylum claim.",
+      "whatToCheck": "Check whether the claim has been accepted for consideration, decided, or given a right of appeal.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Further submissions",
+      "aliases": [
+        "further submissions in support of your asylum claim"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "New evidence or arguments given to the Home Office after a previous protection or human rights claim has ended.",
+      "exampleSentence": "We have received your further submissions.",
+      "whatToCheck": "Keep proof of submission and check the decision separately from any acknowledgement.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Country guidance",
+      "aliases": [
+        "country guidance case",
+        "country guidance decision"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Travel guidance from government is a different kind of information.",
+      "definition": "Tribunal decisions giving guidance on conditions and risks in a country for protection cases.",
+      "exampleSentence": "We have considered the country guidance decision cited below.",
+      "whatToCheck": "Ask an adviser whether it applies to your facts and whether newer evidence is relevant.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Internal relocation",
+      "aliases": [
+        "internal flight alternative"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "An assessment of whether you could live safely and reasonably in another part of your own country.",
+      "exampleSentence": "We have considered internal relocation when deciding your protection claim.",
+      "whatToCheck": "Check what area the decision identifies and the reasons it gives about safety and practical access.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Sufficiency of protection",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "An assessment of whether authorities in your country could give you enough protection from the harm you fear.",
+      "exampleSentence": "The decision addresses sufficiency of protection in your country of origin.",
+      "whatToCheck": "Check what protection it says you could access and discuss any contrary evidence with an adviser.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Credibility findings",
+      "aliases": [
+        "credibility assessment in your asylum claim"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Credibility can refer to evidence in any type of case.",
+      "definition": "The Home Office’s or tribunal’s conclusions about which parts of your account or evidence it accepts.",
+      "exampleSentence": "The reasons for our credibility findings are set out below.",
+      "whatToCheck": "Check the interview record, translations and evidence relied on. Ask an adviser how to address mistakes.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Asylum screening interview",
+      "aliases": [
+        "asylum screening appointment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "An initial Home Office interview to record basic information about you, your journey and why you are seeking protection.",
+      "exampleSentence": "Please attend your asylum screening interview at the address shown.",
+      "whatToCheck": "Check the appointment details and ask about language, disability or communication support.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Substantive asylum interview",
+      "aliases": [
+        "substantive interview",
+        "asylum interview",
+        "asylum substantive interview"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A detailed Home Office interview about why you need protection and the evidence for your claim.",
+      "exampleSentence": "Your substantive asylum interview has been scheduled for the date below.",
+      "whatToCheck": "Check the location and interpreter arrangements. Tell your adviser about evidence or adjustments you need.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Application Registration Card",
+      "aliases": [
+        "asylum registration card",
+        "arc card"
+      ],
+      "caseSensitiveAliases": [
+        "ARC"
+      ],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A Home Office card recording that a person has claimed asylum. It may show whether work is permitted and what limits apply.",
+      "exampleSentence": "Please bring your Application Registration Card to the appointment.",
+      "whatToCheck": "Check the details and any work restriction printed on it. Ask the Home Office about errors.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Home Office reference number",
+      "aliases": [
+        "home office reference",
+        "ukvi reference number"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "The identifier the Home Office uses to link correspondence to your case.",
+      "exampleSentence": "Quote your Home Office reference number when you contact us.",
+      "whatToCheck": "Use the reference from the latest letter and share it only with people who need it.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "UK Visas and Immigration",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "UKVI"
+      ],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "The part of the Home Office that handles many visa, immigration and nationality services.",
+      "exampleSentence": "UK Visas and Immigration has updated the details in your account.",
+      "whatToCheck": "Check your account through GOV.UK if you receive an unexpected message.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Confirmation of Acceptance for Studies",
+      "aliases": [
+        "confirmation of acceptance for studies reference"
+      ],
+      "caseSensitiveAliases": [
+        "CAS"
+      ],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "An electronic record a licensed education provider assigns for a Student visa application.",
+      "exampleSentence": "Your Confirmation of Acceptance for Studies reference is shown below.",
+      "whatToCheck": "Check the course, provider and personal details before submitting the application.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Section 3C leave",
+      "aliases": [
+        "3c leave",
+        "leave extended by section 3c"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Existing immigration permission can continue under section 3C of the Immigration Act 1971 when a qualifying application was made in time. The previous conditions usually continue.",
+      "exampleSentence": "Your permission may continue as Section 3C leave while this application is outstanding.",
+      "whatToCheck": "Check submission and expiry dates with a regulated adviser, especially before travelling or starting work.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Biometric enrolment",
+      "aliases": [
+        "biometric appointment",
+        "enrol your biometrics"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A step where a service records identity data such as a photograph and fingerprints.",
+      "exampleSentence": "Attend your biometric enrolment appointment with the items listed.",
+      "whatToCheck": "Check which documents to bring and who to contact if you need an accessible appointment.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Settled status under the EU Settlement Scheme",
+      "aliases": [
+        "euss settled status",
+        "eu settled status"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Indefinite immigration permission granted under the EU Settlement Scheme to eligible applicants.",
+      "exampleSentence": "You have been granted settled status under the EU Settlement Scheme.",
+      "whatToCheck": "Check your online status and the rules for keeping it while abroad.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Pre-settled status",
+      "aliases": [
+        "pre settled status",
+        "euss pre-settled status"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Limited immigration permission under the EU Settlement Scheme. The route has specific rules on extensions and moving to settled status.",
+      "exampleSentence": "Your pre-settled status has been extended.",
+      "whatToCheck": "Check your online record and what evidence you may need for settled status.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "EU Settlement Scheme",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "EUSS"
+      ],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A UK immigration scheme for eligible EU, EEA and Swiss citizens and family members, and certain other eligible people.",
+      "exampleSentence": "We have received your EU Settlement Scheme application.",
+      "whatToCheck": "Check the status of the application and whether you have a certificate confirming receipt.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "EUSS Certificate of Application",
+      "aliases": [
+        "eu settlement scheme certificate of application"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "An acknowledgement of an EU Settlement Scheme application that can be relevant when showing rights while it is pending.",
+      "exampleSentence": "You can use your EUSS Certificate of Application as described below.",
+      "whatToCheck": "Check whether the person requesting evidence needs to use a Home Office checking service.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Request for further evidence from UKVI",
+      "aliases": [
+        "ukvi request for further evidence",
+        "home office request for further evidence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A request for more documents or details before a caseworker can decide an application.",
+      "exampleSentence": "Please respond to this request for further evidence from UKVI by the stated date.",
+      "whatToCheck": "Check the upload instructions and contact the named service if you cannot obtain a document in time.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Invalid immigration application",
+      "aliases": [
+        "visa application rejected as invalid"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "The Home Office says the application did not meet a requirement needed for it to be considered, such as a required fee or identity step.",
+      "exampleSentence": "We are returning this as an invalid immigration application.",
+      "whatToCheck": "Check the stated reason and get advice promptly if your current permission is near expiry or has ended.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice of liability to removal",
+      "aliases": [
+        "notice of liability for removal"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "A notice saying why the Home Office considers a person can be removed under immigration law.",
+      "exampleSentence": "Please read the enclosed notice of liability to removal.",
+      "whatToCheck": "Check any reply deadline and seek regulated advice about your circumstances.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Asylum claim withdrawn",
+      "aliases": [
+        "withdrawal of asylum claim",
+        "asylum claim as withdrawn",
+        "asylum claim has been withdrawn"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "The Home Office has recorded the claim as ended without deciding it on its merits. This may follow a request or an event the rules treat as withdrawal.",
+      "exampleSentence": "We have recorded your asylum claim as withdrawn.",
+      "whatToCheck": "Check the reason and ask a regulated adviser promptly whether it can be corrected or reinstated.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "First-tier Tribunal Immigration and Asylum Chamber",
+      "aliases": [
+        "first-tier tribunal (immigration and asylum chamber)",
+        "immigration and asylum chamber"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "The tribunal that hears many first immigration and asylum appeals.",
+      "exampleSentence": "Your hearing at the First-tier Tribunal Immigration and Asylum Chamber has been listed.",
+      "whatToCheck": "Check the venue, directions, times and how to request an interpreter.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Permission to appeal to the Upper Tribunal",
+      "aliases": [
+        "permission to appeal to the upper tribunal (immigration and asylum chamber)"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Upper Tribunal appeal procedures also exist for benefits and other cases.",
+      "definition": "Permission to challenge a First-tier Tribunal decision, normally on an alleged legal error.",
+      "exampleSentence": "Your request for permission to appeal to the Upper Tribunal has been refused.",
+      "whatToCheck": "Check who made the decision, whether a further application is available and the deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Permission to work for asylum seekers",
+      "aliases": [
+        "permission to work on an asylum claim"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Limited work permission that some people with pending asylum claims can request if they meet specific rules.",
+      "exampleSentence": "We have decided your application for permission to work for asylum seekers.",
+      "whatToCheck": "Check the written conditions and permitted jobs before accepting work.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Section 98 support",
+      "aliases": [
+        "section 98 asylum support",
+        "temporary asylum support under section 98"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": null,
+      "definition": "Short-term support that can be available while the Home Office considers an application for Section 95 support.",
+      "exampleSentence": "You have been offered Section 98 support while we consider your application.",
+      "whatToCheck": "Check where to go, when the support starts and how to follow up on your main application.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Change of conditions request",
+      "aliases": [
+        "change of conditions application",
+        "request to lift the nrpf condition"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "immigration-home-office",
+      "ambiguity": "Other bodies use the same language for changes to bail, tenancy or other conditions.",
+      "definition": "A request to change conditions attached to immigration permission, often asking the Home Office to lift an NRPF restriction on an eligible route.",
+      "exampleSentence": "We have received your change of conditions request to lift NRPF.",
+      "whatToCheck": "Check the route and evidence requested. Keep proof of submission and ask about urgent support if needed.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

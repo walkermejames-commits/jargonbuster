@@ -1,0 +1,151 @@
+{
+  "domain": "employment",
+  "entries": [
+    {
+      "term": "Written statement of employment particulars",
+      "aliases": [
+        "written statement of employment terms",
+        "section 1 statement of employment particulars"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "employment",
+      "ambiguity": null,
+      "definition": "A statement the employer provides that sets out main employment terms, such as pay, hours and notice.",
+      "exampleSentence": "Your written statement of employment particulars is enclosed.",
+      "whatToCheck": "Compare the details with your offer and ask HR to correct differences.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Payment in lieu of notice",
+      "aliases": [
+        "pay in lieu of notice"
+      ],
+      "caseSensitiveAliases": [
+        "PILON"
+      ],
+      "domain": "employment",
+      "ambiguity": null,
+      "definition": "Pay covering some or all of a notice period that the employer is ending without requiring you to work it.",
+      "exampleSentence": "Your final payslip will include payment in lieu of notice.",
+      "whatToCheck": "Check the notice length, pay used and what the contract says about benefits in that period.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Redundancy selection pool",
+      "aliases": [
+        "selection pool for redundancy"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "employment",
+      "ambiguity": null,
+      "definition": "The group of jobs or staff the employer compares when deciding who may be made redundant.",
+      "exampleSentence": "We have provisionally placed your post in the redundancy selection pool.",
+      "whatToCheck": "Ask why those roles were included and how scores will be decided and reviewed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Suitable alternative employment",
+      "aliases": [
+        "suitable alternative role",
+        "offer of suitable alternative employment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "employment",
+      "ambiguity": null,
+      "definition": "A different job the employer considers appropriate for someone facing redundancy. Suitability can depend on pay, duties, location and other circumstances.",
+      "exampleSentence": "Please consider this offer of suitable alternative employment before the date shown.",
+      "whatToCheck": "Compare the terms and ask about a trial and possible effects on redundancy pay before deciding.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Redundancy trial period",
+      "aliases": [
+        "statutory trial period for alternative employment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "employment",
+      "ambiguity": null,
+      "definition": "A period to try an alternative role following redundancy under the applicable rules.",
+      "exampleSentence": "Your redundancy trial period in the alternative role will start on Monday.",
+      "whatToCheck": "Check the start and end dates and how to raise problems before the trial ends.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Collective redundancy consultation",
+      "aliases": [
+        "collective consultation on redundancies"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "employment",
+      "ambiguity": null,
+      "definition": "Consultation with representatives where planned redundancies meet the relevant legal conditions. Individual consultation may also take place.",
+      "exampleSentence": "We will begin collective redundancy consultation with your representatives.",
+      "whatToCheck": "Ask who represents you and how to comment on the proposals.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Final written warning",
+      "aliases": [
+        "disciplinary final written warning"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "employment",
+      "ambiguity": null,
+      "definition": "A formal warning that further misconduct or insufficient improvement can lead to dismissal.",
+      "exampleSentence": "The outcome of the hearing is a final written warning.",
+      "whatToCheck": "Check how long it lasts, what needs to change and how to appeal.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Reasonable adjustments at work",
+      "aliases": [
+        "workplace reasonable adjustments",
+        "reasonable adjustment at work"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "employment",
+      "ambiguity": "Schools and service providers also have adjustment duties.",
+      "definition": "Changes that help remove a work-related disadvantage for a disabled person where the legal duty applies.",
+      "exampleSentence": "We are writing to confirm the reasonable adjustments at work agreed in your meeting.",
+      "whatToCheck": "Check who will put each change in place and when it will be reviewed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Occupational health referral",
+      "aliases": [
+        "referral to occupational health"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "employment",
+      "ambiguity": null,
+      "definition": "A request for a work health professional’s advice about health, duties or support at work.",
+      "exampleSentence": "We would like to make an occupational health referral before your return.",
+      "whatToCheck": "Ask what questions will be asked, what information may be shared and who can see the report.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Protected conversation",
+      "aliases": [
+        "section 111a discussion",
+        "protected conversation under section 111a"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "employment",
+      "ambiguity": "A without prejudice discussion uses a separate legal rule and usually involves an existing dispute.",
+      "definition": "A discussion about ending employment on agreed terms. The law can keep it out of evidence in some ordinary unfair dismissal claims. It does not cover discrimination, automatically unfair dismissal (for example whistleblowing) or breach-of-contract claims, and protection can be lost if the employer behaves improperly.",
+      "exampleSentence": "We invite you to a protected conversation about a proposed settlement.",
+      "whatToCheck": "Ask what is being proposed and when you need to respond. Bullying, undue pressure or not being given reasonable time to consider can affect the protection; the Acas Code suggests 10 calendar days to consider a written settlement offer. Consider independent advice before agreeing terms.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

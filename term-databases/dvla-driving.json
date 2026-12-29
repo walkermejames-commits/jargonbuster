@@ -1,0 +1,1005 @@
+{
+  "domain": "dvla-driving",
+  "entries": [
+    {
+      "term": "Penalty points",
+      "aliases": [
+        "driving penalty points",
+        "points on your licence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Points recorded for a driving offence. The number and time they count depend on the offence.",
+      "exampleSentence": "Your driving record has been updated with the penalty points shown.",
+      "whatToCheck": "Check the offence code, date and number of points against the notice and your driving record.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Driving licence endorsement",
+      "aliases": [
+        "licence endorsement",
+        "driving endorsement"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": "An endorsement can also mean support for someone or a change to an insurance policy.",
+      "definition": "A record on a driving licence of a motoring offence, which can include points or a disqualification.",
+      "exampleSentence": "Your driving licence endorsement will remain on record for the period shown.",
+      "whatToCheck": "Check the offence code and the difference between how long it counts and how long it stays visible.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Driving disqualification",
+      "aliases": [
+        "disqualified from driving",
+        "driving ban",
+        "period of disqualification"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": "Disqualification can also stop a person acting as a company director.",
+      "definition": "A court order that stops you driving for the period stated. You may have to reapply for a licence or take a test.",
+      "exampleSentence": "Your driving disqualification starts on the date shown in the court order.",
+      "whatToCheck": "Check the start and end dates, and any application or test needed before driving again.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Totting up",
+      "aliases": [
+        "totting-up ban",
+        "totting up disqualification",
+        "totting-up disqualification"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Adding up points that count across offences. In Great Britain, reaching 12 or more in three years can lead to a court disqualification.",
+      "exampleSentence": "The court will consider disqualification under the totting up rules.",
+      "whatToCheck": "Check offence dates and which points count. Get legal advice if the court is considering a ban.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "New driver rules",
+      "aliases": [
+        "new drivers act",
+        "road traffic (new drivers) act 1995"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": "New driver can simply mean someone who has recently learnt to drive.",
+      "definition": "Under the rules in Great Britain, reaching six or more points through an offence committed within two years of passing your first test can lead to your licence being revoked.",
+      "exampleSentence": "Your licence has been revoked under the New Drivers Act.",
+      "whatToCheck": "Check the first test date, offence date and points. Read the steps for obtaining a new licence and retaking tests.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Driving licence revocation",
+      "aliases": [
+        "revocation of your driving licence",
+        "licence revoked",
+        "driving licence revoked"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": "Revocation can also refer to a visa, permit or other authorisation.",
+      "definition": "DVLA or DVA has cancelled your driving licence. The reason might be a medical decision or the rules for new drivers.",
+      "exampleSentence": "This letter confirms the revocation of your driving licence.",
+      "whatToCheck": "Check the date it takes effect and what the letter says about a review, appeal or new application.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Statutory Off Road Notification",
+      "aliases": [
+        "statutory off-road notification"
+      ],
+      "caseSensitiveAliases": [
+        "SORN"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A declaration that a vehicle will be kept off public roads. It changes the requirements to tax and insure it while it stays off the road.",
+      "exampleSentence": "We have recorded your Statutory Off Road Notification for this vehicle.",
+      "whatToCheck": "Check the start date and keep the vehicle off public roads except where a specific exception applies.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Vehicle tax",
+      "aliases": [
+        "vehicle excise duty",
+        "car tax",
+        "road tax"
+      ],
+      "caseSensitiveAliases": [
+        "VED"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The tax due to keep or use a vehicle on a public road, subject to exemptions and rules about declaring it off road.",
+      "exampleSentence": "Your vehicle tax expires on the date shown.",
+      "whatToCheck": "Check the official vehicle tax record and whether you need to renew or declare the vehicle off road.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "MOT test",
+      "aliases": [
+        "mot certificate"
+      ],
+      "caseSensitiveAliases": [
+        "MOT"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A test against legal vehicle safety and environmental standards at the time of testing.",
+      "exampleSentence": "Our records show your MOT test is due next month.",
+      "whatToCheck": "Check the test expiry and book with the correct service for your part of the UK.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Registered keeper",
+      "aliases": [
+        "vehicle keeper",
+        "registered vehicle keeper"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": "The recorded keeper and the legal owner may be different people.",
+      "definition": "The person or organisation recorded as responsible for keeping the vehicle.",
+      "exampleSentence": "DVLA records show you were the registered keeper on the date stated.",
+      "whatToCheck": "Check the V5C details and the date you acquired or disposed of the vehicle.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Vehicle registration certificate",
+      "aliases": [
+        "vehicle log book",
+        "vehicle logbook",
+        "log book for your vehicle"
+      ],
+      "caseSensitiveAliases": [
+        "V5C"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The document showing registered keeper and vehicle details. It does not prove ownership.",
+      "exampleSentence": "We have issued a replacement V5C for your vehicle.",
+      "whatToCheck": "Check the address and vehicle details and keep the reference number private.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Change of registered keeper",
+      "aliases": [
+        "change of keeper",
+        "keeper transfer"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "An update to the vehicle record when responsibility for keeping the vehicle passes to someone else.",
+      "exampleSentence": "We have processed the change of registered keeper.",
+      "whatToCheck": "Keep the confirmation and check the effective date. The new keeper should check tax or SORN separately.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Vehicle registration number",
+      "aliases": [
+        "vehicle number plate",
+        "number plate",
+        "registration mark"
+      ],
+      "caseSensitiveAliases": [
+        "VRM"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The official letters and numbers identifying the vehicle, displayed on its plates.",
+      "exampleSentence": "Quote your vehicle registration number when replying.",
+      "whatToCheck": "Check it exactly matches the vehicle named in the letter.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Personalised registration transfer",
+      "aliases": [
+        "cherished transfer",
+        "private number plate transfer",
+        "private registration transfer"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Applying to move a private registration number to another eligible vehicle.",
+      "exampleSentence": "Your personalised registration transfer has been approved.",
+      "whatToCheck": "Check the number allocated to each vehicle and when you can change the plates.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Retention document",
+      "aliases": [
+        "retention certificate",
+        "private number retention document"
+      ],
+      "caseSensitiveAliases": [
+        "V778"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Proof you have the right to assign a private registration number that has been taken off a vehicle, if the conditions are met.",
+      "exampleSentence": "Your V778 retention document will be sent by post.",
+      "whatToCheck": "Check the expiry and grantee details. Keep the document and reference private.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Certificate of Entitlement for a private registration",
+      "aliases": [
+        "private registration certificate of entitlement"
+      ],
+      "caseSensitiveAliases": [
+        "V750"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Proof of entitlement to assign a purchased private registration to an eligible vehicle.",
+      "exampleSentence": "Your V750 Certificate of Entitlement is enclosed.",
+      "whatToCheck": "Check the registration, expiry and named parties before assigning it.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Driver and Vehicle Licensing Agency",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "DVLA"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The agency that deals with driving licences in Great Britain and vehicle registration and tax across the UK.",
+      "exampleSentence": "Driver and Vehicle Licensing Agency records show your vehicle is untaxed.",
+      "whatToCheck": "Check the letter against the official service and use the right reference when contacting DVLA.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Driver and Vehicle Standards Agency",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "DVSA"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The agency responsible for driving tests and oversight of MOT testing in Great Britain, among other duties.",
+      "exampleSentence": "The Driver and Vehicle Standards Agency has received your MOT appeal.",
+      "whatToCheck": "Check the reference, who is dealing with it and any evidence they need.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Driver and Vehicle Agency Northern Ireland",
+      "aliases": [
+        "driver & vehicle agency"
+      ],
+      "caseSensitiveAliases": [
+        "DVA"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The agency that deals with driving licensing and vehicle testing in Northern Ireland.",
+      "exampleSentence": "The Driver and Vehicle Agency Northern Ireland has updated your test appointment.",
+      "whatToCheck": "Check the appointment through the Northern Ireland service.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Photocard driving licence",
+      "aliases": [
+        "driving licence photocard"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The card that shows your driving licence details, photo and categories.",
+      "exampleSentence": "Your photocard driving licence expires on the date printed on the front.",
+      "whatToCheck": "Check the photocard expiry and the category expiry dates separately.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Provisional driving licence",
+      "aliases": [
+        "provisional driver licence",
+        "provisional licence to drive"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A licence allowing you to learn to drive or ride certain vehicles, subject to learner conditions.",
+      "exampleSentence": "We have issued your provisional driving licence.",
+      "whatToCheck": "Check the categories and learner requirements before driving.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Full driving licence",
+      "aliases": [
+        "full licence to drive"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A licence showing the categories you are qualified to drive and any limits or conditions.",
+      "exampleSentence": "Your full driving licence will be sent to the address on record.",
+      "whatToCheck": "Check the categories, dates and restrictions when it arrives.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Driving licence category",
+      "aliases": [
+        "vehicle category on your driving licence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The type of vehicle you are allowed to drive, shown by a letter or code.",
+      "exampleSentence": "Category B is listed as a driving licence category on your record.",
+      "whatToCheck": "Check the category, start and expiry dates and any restriction codes.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Driving licence restriction code",
+      "aliases": [
+        "driving licence information code"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A number on a licence that identifies a condition, such as wearing glasses or driving an adapted vehicle.",
+      "exampleSentence": "A driving licence restriction code has been added following our review.",
+      "whatToCheck": "Check what the code means before driving and ask the agency if it seems wrong.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Driving licence check code",
+      "aliases": [
+        "driving licence share code"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A temporary code you can share so someone can view permitted details of your Great Britain driving record.",
+      "exampleSentence": "Please provide a driving licence check code before collecting the hire vehicle.",
+      "whatToCheck": "Create the code through the official service and only share it with the organisation that needs it.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notifiable medical condition",
+      "aliases": [
+        "medical condition you must tell dvla about",
+        "notifiable condition for driving"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A condition or disability you must report to the licensing agency because it could affect your ability to drive safely.",
+      "exampleSentence": "You must tell us if you develop a notifiable medical condition.",
+      "whatToCheck": "Check the official guidance for your condition and licence group. Ask your clinician or licensing agency if unsure.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Drivers Medical Group",
+      "aliases": [
+        "drivers medical department",
+        "dvla drivers medical group"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The DVLA team that looks at how health conditions affect driving entitlement.",
+      "exampleSentence": "The Drivers Medical Group has asked for a report from your consultant.",
+      "whatToCheck": "Check what has been requested and what the letter says about driving while DVLA decides.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Medical questionnaire for driving",
+      "aliases": [
+        "dvla medical questionnaire",
+        "driver medical questionnaire"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A form asking for health and treatment details to help the licensing agency decide whether you meet driving standards.",
+      "exampleSentence": "Return the DVLA medical questionnaire by the date given.",
+      "whatToCheck": "Check which clinician details and supporting documents the form requires.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Short-period medical licence",
+      "aliases": [
+        "short period medical driving licence",
+        "medical short-period licence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A driving licence valid for a shorter period so the licensing agency can review a health condition sooner.",
+      "exampleSentence": "You will be issued a short-period medical licence.",
+      "whatToCheck": "Check the expiry, renewal instructions and any restrictions.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Medical refusal of a driving licence",
+      "aliases": [
+        "driving licence refusal on medical grounds",
+        "medically refused driving licence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The licensing agency has refused a driving licence application because it considers the medical standards are not met.",
+      "exampleSentence": "This notice explains the medical refusal of a driving licence application.",
+      "whatToCheck": "Check the reasons, evidence and appeal or reapplication instructions promptly.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Voluntary surrender of a driving licence",
+      "aliases": [
+        "voluntary surrender of your licence",
+        "voluntary surrender of your driving licence",
+        "surrender your driving licence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Giving up your driving licence, for example because a health condition affects safe driving.",
+      "exampleSentence": "We have recorded the voluntary surrender of your driving licence.",
+      "whatToCheck": "Check what evidence is needed if you later apply to drive again.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Section 88 driving entitlement",
+      "aliases": [
+        "driving under section 88",
+        "section 88 of the road traffic act"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "In Great Britain, some people can continue to drive while DVLA processes an application if all legal conditions are met.",
+      "exampleSentence": "Read the enclosed guidance on driving under Section 88 before you drive.",
+      "whatToCheck": "Check every condition for your situation. Ask DVLA if the letter or your previous licence is unclear.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "High risk offender scheme",
+      "aliases": [
+        "high-risk offender scheme",
+        "high risk offender medical"
+      ],
+      "caseSensitiveAliases": [
+        "HRO"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A scheme requiring certain people disqualified for drink-driving to satisfy medical checks before they can regain a licence.",
+      "exampleSentence": "You must complete a medical examination under the high risk offender scheme.",
+      "whatToCheck": "Check when you can apply, who arranges the medical and whether a new licence has been issued before driving.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Exceptional hardship application",
+      "aliases": [
+        "exceptional hardship argument",
+        "exceptional hardship hearing"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A request for a court to avoid or reduce a totting-up ban because the effect would be exceptionally severe.",
+      "exampleSentence": "The court will hear your exceptional hardship application on the date shown.",
+      "whatToCheck": "Check what evidence to bring and consider getting legal advice before the hearing.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Extended driving test",
+      "aliases": [
+        "extended practical driving test",
+        "extended retest"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A longer practical driving test the court can require after certain driving offences.",
+      "exampleSentence": "You must pass an extended driving test before you can regain a full licence.",
+      "whatToCheck": "Read the court order and check the licence application, theory and practical test steps.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Disqualified until test passed",
+      "aliases": [
+        "disqualified until you pass a driving test"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A court order that continues to prevent driving until the required test has been passed and licensing rules are met.",
+      "exampleSentence": "You remain disqualified until test passed under the terms of the order.",
+      "whatToCheck": "Check which test and licence steps the order requires before driving.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Vehicle tax renewal reminder",
+      "aliases": [
+        "vehicle tax reminder"
+      ],
+      "caseSensitiveAliases": [
+        "V11"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A DVLA reminder that includes details used to renew vehicle tax or declare the vehicle off road.",
+      "exampleSentence": "Your vehicle tax renewal reminder is enclosed.",
+      "whatToCheck": "Check whether you are still the keeper and use the official tax service to confirm the status.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "New keeper slip",
+      "aliases": [
+        "green new keeper slip",
+        "new keeper supplement"
+      ],
+      "caseSensitiveAliases": [
+        "V5C/2"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The part of the V5C given to the new keeper. Its reference can be used for some vehicle services before the replacement V5C arrives.",
+      "exampleSentence": "Keep the new keeper slip until your updated registration certificate arrives.",
+      "whatToCheck": "Check the vehicle and reference match, and keep a copy of the transfer confirmation.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Application for a vehicle registration certificate",
+      "aliases": [
+        "application for a v5c"
+      ],
+      "caseSensitiveAliases": [
+        "V62"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A form used to apply for a V5C when you do not have the document you need.",
+      "exampleSentence": "Please complete an application for a vehicle registration certificate on form V62.",
+      "whatToCheck": "Check which evidence, fee and address apply to your circumstances.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Vehicle Identification Number",
+      "aliases": [
+        "vehicle chassis number",
+        "vin number"
+      ],
+      "caseSensitiveAliases": [
+        "VIN"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A unique identifier for the vehicle, usually marked on the vehicle and recorded on the V5C.",
+      "exampleSentence": "Please supply the Vehicle Identification Number shown on the vehicle.",
+      "whatToCheck": "Check it against the V5C and contact DVLA about a mismatch.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Vehicle tax class",
+      "aliases": [
+        "vehicle taxation class",
+        "vehicle tax band"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "The category used to decide which vehicle tax rules or rates apply, for example based on the vehicle or how it is used.",
+      "exampleSentence": "We have amended the vehicle tax class shown on your record.",
+      "whatToCheck": "Check the updated class, effective date and any tax due.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Disabled vehicle tax exemption",
+      "aliases": [
+        "disabled tax class",
+        "vehicle tax exemption for disabled people"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "An exemption that can apply to one vehicle used for the purposes of an eligible disabled person.",
+      "exampleSentence": "Your vehicle has been accepted for the disabled vehicle tax exemption.",
+      "whatToCheck": "Check the permitted use, evidence and what to report if the vehicle or entitlement changes.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Historic vehicle tax class",
+      "aliases": [
+        "historic vehicle tax exemption"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A vehicle tax category for qualifying older vehicles. Switching to it can require an application.",
+      "exampleSentence": "Your vehicle is now recorded in the historic vehicle tax class.",
+      "whatToCheck": "Check when the class starts and review any MOT exemption separately.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Vehicle excise duty arrears",
+      "aliases": [
+        "vehicle tax arrears",
+        "outstanding vehicle tax"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Vehicle tax DVLA says was due for an earlier period.",
+      "exampleSentence": "Our records show unpaid vehicle excise duty arrears for the dates listed.",
+      "whatToCheck": "Check keeper dates, exemptions and any tax or SORN confirmation for that period.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Late licensing penalty",
+      "aliases": [
+        "late licensing penalty notice"
+      ],
+      "caseSensitiveAliases": [
+        "LLP"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A penalty DVLA can send because its records show the vehicle was neither taxed nor declared off road when required.",
+      "exampleSentence": "We have issued a late licensing penalty for the vehicle detailed below.",
+      "whatToCheck": "Check the dates and your tax, SORN or disposal records. Check how to challenge the penalty.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Vehicle clamping notice",
+      "aliases": [
+        "clamped for no vehicle tax",
+        "vehicle tax wheelclamping"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A notice explaining why a vehicle has been immobilised, often because DVLA records show no valid vehicle tax.",
+      "exampleSentence": "This vehicle clamping notice gives the release instructions.",
+      "whatToCheck": "Use the official contact route and check the reason, charges and deadlines.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Continuous insurance enforcement",
+      "aliases": [
+        "continuous insurance requirement"
+      ],
+      "caseSensitiveAliases": [
+        "CIE"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "In Great Britain, the registered keeper generally must keep a vehicle insured unless it is declared off road or another exception applies.",
+      "exampleSentence": "This letter has been issued under continuous insurance enforcement.",
+      "whatToCheck": "Check the registration on the insurance record and any SORN or disposal confirmation.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Insurance Advisory Letter",
+      "aliases": [
+        "motor insurance advisory letter"
+      ],
+      "caseSensitiveAliases": [
+        "IAL"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A warning that a vehicle may not be insured according to the records used for continuous insurance enforcement.",
+      "exampleSentence": "We are sending an Insurance Advisory Letter for the vehicle shown.",
+      "whatToCheck": "Check your policy, vehicle registration and insurance record. Contact the insurer about a missing or incorrect record.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Vehicle tax refund",
+      "aliases": [
+        "refund of vehicle tax"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Money DVLA may return for whole unused months after a qualifying change such as sale or a declaration off road.",
+      "exampleSentence": "Your vehicle tax refund has been calculated for the full months remaining.",
+      "whatToCheck": "Check that DVLA received the change and has the correct address.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Permanent export of a vehicle",
+      "aliases": [
+        "permanent vehicle export",
+        "vehicle export notification",
+        "permanent export of your vehicle"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Telling DVLA that a vehicle is being taken out of the UK permanently so its record can be updated.",
+      "exampleSentence": "We have recorded the permanent export of your vehicle.",
+      "whatToCheck": "Keep confirmation and check what registration and tax rules apply in the destination country.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notification of vehicle arrival",
+      "aliases": [
+        "notification of vehicle arrivals"
+      ],
+      "caseSensitiveAliases": [
+        "NOVA"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "An HMRC notification about bringing a vehicle into the UK, used ahead of registration where the rules require it.",
+      "exampleSentence": "Your Notification of Vehicle Arrival has been processed.",
+      "whatToCheck": "Check whether further tax, approval or registration steps remain.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Individual Vehicle Approval",
+      "aliases": [
+        "individual vehicle approval certificate",
+        "iva certificate"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": "In debt letters, IVA usually means individual voluntary arrangement.",
+      "definition": "An inspection and approval route for certain vehicles, such as some imported, altered or individually built vehicles.",
+      "exampleSentence": "Please provide your Individual Vehicle Approval certificate with the registration application.",
+      "whatToCheck": "Check the approval route and vehicle details before arranging an inspection.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Authorised treatment facility",
+      "aliases": [
+        "authorised treatment facility for vehicles"
+      ],
+      "caseSensitiveAliases": [
+        "ATF"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": "DVSA also uses ATF for an authorised testing facility.",
+      "definition": "A licensed site that can lawfully accept and dismantle vehicles at the end of their life.",
+      "exampleSentence": "You must take the vehicle to an authorised treatment facility for scrapping.",
+      "whatToCheck": "Check the site is authorised and ask how it will confirm destruction and update DVLA.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Certificate of Destruction",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "CoD"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A certificate from an authorised treatment facility confirming that a qualifying vehicle has been scrapped.",
+      "exampleSentence": "Please retain the Certificate of Destruction for your records.",
+      "whatToCheck": "Check the vehicle details and confirm that DVLA has updated the keeper record.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Dangerous MOT defect",
+      "aliases": [
+        "mot dangerous defect",
+        "dangerous defect on your mot"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A defect found at an MOT that poses a direct and immediate risk to road safety or a serious environmental impact.",
+      "exampleSentence": "The vehicle failed because a dangerous MOT defect was recorded.",
+      "whatToCheck": "Arrange a safe repair or recovery before driving again.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Major MOT defect",
+      "aliases": [
+        "mot major defect",
+        "major defect on your mot"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A significant defect that causes an MOT failure and needs repair.",
+      "exampleSentence": "We have listed the major MOT defect on your refusal certificate.",
+      "whatToCheck": "Check the repair and retest terms and whether the vehicle is safe and legal to move.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "MOT advisory",
+      "aliases": [
+        "mot advisory item",
+        "mot advisory notice"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A possible issue recorded during an MOT that does not, on its own, make the vehicle fail.",
+      "exampleSentence": "An MOT advisory was recorded for tyre wear.",
+      "whatToCheck": "Ask a qualified repairer how soon it needs attention.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "MOT refusal certificate",
+      "aliases": [
+        "refusal of an mot test certificate"
+      ],
+      "caseSensitiveAliases": [
+        "VT30"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A record showing the vehicle failed and listing the relevant defects.",
+      "exampleSentence": "Your MOT refusal certificate lists the defects found during inspection.",
+      "whatToCheck": "Check the defects, repair options and any retest or appeal deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "MOT partial retest",
+      "aliases": [
+        "partial mot retest"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A follow-up test that checks relevant items after an MOT failure under certain conditions.",
+      "exampleSentence": "Your vehicle may qualify for an MOT partial retest.",
+      "whatToCheck": "Ask the test centre what qualifies, how soon you must return and what fee applies.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Recall notice for a vehicle",
+      "aliases": [
+        "vehicle safety recall",
+        "vehicle recall notice"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": "Recall can mean returning someone to prison or another unrelated process.",
+      "definition": "A notice about a vehicle safety issue for which the manufacturer has arranged a fix.",
+      "exampleSentence": "Our vehicle safety recall applies to the chassis numbers shown.",
+      "whatToCheck": "Contact an approved repairer and check any official instructions about driving while waiting for repair.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Misrepresented number plate",
+      "aliases": [
+        "non-compliant registration plate",
+        "incorrectly displayed number plate"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A vehicle plate whose spacing, characters or other features do not meet the display rules.",
+      "exampleSentence": "This notice concerns a misrepresented number plate on your vehicle.",
+      "whatToCheck": "Check the photographs, registration and rules for an approved replacement plate.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Assign a private registration",
+      "aliases": [
+        "assign a private number",
+        "assign your private registration"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Putting a private registration number on an eligible vehicle through DVLA.",
+      "exampleSentence": "We have approved your request to assign a private registration.",
+      "whatToCheck": "Check the effective date, V5C update and what plate to display before using the vehicle.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Disposal of a vehicle to the motor trade",
+      "aliases": [
+        "vehicle disposal to motor trade",
+        "sold your vehicle to a motor trader",
+        "disposed of a vehicle to the motor trade"
+      ],
+      "caseSensitiveAliases": [
+        "V5C/3"
+      ],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "Telling DVLA a vehicle has been sold or transferred to a motor dealer, dismantler or similar business.",
+      "exampleSentence": "We have recorded that you disposed of a vehicle to the motor trade.",
+      "whatToCheck": "Keep the receipt and DVLA confirmation showing the transfer date.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Trade licence for vehicles",
+      "aliases": [
+        "vehicle trade licence",
+        "trade plates"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "A licence or plates allowing eligible motor trade businesses to use vehicles for specified purposes under conditions.",
+      "exampleSentence": "Your vehicle trade licence expires at the end of the period shown.",
+      "whatToCheck": "Check the expiry and permitted uses before driving with trade plates.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Vehicle tax Direct Debit",
+      "aliases": [
+        "dvla vehicle tax direct debit"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "dvla-driving",
+      "ambiguity": null,
+      "definition": "An arrangement for DVLA to collect vehicle tax automatically from a bank account.",
+      "exampleSentence": "Your vehicle tax Direct Debit could not be collected.",
+      "whatToCheck": "Check the official tax status and payment instructions before using the vehicle.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

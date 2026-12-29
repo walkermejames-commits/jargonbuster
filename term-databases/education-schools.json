@@ -1,0 +1,1046 @@
+{
+  "domain": "education-schools",
+  "entries": [
+    {
+      "term": "School suspension",
+      "aliases": [
+        "fixed-term exclusion",
+        "fixed term exclusion",
+        "fixed-period exclusion",
+        "suspension from school"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": "Suspension can also refer to a job, benefit payment or driving entitlement.",
+      "definition": "The school tells a pupil to stay away for a set number of school days. In England, suspension is the current term for a temporary exclusion.",
+      "exampleSentence": "Your child's school suspension will end on Friday.",
+      "whatToCheck": "Check the reason, dates, education arrangements and how to make representations.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Permanent exclusion",
+      "aliases": [
+        "permanently excluded from school"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A headteacher decides that a pupil must leave the school permanently. In England the governing board must review the decision.",
+      "exampleSentence": "The headteacher has decided to issue a permanent exclusion.",
+      "whatToCheck": "Check the review arrangements and who is arranging education in the meantime.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Managed move",
+      "aliases": [
+        "managed move to another school"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "An agreed move to another school intended to be permanent. In England it should be voluntary and in the pupil’s interests.",
+      "exampleSentence": "We would like to discuss whether a managed move would support your child.",
+      "whatToCheck": "Ask who needs to agree, what support will transfer and when any move would become permanent.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Pupil referral unit",
+      "aliases": [
+        "pupil referral units"
+      ],
+      "caseSensitiveAliases": [
+        "PRU"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A setting that provides education for some pupils who cannot attend mainstream school.",
+      "exampleSentence": "A place at the pupil referral unit has been identified for your child.",
+      "whatToCheck": "Ask about the timetable, support and plan for a return to school or next placement.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Alternative provision",
+      "aliases": [
+        "alternative education provision"
+      ],
+      "caseSensitiveAliases": [
+        "AP"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "Education arranged outside ordinary school lessons, for example because of exclusion, illness or other needs.",
+      "exampleSentence": "The local authority will arrange alternative provision from Monday.",
+      "whatToCheck": "Check the timetable, location and who is responsible for the placement and transport.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Education, Health and Care plan",
+      "aliases": [
+        "education health and care plan",
+        "ehc plan"
+      ],
+      "caseSensitiveAliases": [
+        "EHCP"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A legal document in England that describes a child or young person’s needs and the education support they must get. It can also set out health and care support.",
+      "exampleSentence": "Please review the draft Education, Health and Care plan enclosed.",
+      "whatToCheck": "Check the needs, provision and setting sections. Note when the council needs your comments.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Special educational needs",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "SEN"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "Learning difficulties or disabilities that mean a child or young person needs extra or different education support.",
+      "exampleSentence": "We have identified special educational needs affecting access to lessons.",
+      "whatToCheck": "Ask what support the school proposes and when it will review progress.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Special educational needs and disabilities",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "SEND"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A collective term for special educational needs and disabilities, used especially in education and support services.",
+      "exampleSentence": "The SEND team will contact you about the assessment.",
+      "whatToCheck": "Ask which team leads the case and what information it needs from you.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Special educational needs coordinator",
+      "aliases": [
+        "special educational needs co-ordinator",
+        "send coordinator"
+      ],
+      "caseSensitiveAliases": [
+        "SENCO",
+        "SENDCO"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The staff member who coordinates support for pupils with special educational needs at the school.",
+      "exampleSentence": "Please contact our SENCO to discuss the classroom support plan.",
+      "whatToCheck": "Ask who delivers each adjustment and when staff will review it with you.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Annual review of an EHC plan",
+      "aliases": [
+        "ehc plan annual review",
+        "ehcp annual review",
+        "annual review of your child’s ehc plan"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": "Annual reviews also happen in employment, care and benefits.",
+      "definition": "The process for looking at whether an EHC plan still meets a child or young person’s needs.",
+      "exampleSentence": "You are invited to the annual review of an EHC plan on 18 June.",
+      "whatToCheck": "Ask for the reports before the meeting and check when the council will send its decision.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "SEND Tribunal",
+      "aliases": [
+        "sendist tribunal",
+        "special educational needs and disability tribunal"
+      ],
+      "caseSensitiveAliases": [
+        "SENDIST"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "In England this tribunal hears certain appeals about education support and some school disability discrimination claims.",
+      "exampleSentence": "You may be able to appeal this decision to the SEND Tribunal.",
+      "whatToCheck": "Check what can be challenged, the time limit and any mediation step for this decision.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "School admissions",
+      "aliases": [
+        "school admission arrangements"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The process and rules for allocating school places.",
+      "exampleSentence": "Please contact School Admissions if you wish to discuss the offer.",
+      "whatToCheck": "Check the school, year group and any acceptance or appeal deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "School catchment area",
+      "aliases": [
+        "admissions catchment area",
+        "school catchment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The area a school uses in some admissions decisions. Living there may give priority under the rules.",
+      "exampleSentence": "Your address falls outside the school catchment area for this application.",
+      "whatToCheck": "Check the published map, the address used and how places were allocated.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Oversubscription criteria",
+      "aliases": [
+        "admissions oversubscription criteria"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "Rules used to decide who gets priority when there are more applications than places.",
+      "exampleSentence": "Your application was considered under the published oversubscription criteria.",
+      "whatToCheck": "Ask which rule and address or distance the admissions authority used.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "School waiting list",
+      "aliases": [
+        "school place waiting list",
+        "admissions waiting list"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": "Hospitals and housing providers also keep waiting lists.",
+      "definition": "A list used to fill school places that become available. The order can change under the admissions rules.",
+      "exampleSentence": "We have added your child to the school waiting list.",
+      "whatToCheck": "Ask how places are ranked and how long your child will stay on the list.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "In-year admission",
+      "aliases": [
+        "in year admission",
+        "in-year transfer"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "Application for a school place outside the normal admissions round, often because a pupil is moving school.",
+      "exampleSentence": "We have received your in-year admission application.",
+      "whatToCheck": "Check if you apply to the school or the council and when to expect a decision.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "School Attendance Order",
+      "aliases": [
+        "school attendance orders"
+      ],
+      "caseSensitiveAliases": [
+        "SAO"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A formal order that can require a parent to register a child at the named school when the authority is not satisfied that the child is getting suitable education.",
+      "exampleSentence": "You are required to comply with the School Attendance Order by the date stated.",
+      "whatToCheck": "Read the order and contact the issuing authority promptly if you dispute it or need help responding.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "School attendance penalty notice",
+      "aliases": [
+        "attendance penalty notice",
+        "penalty notice for unauthorised absence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": "Penalty notices also apply to driving, tax and other matters.",
+      "definition": "A notice requiring payment because of alleged unauthorised school absence. It can be an alternative to prosecution.",
+      "exampleSentence": "We have issued a school attendance penalty notice for the absences listed.",
+      "whatToCheck": "Check the dates, amount and payment deadline. Ask the issuing authority promptly about errors or withdrawal grounds.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Authorised absence",
+      "aliases": [
+        "authorised school absence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "Time away from school that the school has recorded as approved under attendance rules.",
+      "exampleSentence": "We recorded 14 May as an authorised absence.",
+      "whatToCheck": "Check the dates and attendance record if the decision differs from what you arranged.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Unauthorised absence",
+      "aliases": [
+        "unauthorised school absence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "Time away from school that the school records as lacking a permitted reason.",
+      "exampleSentence": "The morning sessions listed were marked as unauthorised absence.",
+      "whatToCheck": "Ask to see the register entries and send any missing evidence to the school.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Persistent absence",
+      "aliases": [
+        "persistent school absence"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "In England, missing at least 10% of possible school sessions, including authorised and unauthorised absence.",
+      "exampleSentence": "We are writing because your child's attendance meets the persistent absence threshold.",
+      "whatToCheck": "Check the sessions counted and ask what help is available for the reasons behind the absences.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Safeguarding referral",
+      "aliases": [
+        "referral to children's social care",
+        "referral to children’s social care"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": "Safeguarding referrals can also concern adults.",
+      "definition": "A concern about a child’s safety or welfare has been passed to a safeguarding team for assessment.",
+      "exampleSentence": "We have made a safeguarding referral to children's social care.",
+      "whatToCheck": "Ask who is handling the referral and when you will hear about the next step.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Child protection plan",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A plan setting out how agencies and the family will help protect a child after a decision that the child is at continuing risk of significant harm.",
+      "exampleSentence": "A child protection plan was agreed at the conference.",
+      "whatToCheck": "Ask for the plan, named contacts and the date it will be reviewed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Child in need",
+      "aliases": [
+        "child in need plan",
+        "section 17 child in need"
+      ],
+      "caseSensitiveAliases": [
+        "CIN"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "In England, a legal category for a child whose health or development needs extra support, including disabled children.",
+      "exampleSentence": "We will arrange a meeting about the child in need plan.",
+      "whatToCheck": "Ask what support is agreed, who will provide it and when it will be reviewed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Looked-after child",
+      "aliases": [
+        "looked after child",
+        "child looked after"
+      ],
+      "caseSensitiveAliases": [
+        "LAC"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A child the local authority is looking after under the law. This can include living with foster carers or in residential care.",
+      "exampleSentence": "As a looked-after child, Mia is entitled to support with her education plan.",
+      "whatToCheck": "Ask who the child’s social worker and education contact are.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Foster care",
+      "aliases": [
+        "foster placement"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "An arrangement for a child to live with approved carers. It may be short term or long term.",
+      "exampleSentence": "We will review the foster care placement at the next meeting.",
+      "whatToCheck": "Ask the social worker about support, contact arrangements and who can make decisions.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Kinship care",
+      "aliases": [
+        "kinship placement"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "An arrangement in which a relative, family friend or another person connected to the child cares for them. The legal basis can vary.",
+      "exampleSentence": "Please contact the team about support for your kinship care arrangement.",
+      "whatToCheck": "Ask which type of arrangement applies and what financial or practical help is available.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Free school meals",
+      "aliases": [
+        "free school meal entitlement"
+      ],
+      "caseSensitiveAliases": [
+        "FSM"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "School meals provided without charge under an entitlement scheme. Rules vary by nation and can depend on age or circumstances.",
+      "exampleSentence": "Your child’s eligibility for free school meals has been confirmed.",
+      "whatToCheck": "Check when the entitlement starts and whether a fresh application is needed after a move.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Pupil premium",
+      "aliases": [
+        "pupil premium funding"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "Funding for eligible schools in England to help improve outcomes for certain pupils, including disadvantaged pupils.",
+      "exampleSentence": "The school receives pupil premium funding and will discuss its support for your child.",
+      "whatToCheck": "Ask how the school uses the funding and how your child can access support.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "16 to 19 Bursary Fund",
+      "aliases": [
+        "16-19 bursary",
+        "16 to 19 bursary"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": "Bursaries also exist for university, training and other purposes.",
+      "definition": "Financial help in England with some costs of taking part in education or training after 16.",
+      "exampleSentence": "Please provide evidence for your 16 to 19 Bursary Fund application.",
+      "whatToCheck": "Ask your provider which costs and evidence it accepts and its application deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Independent review panel",
+      "aliases": [
+        "permanent exclusion review panel",
+        "exclusion review panel"
+      ],
+      "caseSensitiveAliases": [
+        "IRP"
+      ],
+      "domain": "education-schools",
+      "ambiguity": "Other services also use independent review panels.",
+      "definition": "In England, a panel that can review a governing board’s decision to uphold a permanent exclusion.",
+      "exampleSentence": "You may apply for an independent review panel by the date shown.",
+      "whatToCheck": "Check the application deadline and how to request a special educational needs expert.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "School governing body",
+      "aliases": [
+        "school governing board"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": "Other organisations can also have governing bodies.",
+      "definition": "The group responsible for overseeing a school. Its responsibilities depend on the type of school.",
+      "exampleSentence": "The school governing body will meet to consider the permanent exclusion.",
+      "whatToCheck": "Check how to submit written comments or attend the meeting.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Academy trust",
+      "aliases": [
+        "multi-academy trust",
+        "single academy trust"
+      ],
+      "caseSensitiveAliases": [
+        "MAT"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The charitable company responsible for running one or more academies in England.",
+      "exampleSentence": "The academy trust will respond to your complaint at the next stage.",
+      "whatToCheck": "Check the trust’s published process and who will review the complaint.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Local authority maintained school",
+      "aliases": [
+        "local-authority-maintained school",
+        "council-maintained school"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A school in England maintained by a local authority. Different categories have different governance and admissions arrangements.",
+      "exampleSentence": "The application is for a place at a local authority maintained school.",
+      "whatToCheck": "Check who handles admissions and complaints for that school.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Term-time holiday",
+      "aliases": [
+        "term time holiday",
+        "holiday during term time"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A holiday taken during school term. The school may record any time away without permission as unauthorised absence.",
+      "exampleSentence": "Your term-time holiday request has been considered by the headteacher.",
+      "whatToCheck": "Check the decision and how the school will record the absence.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Flexi-schooling",
+      "aliases": [
+        "flexi schooling"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "An agreed arrangement where a registered pupil attends school for part of the time and is educated at home for the rest.",
+      "exampleSentence": "Your request for flexi-schooling will be considered by the headteacher.",
+      "whatToCheck": "Ask what the school would agree to and how it would record attendance.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Elective home education",
+      "aliases": [
+        "elective home schooling"
+      ],
+      "caseSensitiveAliases": [
+        "EHE"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A parent chooses to take responsibility for providing their child’s education, usually at home.",
+      "exampleSentence": "The council has received notice of elective home education.",
+      "whatToCheck": "Ask the council about your duties and whether separate steps apply to your child’s school or plan.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Off-rolling",
+      "aliases": [
+        "off rolling"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A pupil is removed from the school roll without formal permanent exclusion when this primarily serves the school’s interests.",
+      "exampleSentence": "We are reviewing the circumstances for potential off-rolling.",
+      "whatToCheck": "Ask the school to explain the basis and date of removal in writing. Seek advice if you were pressured to withdraw your child.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Education, Health and Care needs assessment",
+      "aliases": [
+        "ehc needs assessment",
+        "education health and care needs assessment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "An assessment by an English local authority to decide whether an EHC plan is needed.",
+      "exampleSentence": "We have agreed to carry out an EHC needs assessment.",
+      "whatToCheck": "Check when evidence must be sent and who will provide advice.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Refusal to assess for an EHC plan",
+      "aliases": [
+        "refusal to carry out an ehc needs assessment",
+        "refusal to secure an ehc needs assessment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The council has decided against starting a formal EHC needs assessment.",
+      "exampleSentence": "We are writing to confirm our refusal to carry out an EHC needs assessment.",
+      "whatToCheck": "Check the reasons, the tribunal deadline and any mediation requirement.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Refusal to issue an EHC plan",
+      "aliases": [
+        "decision not to issue an ehc plan"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "After assessment, the council has decided against making an EHC plan.",
+      "exampleSentence": "This letter explains our refusal to issue an EHC plan.",
+      "whatToCheck": "Ask for the assessment advice and check the challenge route and deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Cease to maintain an EHC plan",
+      "aliases": [
+        "ceasing to maintain an ehc plan",
+        "cessation of an ehc plan",
+        "cease to maintain your ehc plan"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The council has decided to end the legal plan. The notice should explain why and when the decision can take effect.",
+      "exampleSentence": "We have decided to cease to maintain your EHC plan.",
+      "whatToCheck": "Check the appeal deadline and what support the council says will continue meanwhile.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "SEN support",
+      "aliases": [
+        "special educational needs support"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "Extra or different education support that a school arranges for a pupil with special educational needs.",
+      "exampleSentence": "Your child will receive SEN support in class from next term.",
+      "whatToCheck": "Ask for the agreed outcomes, support and date to review progress.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Graduated approach",
+      "aliases": [
+        "assess plan do review",
+        "assess, plan, do, review"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A cycle of assessing needs, planning help, putting it in place and reviewing how it worked.",
+      "exampleSentence": "We will use the graduated approach to review your child’s SEN support.",
+      "whatToCheck": "Ask who is responsible for each step and how progress will be shared.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "SEND mediation",
+      "aliases": [
+        "ehc plan mediation"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A service that can help families and councils try to resolve some disagreements about education support.",
+      "exampleSentence": "The attached leaflet explains how to contact SEND mediation.",
+      "whatToCheck": "Check when you must contact the adviser and whether your appeal has an exception.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Personal budget for an EHC plan",
+      "aliases": [
+        "ehc personal budget",
+        "send personal budget"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": "Social care and NHS services can also arrange personal budgets.",
+      "definition": "An amount identified for specific support in an EHC plan, giving families or young people a say in how it is arranged.",
+      "exampleSentence": "You may request a personal budget for an EHC plan during the review.",
+      "whatToCheck": "Ask what provision and funding can be included and how payments would be managed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Named school in an EHC plan",
+      "aliases": [
+        "school named in section i",
+        "school named in your ehc plan",
+        "named school in your ehc plan"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The education setting named in the plan. It is listed in Section I of an EHC plan in England.",
+      "exampleSentence": "The named school in your EHC plan will change from September.",
+      "whatToCheck": "Check the final plan and whether it gives the agreed school and start date.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Additional learning needs",
+      "aliases": [
+        "additional learning needs in wales"
+      ],
+      "caseSensitiveAliases": [
+        "ALN"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The term in Wales for learning difficulties or disabilities that call for additional learning provision.",
+      "exampleSentence": "We have decided that your child has additional learning needs.",
+      "whatToCheck": "Check who will prepare or maintain the plan and the route to challenge the decision.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Individual Development Plan",
+      "aliases": [
+        "individual development plan for aln"
+      ],
+      "caseSensitiveAliases": [
+        "IDP"
+      ],
+      "domain": "education-schools",
+      "ambiguity": "In employment, an individual development plan can mean staff training objectives.",
+      "definition": "In Wales, a legal plan describing additional learning needs and the provision needed to meet them.",
+      "exampleSentence": "We are sending you a draft Individual Development Plan.",
+      "whatToCheck": "Check which support is specified and who will arrange it.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Additional support needs",
+      "aliases": [
+        "additional support for learning"
+      ],
+      "caseSensitiveAliases": [
+        "ASN"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The term in Scotland for barriers that mean a pupil needs extra support to benefit from school education.",
+      "exampleSentence": "The school has identified additional support needs for your child.",
+      "whatToCheck": "Ask what help will be given and when the school will review it.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Co-ordinated support plan",
+      "aliases": [
+        "coordinated support plan"
+      ],
+      "caseSensitiveAliases": [
+        "CSP"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A legal education plan in Scotland for some learners who need significant long-term support across services.",
+      "exampleSentence": "We will consider whether a co-ordinated support plan is required.",
+      "whatToCheck": "Ask the education authority which criteria it considered and when you will receive its decision.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Statement of special educational needs",
+      "aliases": [
+        "statement of sen"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A formal document still used in Northern Ireland describing a child’s needs and the educational help to be arranged.",
+      "exampleSentence": "The Education Authority is reviewing the statement of special educational needs.",
+      "whatToCheck": "Check the provision and the route for challenging any changes.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "School admission appeal",
+      "aliases": [
+        "school place appeal",
+        "admissions appeal panel"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A process for challenging a refusal to offer a place at a preferred school.",
+      "exampleSentence": "You can lodge a school admission appeal by the date shown.",
+      "whatToCheck": "Check how to lodge the appeal, submit evidence and attend.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Infant class size appeal",
+      "aliases": [
+        "infant class size prejudice"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "An appeal in England where infant class-size rules limit when a panel can allow another pupil into a class.",
+      "exampleSentence": "Your case will be considered as an infant class size appeal.",
+      "whatToCheck": "Read the refusal letter and check which grounds the panel can consider.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Published admission number",
+      "aliases": [
+        "published admissions number"
+      ],
+      "caseSensitiveAliases": [
+        "PAN"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The planned number of places a school normally offers in its main entry year.",
+      "exampleSentence": "We have reached the published admission number for Year 7.",
+      "whatToCheck": "Check the figure for the relevant year group and the admissions rules used.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Fair Access Protocol",
+      "aliases": [
+        "fair access placement"
+      ],
+      "caseSensitiveAliases": [
+        "FAP"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A local arrangement in England to find school places for certain vulnerable or hard-to-place children who are without one.",
+      "exampleSentence": "Your child’s case will be considered under the Fair Access Protocol.",
+      "whatToCheck": "Ask who is coordinating the placement and when you should expect an outcome.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Home-to-school transport",
+      "aliases": [
+        "home to school transport",
+        "school travel assistance"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "Council-arranged travel or help with travel to school for pupils who meet the local and national rules.",
+      "exampleSentence": "Your application for home-to-school transport has been assessed.",
+      "whatToCheck": "Check the distance, school and needs the council used and whether you can request a review.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Children missing education",
+      "aliases": [
+        "child missing education"
+      ],
+      "caseSensitiveAliases": [
+        "CME"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "In England, children of compulsory school age who are neither registered at a school nor getting suitable education elsewhere.",
+      "exampleSentence": "The Children Missing Education team will contact you about enrolment.",
+      "whatToCheck": "Tell the team about any current education and ask what evidence it needs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice to Improve for school attendance",
+      "aliases": [
+        "attendance notice to improve",
+        "notice to improve for attendance"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A written warning in England that gives a chance to improve attendance before a penalty notice may be issued in suitable cases.",
+      "exampleSentence": "Your Notice to Improve for school attendance sets out the support offered.",
+      "whatToCheck": "Check the improvement period, attendance expectations and named contact.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Reduced timetable",
+      "aliases": [
+        "part-time school timetable",
+        "part time school timetable"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A temporary timetable giving a pupil fewer school hours than normal.",
+      "exampleSentence": "We have proposed a reduced timetable until the review date.",
+      "whatToCheck": "Ask why it is needed, what education remains available and how full-time attendance will resume.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Off-site direction",
+      "aliases": [
+        "off site direction"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A direction for a pupil to attend education elsewhere temporarily to help improve behaviour under rules that apply in England.",
+      "exampleSentence": "We are writing to notify you of an off-site direction.",
+      "whatToCheck": "Check the placement, purpose and review date, and ask how a return will be planned.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Governors’ exclusion review",
+      "aliases": [
+        "governors' exclusion review",
+        "governing board review of exclusion"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The governing board considers an exclusion or suspension and whether the pupil should return under the applicable rules.",
+      "exampleSentence": "You are invited to the governors’ exclusion review on 9 May.",
+      "whatToCheck": "Check when and how to submit evidence or ask someone to attend with you.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Child protection conference",
+      "aliases": [
+        "initial child protection conference"
+      ],
+      "caseSensitiveAliases": [
+        "ICPC"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A meeting at which agencies and the family consider risks to a child and decide whether a protection plan is needed.",
+      "exampleSentence": "You are invited to the initial child protection conference.",
+      "whatToCheck": "Ask for the reports, how to share your views and whether someone can support you.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Designated safeguarding lead",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "DSL"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The named staff member who leads safeguarding at a school or college.",
+      "exampleSentence": "Please speak to the designated safeguarding lead about this concern.",
+      "whatToCheck": "Ask how the concern will be recorded and who will update you.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Personal education plan",
+      "aliases": [
+        "looked-after child personal education plan"
+      ],
+      "caseSensitiveAliases": [
+        "PEP"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "An education plan for a child in care covering their needs, progress and support.",
+      "exampleSentence": "Your child’s personal education plan will be reviewed this term.",
+      "whatToCheck": "Ask the social worker or designated teacher about agreed actions and funding.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Virtual school head",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "VSH"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A council lead who oversees educational support for looked-after children and certain other groups. The virtual school coordinates support across schools.",
+      "exampleSentence": "The virtual school head will be consulted about the proposed move.",
+      "whatToCheck": "Ask how the virtual school will help protect continuity and track agreed support.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Education supervision order",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "ESO"
+      ],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A court order that can put a child under local authority supervision to help make sure they get suitable education.",
+      "exampleSentence": "The council is considering applying for an education supervision order.",
+      "whatToCheck": "Check whether this is a proposal or an order, and ask the council about support and next steps.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Compulsory school age",
+      "aliases": [
+        "compulsory education age"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "The age range during which the law requires a child to receive suitable education. Dates can vary across the UK.",
+      "exampleSentence": "Your child reaches compulsory school age in the coming term.",
+      "whatToCheck": "Check the date under your nation’s rules and discuss any deferred entry with admissions.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Suspension reintegration meeting",
+      "aliases": [
+        "school reintegration meeting",
+        "return from suspension meeting"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "education-schools",
+      "ambiguity": null,
+      "definition": "A meeting to plan a pupil’s return to school following a suspension.",
+      "exampleSentence": "We have arranged a suspension reintegration meeting for Tuesday.",
+      "whatToCheck": "Ask for the return date and what support will be put in place.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

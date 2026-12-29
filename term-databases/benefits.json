@@ -1,0 +1,156 @@
+{
+  "domain": "benefits",
+  "entries": [
+    {
+      "term": "Universal Credit migration notice",
+      "aliases": [
+        "migration notice from dwp",
+        "managed migration notice"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "benefits",
+      "ambiguity": null,
+      "definition": "A letter telling a person on certain older benefits to claim Universal Credit by a deadline.",
+      "exampleSentence": "Your Universal Credit Migration Notice explains when you must make your claim.",
+      "whatToCheck": "Check that the letter is a formal migration notice and ask the helpline for support or more time if needed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Transitional protection",
+      "aliases": [
+        "universal credit transitional protection",
+        "managed migration transitional protection"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "benefits",
+      "ambiguity": "Other schemes use transitional protection for their own changes.",
+      "definition": "Rules that can protect some of the amount you received on older benefits when you move to Universal Credit through managed migration and meet the conditions.",
+      "exampleSentence": "Your statement includes transitional protection following your move to Universal Credit.",
+      "whatToCheck": "Check the old awards, migration dates and how later changes can reduce the amount.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Transitional element",
+      "aliases": [
+        "universal credit transitional element"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "benefits",
+      "ambiguity": null,
+      "definition": "An extra amount that may be included in Universal Credit for eligible people moving from older benefits.",
+      "exampleSentence": "Your transitional element has changed this assessment period.",
+      "whatToCheck": "Ask DWP for the calculation if the amount has changed. Check which other amounts changed at the same time.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Minimum income floor",
+      "aliases": [
+        "universal credit minimum income floor"
+      ],
+      "caseSensitiveAliases": [
+        "MIF"
+      ],
+      "domain": "benefits",
+      "ambiguity": null,
+      "definition": "An assumed level of earnings DWP can use for some self-employed Universal Credit claimants when calculating their award.",
+      "exampleSentence": "We used the minimum income floor to calculate your award.",
+      "whatToCheck": "Check the start-up period, assumed hours and earnings shown. Query any figures you think are wrong.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Gainfully self-employed",
+      "aliases": [
+        "gainful self-employment",
+        "gainfully self employed"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "benefits",
+      "ambiguity": null,
+      "definition": "A Universal Credit decision that self-employment is your main work and meets the scheme’s tests.",
+      "exampleSentence": "Your work coach has decided that you are gainfully self-employed.",
+      "whatToCheck": "Ask for the reasons and check when any start-up period or minimum income floor applies.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Universal Credit surplus earnings",
+      "aliases": [
+        "surplus earnings rule",
+        "surplus earnings carried forward"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "benefits",
+      "ambiguity": null,
+      "definition": "Earnings from an earlier assessment period that can count again later under Universal Credit rules.",
+      "exampleSentence": "We have carried forward Universal Credit surplus earnings from your previous assessment period.",
+      "whatToCheck": "Check which earnings, pay dates and carried-forward amounts were used.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Managed payment to landlord",
+      "aliases": [
+        "direct payment of rent to landlord"
+      ],
+      "caseSensitiveAliases": [
+        "MPTL"
+      ],
+      "domain": "benefits",
+      "ambiguity": null,
+      "definition": "An arrangement under Universal Credit where some housing costs are paid straight to the landlord.",
+      "exampleSentence": "We have approved a managed payment to landlord for the address shown.",
+      "whatToCheck": "Check when it starts, how much reaches your landlord and whether you owe any shortfall.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Alternative Payment Arrangement",
+      "aliases": [
+        "universal credit alternative payment arrangement"
+      ],
+      "caseSensitiveAliases": [
+        "APA"
+      ],
+      "domain": "benefits",
+      "ambiguity": null,
+      "definition": "A different way of handling Universal Credit payments, such as paying housing costs directly to a landlord or paying more often.",
+      "exampleSentence": "Your request for an Alternative Payment Arrangement has been accepted.",
+      "whatToCheck": "Check the type of arrangement, date it starts and how it affects your normal payment.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Recoverable hardship payment",
+      "aliases": [
+        "recoverable universal credit hardship payment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "benefits",
+      "ambiguity": null,
+      "definition": "A Universal Credit hardship payment that DWP normally expects you to repay through deductions.",
+      "exampleSentence": "Your recoverable hardship payment will be deducted from later payments.",
+      "whatToCheck": "Check the deduction rate and tell DWP if repayments cause hardship.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Universal Credit statement",
+      "aliases": [
+        "universal credit payment statement",
+        "uc statement"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "benefits",
+      "ambiguity": null,
+      "definition": "The breakdown showing what Universal Credit included, deducted and paid for an assessment period.",
+      "exampleSentence": "Your Universal Credit statement is now available in your account.",
+      "whatToCheck": "Compare pay dates, housing costs and deductions with your records.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

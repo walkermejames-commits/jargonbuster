@@ -1,0 +1,967 @@
+{
+  "domain": "energy-utilities",
+  "entries": [
+    {
+      "term": "Prepayment meter",
+      "aliases": [
+        "pre-payment meter",
+        "pay as you go energy meter"
+      ],
+      "caseSensitiveAliases": [
+        "PPM"
+      ],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A gas or electricity meter that uses credit you add before using energy.",
+      "exampleSentence": "We have set your prepayment meter to collect an agreed amount towards arrears.",
+      "whatToCheck": "Check how to top up, what is taken for debt and what help is available if you run out.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Smart meter",
+      "aliases": [
+        "smart energy meter"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A gas or electricity meter that can send readings to your supplier automatically.",
+      "exampleSentence": "Your smart meter has stopped sending readings to us.",
+      "whatToCheck": "Ask whether manual readings are needed until the connection is fixed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Priority Services Register",
+      "aliases": [
+        "energy priority services register"
+      ],
+      "caseSensitiveAliases": [
+        "PSR"
+      ],
+      "domain": "energy-utilities",
+      "ambiguity": "Water companies also have priority service schemes.",
+      "definition": "A free service offering extra support to eligible households, such as accessible communications or help during power cuts.",
+      "exampleSentence": "We can add you to our Priority Services Register with your agreement.",
+      "whatToCheck": "Ask what help is offered and whether the supplier and network operator both have your up-to-date details.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Warm Home Discount",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "WHD"
+      ],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A scheme that gives eligible households a discount on an electricity bill. The rules depend on where you live and the scheme year.",
+      "exampleSentence": "You may qualify for the Warm Home Discount this winter.",
+      "whatToCheck": "Check the official guidance for your part of Great Britain and see whether you need to take action.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy price cap",
+      "aliases": [
+        "ofgem price cap",
+        "default tariff cap"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "Ofgem limits the unit rates and standing charges suppliers can set on covered default tariffs in Great Britain. The total bill still depends on usage.",
+      "exampleSentence": "We are changing your rates following the latest energy price cap.",
+      "whatToCheck": "Check the rates for your region, payment method and tariff.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Standing charge",
+      "aliases": [
+        "daily standing charge"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Water and other services can also charge a fixed account fee.",
+      "definition": "A daily charge for keeping the energy supply available, even on days you use no energy.",
+      "exampleSentence": "Your electricity standing charge will change from 1 July.",
+      "whatToCheck": "Check the daily amount, dates and whether the amount includes VAT.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy unit rate",
+      "aliases": [
+        "unit rate for electricity",
+        "unit rate for gas"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Unit rate can describe any cost per unit, including water usage.",
+      "definition": "The amount charged for each kilowatt-hour of gas or electricity used.",
+      "exampleSentence": "Your new energy unit rate is shown in pence per kWh.",
+      "whatToCheck": "Compare the rate with your tariff and check whether different times attract different prices.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy tariff",
+      "aliases": [
+        "gas tariff",
+        "electricity tariff"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Water, broadband and customs also use the word tariff.",
+      "definition": "The pricing plan for your gas or electricity, including unit rates and any standing charge.",
+      "exampleSentence": "Your energy tariff will change when your fixed deal ends.",
+      "whatToCheck": "Check the end date, rates and any fee for leaving early.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Fixed energy tariff",
+      "aliases": [
+        "fixed-rate energy tariff",
+        "fixed tariff"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "An energy deal with rates fixed for a stated period. What you pay can still change with usage.",
+      "exampleSentence": "Your fixed tariff is due to end on 30 September.",
+      "whatToCheck": "Check what rate follows and whether there is an exit fee.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Variable energy tariff",
+      "aliases": [
+        "standard variable tariff",
+        "variable tariff"
+      ],
+      "caseSensitiveAliases": [
+        "SVT"
+      ],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "An energy deal whose rates can change. Some default tariffs are covered by the price cap in Great Britain.",
+      "exampleSentence": "You will move to our standard variable tariff when the deal ends.",
+      "whatToCheck": "Check the new rates and their start date.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy exit fee",
+      "aliases": [
+        "tariff exit fee",
+        "early exit fee"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Broadband and other contracts may also charge a fee for ending early.",
+      "definition": "A charge that may apply if you leave an energy deal before its agreed term ends.",
+      "exampleSentence": "An energy exit fee may apply if you switch before the date shown.",
+      "whatToCheck": "Check the contract and the proposed switch date. Ask the supplier to explain whether a fee applies.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Estimated energy bill",
+      "aliases": [
+        "estimated gas bill",
+        "estimated electricity bill",
+        "bill based on estimated readings"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A bill based on the supplier’s estimate of energy use when it did not use an actual reading.",
+      "exampleSentence": "We issued an estimated energy bill because we could not obtain a reading.",
+      "whatToCheck": "Send an up-to-date reading and ask for a corrected bill if the estimate is wrong.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Actual meter reading",
+      "aliases": [
+        "actual reading",
+        "actual readings"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Water suppliers also use actual meter readings.",
+      "definition": "A reading taken from the meter and used instead of an estimate.",
+      "exampleSentence": "We have recalculated your bill using an actual meter reading.",
+      "whatToCheck": "Check the reading date, meter number and figures on the bill.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy back-billing",
+      "aliases": [
+        "energy back billing",
+        "back-billing",
+        "back billing rules",
+        "energy back bill"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "Billing for energy used earlier that was not charged correctly. Great Britain has rules that generally protect covered customers from certain charges for use over 12 months ago, with exceptions.",
+      "exampleSentence": "We have reviewed your account under the back billing rules.",
+      "whatToCheck": "Ask the supplier which periods it is charging and why any older amount is recoverable.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy debt repayment plan",
+      "aliases": [
+        "repayment plan for energy arrears"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Repayment plans are also used by other creditors.",
+      "definition": "An agreed way to pay energy debt over time, sometimes alongside the cost of ongoing usage.",
+      "exampleSentence": "Your energy debt repayment plan will begin with your next payment.",
+      "whatToCheck": "Ask how much covers current use and how much pays off debt. Discuss what you can afford.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Fuel Direct",
+      "aliases": [
+        "fuel direct deductions"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "An arrangement that can pay an energy supplier directly from certain benefits for arrears and, in some cases, ongoing usage.",
+      "exampleSentence": "We have asked DWP to consider Fuel Direct deductions for your energy arrears.",
+      "whatToCheck": "Check the amount and what it pays for. Raise any affordability concerns with DWP or the supplier.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Third-party deductions",
+      "aliases": [
+        "third party deductions"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "These deductions can also cover some rent, water and other debts.",
+      "definition": "Payments taken from certain benefits and sent straight to another organisation to pay a bill or debt.",
+      "exampleSentence": "Your award includes third-party deductions for electricity arrears.",
+      "whatToCheck": "Check the creditor, amount and start date on your benefit statement.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy warrant of entry",
+      "aliases": [
+        "gas warrant of entry",
+        "electricity warrant of entry",
+        "warrant to enter your home"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Other authorities may have a warrant for a different purpose.",
+      "definition": "A court-issued warrant allowing entry for the purpose described, such as work on an energy meter.",
+      "exampleSentence": "We intend to apply for an energy warrant of entry in respect of your meter.",
+      "whatToCheck": "Check whether the warrant is proposed or already issued, and contact the supplier about the reason and any support needs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Involuntary prepayment meter installation",
+      "aliases": [
+        "forced prepayment meter installation",
+        "forced installation of a prepayment meter",
+        "remote switch to prepayment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A supplier puts a household onto prepayment without agreement by fitting a meter or switching a smart meter. In Great Britain this is subject to safeguards.",
+      "exampleSentence": "We are considering an involuntary prepayment meter installation at this address.",
+      "whatToCheck": "Tell the supplier about any safety, disability or access needs and ask which checks it has carried out.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy supply disconnection",
+      "aliases": [
+        "disconnection of your gas supply",
+        "disconnection of your electricity supply"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Disconnection can also involve broadband, water or other services.",
+      "definition": "The supplier or network stops the energy supply. The reason and protections depend on the situation.",
+      "exampleSentence": "This notice concerns a possible disconnection of your electricity supply.",
+      "whatToCheck": "Check why and when it might happen, then speak to the supplier promptly about your options.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Self-disconnection",
+      "aliases": [
+        "self disconnection"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A prepayment customer loses supply after running out of credit.",
+      "exampleSentence": "Your meter report shows repeated self-disconnection.",
+      "whatToCheck": "Ask the supplier about emergency or additional support credit and affordable ways to repay any debt.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Customer in a vulnerable situation",
+      "aliases": [
+        "energy vulnerability assessment",
+        "vulnerable energy customer"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Providers in other sectors also assess vulnerability for their own services.",
+      "definition": "A customer whose circumstances may make it harder to manage their account or stay safely supplied.",
+      "exampleSentence": "We would like to complete an energy vulnerability assessment before taking further action.",
+      "whatToCheck": "Tell the supplier what support you need and ask how it will record and use that information.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Extra help with energy bills",
+      "aliases": [
+        "extra help with your energy bill"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Extra help is also the ordinary wording used by other services.",
+      "definition": "Practical or financial support a supplier or scheme may offer, depending on your circumstances.",
+      "exampleSentence": "Please contact us to discuss extra help with your energy bill.",
+      "whatToCheck": "Ask about payment plans, accessible communications and any support fund the supplier offers.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Cold Weather Payment",
+      "aliases": [
+        "cold weather payments"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A payment for some eligible benefit claimants when their area meets the very cold weather rules. Scotland has a separate scheme.",
+      "exampleSentence": "Your Cold Weather Payment has been issued for the period shown.",
+      "whatToCheck": "Check the dates, postcode and qualifying benefit. Ask the paying office if you expected a payment.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Winter Fuel Payment",
+      "aliases": [
+        "winter fuel payments"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A payment to help eligible people with winter heating costs. Rules can differ by nation and year.",
+      "exampleSentence": "Your Winter Fuel Payment for this winter is shown above.",
+      "whatToCheck": "Check this winter’s rules for where you live and the contact details in the letter.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Water social tariff",
+      "aliases": [
+        "social tariff for water",
+        "water bill social tariff"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Broadband providers also offer social tariffs.",
+      "definition": "A water company’s reduced charge for eligible households. Each company sets its scheme rules.",
+      "exampleSentence": "You may qualify for our water social tariff.",
+      "whatToCheck": "Ask the provider what evidence it needs and whether it offers a different scheme that may fit your circumstances.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Water bill",
+      "aliases": [
+        "household water bill"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A bill for water supply, wastewater services or both. Charges can be for measured use or based on other factors.",
+      "exampleSentence": "Your water bill includes separate charges for water and sewerage.",
+      "whatToCheck": "Check the period, whether charges are metered and who supplies each service.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Sewerage charges",
+      "aliases": [
+        "sewerage charge",
+        "wastewater charges"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "Charges for collecting and treating wastewater. The bill may also include surface water or highway drainage charges.",
+      "exampleSentence": "The sewerage charges for your property are listed separately.",
+      "whatToCheck": "Check what services you receive and ask about a drainage rebate if suitable.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Water meter",
+      "aliases": [
+        "water metering"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A device that measures how much water a property uses for billing.",
+      "exampleSentence": "We will use your water meter reading for the next bill.",
+      "whatToCheck": "Check the meter serial number and whether the reading looks right.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Assessed water charge",
+      "aliases": [
+        "assessed charge",
+        "assessed household charge"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A water charge based on the company’s assessment rather than a meter reading, often offered when a meter cannot be fitted.",
+      "exampleSentence": "We can move you to an assessed water charge after our meter survey.",
+      "whatToCheck": "Ask how it is calculated and how it compares with your existing charge.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "WaterSure",
+      "aliases": [
+        "water sure scheme"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A water bill cap for eligible households in England and Wales with a meter, qualifying benefits and a qualifying reason for using a lot of water.",
+      "exampleSentence": "Your application for WaterSure is due for renewal.",
+      "whatToCheck": "Ask your company which benefits, household details or medical evidence it needs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Broadband social tariff",
+      "aliases": [
+        "social broadband tariff",
+        "social tariff for broadband"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Water companies also offer social tariffs.",
+      "definition": "A lower-cost broadband or phone deal offered by some providers for people on qualifying benefits.",
+      "exampleSentence": "You are eligible to apply for our broadband social tariff.",
+      "whatToCheck": "Compare the actual price, speed, equipment and switching terms with your current deal.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Mid-contract price rise",
+      "aliases": [
+        "in-contract price rise",
+        "mid-contract price increase"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A price increase that takes effect while a contract is still running.",
+      "exampleSentence": "Your broadband contract includes a mid-contract price rise in April.",
+      "whatToCheck": "Check when you signed, what the contract said about increases and any right to leave without a charge.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Out-of-contract broadband",
+      "aliases": [
+        "out-of-contract price",
+        "out of contract price",
+        "out-of-contract notification"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Energy and other services can use similar wording after a fixed deal ends.",
+      "definition": "Your minimum broadband term has finished. The service can keep running and the price may change.",
+      "exampleSentence": "Your account will move to our out-of-contract price in June.",
+      "whatToCheck": "Check the new price and any notice needed before moving to another deal.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Deemed energy contract",
+      "aliases": [
+        "deemed contract for energy",
+        "deemed tariff"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "An energy contract that can arise automatically when you use supply at a property without agreeing a tariff.",
+      "exampleSentence": "We are currently supplying the property under a deemed energy contract.",
+      "whatToCheck": "Give the supplier the date you became responsible and your opening meter reading. Ask about tariffs.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Occupier account",
+      "aliases": [
+        "energy account for the occupier",
+        "occupier energy account"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "An account set up for the person currently responsible for energy at an address when the supplier may not know their name.",
+      "exampleSentence": "We have opened an occupier account for the property.",
+      "whatToCheck": "Give the supplier your move-in date and opening reading. Query charges for an earlier period.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Final energy bill",
+      "aliases": [
+        "final gas bill",
+        "final electricity bill"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Other services can issue final bills when an account closes.",
+      "definition": "The last bill for the period up to the date you move out or switch supplier.",
+      "exampleSentence": "We have issued your final energy bill using the closing reading.",
+      "whatToCheck": "Check the end date, meter reading and whether a refund or payment is due.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy credit balance",
+      "aliases": [
+        "credit balance on your energy account"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Credit balances can appear on many other accounts.",
+      "definition": "Your energy account shows more paid in than billed so far.",
+      "exampleSentence": "Your energy credit balance is shown at the bottom of the statement.",
+      "whatToCheck": "Check whether the supplier used a recent reading and ask how to request a refund if appropriate.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy account refund",
+      "aliases": [
+        "energy refund",
+        "refund of your energy credit"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "A refund can be due from any supplier or public body.",
+      "definition": "Money returned to you after an overpayment, account closure or billing correction.",
+      "exampleSentence": "An energy account refund has been authorised following your final bill.",
+      "whatToCheck": "Check the amount, payment method and timescale using your supplier’s official contact details.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy Ombudsman",
+      "aliases": [
+        "energy ombudsman service"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Other ombudsmen cover different services such as water, housing and banking.",
+      "definition": "An independent service that considers unresolved energy complaints it can deal with.",
+      "exampleSentence": "You can now refer your complaint to the Energy Ombudsman.",
+      "whatToCheck": "Check the eligibility deadline and keep the supplier’s replies, bills and complaint reference.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Citizens Advice consumer service",
+      "aliases": [
+        "citizens advice consumer helpline"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A service offering consumer advice in England and Wales, including help understanding energy complaints.",
+      "exampleSentence": "For independent help, contact the Citizens Advice consumer service.",
+      "whatToCheck": "Use the official contact details and have the bill or complaint reference ready. Check your local service elsewhere in the UK.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Ofgem",
+      "aliases": [
+        "office of gas and electricity markets"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "The regulator for gas and electricity markets in Great Britain.",
+      "exampleSentence": "The rates on your default tariff reflect Ofgem’s current price cap.",
+      "whatToCheck": "For a billing error, start with the supplier and use the complaint route given on the bill.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Ofwat",
+      "aliases": [
+        "water services regulation authority"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "The economic regulator of water and sewerage services in England and Wales.",
+      "exampleSentence": "This charge has been set under Ofwat’s charging rules.",
+      "whatToCheck": "Ask your water company to explain the charge or contact the Consumer Council for Water about an unresolved complaint.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy supplier switch",
+      "aliases": [
+        "switching energy supplier",
+        "energy switching"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A change of gas or electricity supplier. The old supplier usually sends a final bill after the transfer.",
+      "exampleSentence": "Your energy supplier switch is scheduled for the date shown.",
+      "whatToCheck": "Keep the switch date, confirmation and opening meter reading. Check the old supplier’s final bill.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Cooling-off period for energy",
+      "aliases": [
+        "cancelling within the energy cooling-off period",
+        "energy cooling-off period"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Cooling-off rights can apply to other types of contract.",
+      "definition": "Time to cancel certain energy contracts after signing, subject to the rules for how the contract was made.",
+      "exampleSentence": "Your energy cooling-off period ends on the date shown.",
+      "whatToCheck": "Check how to cancel and whether you owe for energy already used.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Emergency credit on a prepayment meter",
+      "aliases": [
+        "prepayment emergency credit",
+        "emergency meter credit",
+        "emergency credit on your prepayment meter"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "Temporary credit the supplier may offer when a prepayment meter is near or out of credit. It is usually repayable.",
+      "exampleSentence": "You can activate emergency credit on your prepayment meter.",
+      "whatToCheck": "Ask how to activate it and what will be taken when you next top up.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Friendly-hours credit",
+      "aliases": [
+        "friendly credit hours",
+        "non-disconnection hours"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "Protection that can keep a prepayment supply on at certain times when topping up may be difficult. Energy used still needs paying for.",
+      "exampleSentence": "Your meter entered friendly-hours credit overnight.",
+      "whatToCheck": "Check when the protection ends and what your next top-up needs to cover.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Additional support credit",
+      "aliases": [
+        "additional prepayment support credit"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "Extra temporary credit a supplier may offer if a prepayment customer cannot afford to top up and needs support.",
+      "exampleSentence": "We have applied additional support credit to your gas meter.",
+      "whatToCheck": "Check whether and how it will be repaid and ask about ongoing support.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy complaint deadlock letter",
+      "aliases": [
+        "energy deadlock letter",
+        "deadlock letter from your energy supplier"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": "Telecoms providers can also send a deadlock letter.",
+      "definition": "A letter saying the supplier cannot resolve your energy complaint. It normally tells you how to take it further.",
+      "exampleSentence": "This energy complaint deadlock letter explains your right to escalate.",
+      "whatToCheck": "Check the independent complaint route and its time limit. Keep the letter and related bills.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Meter point administration number",
+      "aliases": [
+        "electricity supply number"
+      ],
+      "caseSensitiveAliases": [
+        "MPAN"
+      ],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "The identifier for an electricity supply point in Great Britain. It is separate from your account or meter serial number.",
+      "exampleSentence": "Please confirm the meter point administration number shown on your bill.",
+      "whatToCheck": "Check it belongs to the address and supply you are querying.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Meter point reference number",
+      "aliases": [
+        "gas meter point reference number"
+      ],
+      "caseSensitiveAliases": [
+        "MPRN"
+      ],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "The identifier for a gas supply point in Great Britain. It is separate from the serial number on the meter.",
+      "exampleSentence": "We will use your meter point reference number to check the switch.",
+      "whatToCheck": "Compare it with the number on a recent gas bill.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Meter serial number",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "The identifier printed on an individual meter. It can change if the meter is replaced.",
+      "exampleSentence": "Check the meter serial number recorded against your account.",
+      "whatToCheck": "Compare the number with your meter or installation paperwork.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Kilowatt-hour",
+      "aliases": [
+        "kilowatt hour",
+        "kilowatt-hours",
+        "kilowatt hours"
+      ],
+      "caseSensitiveAliases": [
+        "kWh"
+      ],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A unit used to measure energy. It is the energy used by a one-kilowatt appliance running for one hour.",
+      "exampleSentence": "Your electricity use is shown in kilowatt-hours.",
+      "whatToCheck": "Compare the units used and the price per unit on the same bill period.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Economy 7",
+      "aliases": [
+        "economy seven",
+        "economy 7 tariff"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "An electricity tariff with separate day and cheaper off-peak rates, usually covering seven off-peak hours.",
+      "exampleSentence": "Your Economy 7 tariff shows separate day and night prices.",
+      "whatToCheck": "Ask which hours apply at your meter and check that readings are assigned to the correct rates.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Distribution network operator",
+      "aliases": [
+        "electricity network operator"
+      ],
+      "caseSensitiveAliases": [
+        "DNO"
+      ],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "The company responsible for local electricity cables and restoring supply after local faults.",
+      "exampleSentence": "We have referred the issue to your distribution network operator.",
+      "whatToCheck": "Check the operator named for your postcode and its power cut contact route.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Consumer Council for Water",
+      "aliases": [],
+      "caseSensitiveAliases": [
+        "CCW"
+      ],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A consumer body that can help people in England and Wales with water complaints.",
+      "exampleSentence": "You may refer your complaint to the Consumer Council for Water.",
+      "whatToCheck": "Keep the company’s final response and the bill or reference number.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Surface water drainage charge",
+      "aliases": [
+        "surface water drainage rebate"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A charge for rainwater draining from your property into a public sewer. Some properties can qualify for a reduction.",
+      "exampleSentence": "Your statement includes a surface water drainage charge.",
+      "whatToCheck": "Ask the company how your property drains and what evidence it needs for a rebate.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Leakage allowance",
+      "aliases": [
+        "water leak allowance"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A reduction some water companies give for extra water or sewerage charges caused by a qualifying leak.",
+      "exampleSentence": "We have approved a leakage allowance following the repair.",
+      "whatToCheck": "Check the dates and readings used, and whether sewerage was considered too.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Water Direct",
+      "aliases": [
+        "water direct deductions"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "An arrangement for paying certain water bills or debts directly from benefits.",
+      "exampleSentence": "Your Water Direct deductions are shown on your benefit statement.",
+      "whatToCheck": "Check the creditor, amount and whether it covers current charges, arrears or both.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Broadband end-of-contract notification",
+      "aliases": [
+        "end of contract notification for broadband",
+        "broadband end of contract notification"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A message telling you your broadband minimum term is ending and what happens to the service and price.",
+      "exampleSentence": "This broadband end-of-contract notification sets out your options from May.",
+      "whatToCheck": "Check the new price, any deals available and the date you can leave without a termination charge.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Telecoms alternative dispute resolution",
+      "aliases": [
+        "telecoms adr",
+        "broadband alternative dispute resolution"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "An independent complaints process for unresolved phone or broadband problems.",
+      "exampleSentence": "You can now take your complaint to our telecoms alternative dispute resolution scheme.",
+      "whatToCheck": "Find the named scheme and check when you can apply. Keep your provider’s written replies.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Ofcom",
+      "aliases": [
+        "office of communications"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "The UK regulator for communications services including telecoms.",
+      "exampleSentence": "Your provider must give contract information under Ofcom’s rules.",
+      "whatToCheck": "Ask the provider for its formal complaint process if it has not resolved your issue.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Pension Age Winter Heating Payment",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "The Scottish payment scheme intended to help eligible people of pension age with winter heating costs.",
+      "exampleSentence": "Social Security Scotland has issued your Pension Age Winter Heating Payment decision.",
+      "whatToCheck": "Check the qualifying period and which route to use if your circumstances were recorded incorrectly.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Winter Heating Payment",
+      "aliases": [],
+      "caseSensitiveAliases": [],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A Scottish payment giving eligible households a contribution towards winter heating costs under the scheme rules.",
+      "exampleSentence": "You qualified for Winter Heating Payment for the qualifying week shown.",
+      "whatToCheck": "Check the benefit and qualifying week used. Contact Social Security Scotland if the details are wrong.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Energy smart meter in-home display",
+      "aliases": [
+        "in-home display",
+        "smart meter display"
+      ],
+      "caseSensitiveAliases": [
+        "IHD"
+      ],
+      "domain": "energy-utilities",
+      "ambiguity": null,
+      "definition": "A separate screen showing estimated costs or use from a smart meter. The meter itself records the readings used for billing.",
+      "exampleSentence": "We have arranged a replacement in-home display.",
+      "whatToCheck": "Check whether the meter is still sending readings and ask the supplier to help pair the new screen.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

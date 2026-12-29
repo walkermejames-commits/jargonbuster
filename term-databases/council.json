@@ -1,0 +1,151 @@
+{
+  "domain": "council",
+  "entries": [
+    {
+      "term": "Council tax completion notice",
+      "aliases": [
+        "completion notice for council tax"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "council",
+      "ambiguity": "Building control may send completion paperwork for a different purpose.",
+      "definition": "A council notice giving the date a newly built or substantially altered property is treated as complete for council tax.",
+      "exampleSentence": "The Council Tax Completion Notice gives 12 July as the completion date.",
+      "whatToCheck": "Check the property, date and appeal route if you disagree.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Council tax disregard",
+      "aliases": [
+        "disregarded for council tax",
+        "disregarded person for council tax"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "council",
+      "ambiguity": null,
+      "definition": "A rule that leaves a qualifying resident out of the number of adults counted for some council tax discounts.",
+      "exampleSentence": "We have applied a council tax disregard for the person named above.",
+      "whatToCheck": "Check who has been counted, the effective dates and any evidence still needed.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Disabled Band Reduction Scheme",
+      "aliases": [
+        "disabled band reduction",
+        "council tax disabled band reduction"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "council",
+      "ambiguity": null,
+      "definition": "A council tax reduction for a home with qualifying space or features needed by a disabled resident.",
+      "exampleSentence": "Your Disabled Band Reduction Scheme application has been approved.",
+      "whatToCheck": "Check the billed band adjustment and the date it takes effect.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Council tax empty homes premium",
+      "aliases": [
+        "empty homes premium",
+        "long-term empty premium"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "council",
+      "ambiguity": null,
+      "definition": "An extra council tax charge that some councils apply to homes that have been empty for a qualifying period.",
+      "exampleSentence": "A council tax empty homes premium has been added to this bill.",
+      "whatToCheck": "Check how long the council says the property was empty and whether an exception applies.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Council tax discretionary reduction",
+      "aliases": [
+        "section 13a reduction",
+        "section 13a council tax reduction"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "council",
+      "ambiguity": null,
+      "definition": "A reduction the council may give under its discretionary powers, for example after considering exceptional hardship.",
+      "exampleSentence": "Your council tax discretionary reduction request has been assessed.",
+      "whatToCheck": "Ask which evidence and policy were used and check how to request a review.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Council tax final notice",
+      "aliases": [
+        "final notice for council tax"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "council",
+      "ambiguity": "Final notices can also come from utilities and other creditors.",
+      "definition": "A council warning that the whole remaining council tax balance may be due and that recovery action can follow.",
+      "exampleSentence": "This council tax final notice shows the balance now due.",
+      "whatToCheck": "Check payments and dates. Contact the council promptly if the balance is wrong or unaffordable.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice to Owner",
+      "aliases": [
+        "parking notice to owner"
+      ],
+      "caseSensitiveAliases": [
+        "NTO"
+      ],
+      "domain": "council",
+      "ambiguity": null,
+      "definition": "A formal notice sent to the person thought liable for an unpaid council parking charge under the applicable enforcement rules.",
+      "exampleSentence": "We have issued a Notice to Owner for the penalty charge shown.",
+      "whatToCheck": "Check the dates, vehicle details and how to make formal representations.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Parking charge certificate",
+      "aliases": [
+        "charge certificate for parking"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "council",
+      "ambiguity": null,
+      "definition": "A formal notice increasing a council-enforced parking penalty at a later stage of the process.",
+      "exampleSentence": "A parking charge certificate has increased the outstanding charge.",
+      "whatToCheck": "Check earlier notices, their addresses and the next step available at this stage.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Parking order for recovery",
+      "aliases": [
+        "order for recovery of unpaid penalty charge"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "council",
+      "ambiguity": null,
+      "definition": "A notice issued after a parking or traffic penalty debt is registered. It explains limited grounds for filing a witness statement or statutory declaration, depending on the scheme.",
+      "exampleSentence": "Please find enclosed an order for recovery of unpaid penalty charge.",
+      "whatToCheck": "Check the form supplied, permitted grounds and court deadline.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Planning enforcement notice",
+      "aliases": [
+        "enforcement notice for breach of planning control"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "council",
+      "ambiguity": "Other enforcement notices can relate to debt, safety or environmental rules.",
+      "definition": "A council notice alleging a breach of planning control and stating what must change and by when.",
+      "exampleSentence": "The planning enforcement notice will take effect on the date stated.",
+      "whatToCheck": "Check the required steps and the deadline and route to appeal.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}

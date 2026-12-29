@@ -1,0 +1,153 @@
+{
+  "domain": "housing",
+  "entries": [
+    {
+      "term": "Assured periodic tenancy",
+      "aliases": [
+        "periodic assured tenancy"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "housing",
+      "ambiguity": null,
+      "definition": "An assured tenancy that continues from one rent period to the next without a fixed end date.",
+      "exampleSentence": "You hold an assured periodic tenancy for the address shown.",
+      "whatToCheck": "Check the start date, rent periods and whether the notice uses current rules for your type of tenancy.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Section 13 rent increase notice",
+      "aliases": [
+        "section 13 notice",
+        "section 13 rent increase"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "housing",
+      "ambiguity": null,
+      "definition": "A formal way of proposing a rent increase for certain assured tenancies under rules that apply in England.",
+      "exampleSentence": "We have served a Section 13 rent increase notice proposing a new rent.",
+      "whatToCheck": "Check the form, proposed start date and deadline for challenging the amount.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Homelessness prevention duty",
+      "aliases": [
+        "prevention duty owed to you"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "housing",
+      "ambiguity": null,
+      "definition": "Help an English council must provide to eligible applicants threatened with homelessness, aimed at preventing them from losing accommodation.",
+      "exampleSentence": "We have accepted that we owe you the homelessness prevention duty.",
+      "whatToCheck": "Check the agreed steps and tell the housing officer if your situation changes.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Homelessness relief duty",
+      "aliases": [
+        "relief duty owed to you"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "housing",
+      "ambiguity": null,
+      "definition": "Help an English council must provide to eligible applicants who are already homeless, aimed at finding suitable accommodation.",
+      "exampleSentence": "We have accepted the homelessness relief duty and enclosed your plan.",
+      "whatToCheck": "Check what each side has agreed to do and contact the officer if you need immediate shelter.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Personalised housing plan",
+      "aliases": [
+        "personalized housing plan",
+        "personal housing plan"
+      ],
+      "caseSensitiveAliases": [
+        "PHP"
+      ],
+      "domain": "housing",
+      "ambiguity": null,
+      "definition": "An English council document recording the agreed steps to prevent or relieve your homelessness.",
+      "exampleSentence": "Your revised personalised housing plan is enclosed.",
+      "whatToCheck": "Check what you and the council must do, and ask for changes if a step is not realistic.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Main housing duty",
+      "aliases": [
+        "main homelessness duty"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "housing",
+      "ambiguity": null,
+      "definition": "A duty in England to secure accommodation for certain homeless applicants after the council checks the legal conditions.",
+      "exampleSentence": "We have accepted that we owe you the main housing duty.",
+      "whatToCheck": "Check what the letter says about interim arrangements, offers and review rights.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Section 184 homelessness decision",
+      "aliases": [
+        "section 184 decision",
+        "section 184 notification"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "housing",
+      "ambiguity": null,
+      "definition": "An English council’s written decision about a homelessness application, including which duties it thinks it owes you.",
+      "exampleSentence": "Your Section 184 homelessness decision is enclosed.",
+      "whatToCheck": "Check the reasons, which duty applies and the deadline to request a review.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Section 202 housing review",
+      "aliases": [
+        "section 202 homelessness review",
+        "section 202 review"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "housing",
+      "ambiguity": null,
+      "definition": "A review an applicant can ask an English council to carry out for certain homelessness decisions.",
+      "exampleSentence": "We have received your request for a Section 202 housing review.",
+      "whatToCheck": "Check when you can add evidence and whether accommodation continues during the review.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Notice of eviction appointment",
+      "aliases": [
+        "notice of eviction",
+        "eviction appointment"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "housing",
+      "ambiguity": "Different jurisdictions use different notices and enforcement processes.",
+      "definition": "A notice stating when authorised enforcement officers are due to carry out a possession order.",
+      "exampleSentence": "The notice of eviction appointment gives a date and time for possession to be enforced.",
+      "whatToCheck": "Get housing advice urgently and check the named court, order and any last steps available.",
+      "confidence": "high",
+      "flagged": false
+    },
+    {
+      "term": "Section 20B service charge notice",
+      "aliases": [
+        "section 20b notice",
+        "section 20b notification"
+      ],
+      "caseSensitiveAliases": [],
+      "domain": "housing",
+      "ambiguity": null,
+      "definition": "A notice that tells a leaseholder that the landlord has incurred costs and may charge them later under the applicable service charge rules in England and Wales.",
+      "exampleSentence": "This Section 20B service charge notice lists costs incurred for the roof repairs.",
+      "whatToCheck": "Check the costs and dates. Ask the landlord when the demand is expected and where you can see supporting figures.",
+      "confidence": "high",
+      "flagged": false
+    }
+  ]
+}
